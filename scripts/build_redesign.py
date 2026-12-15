@@ -145,6 +145,9 @@ def main():
  company_logos=apply_company_logos(soup,ROOT,OUT)
  soup.head.append(soup.new_tag('link',rel='stylesheet',href='redesign-v11.css'))
  shutil.copy2(ROOT/'scripts/redesign-v11.css',OUT/'redesign-v11.css')
+ soup.body['class'].append('rd-v12')
+ soup.head.append(soup.new_tag('link',rel='stylesheet',href='redesign-v12.css'))
+ shutil.copy2(ROOT/'scripts/redesign-v12.css',OUT/'redesign-v12.css')
  additions['generated_images']=8
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
  manifest['redesign_v5']=refinements
@@ -185,7 +188,14 @@ def main():
 Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
 виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Версия 11: логотипы «Линарис» в шапке (включая мобильную) и футере
+Версия 12: убрана заливка строк каталога, включая наведение, и подложка
+иконок аккаунта, избранного и корзины. Белая панель меню, изменение цвета
+ссылок и работа раскрывающихся списков сохранены.
+Все три платёжных знака используются в SVG: Mastercard — исходный SVG,
+Visa и Мир — контуры из официальных векторных материалов. Предыдущие PNG
+сохранены рядом, происхождение и контрольные суммы — assets/payments/sources.json.
+
+Логотипы «Линарис» в шапке (включая мобильную) и футере
 переведены в SVG с векторными контурами. Сохранены исходные цвета, пропорции,
 прозрачный фон и размеры на странице. Источники — assets/company/sources.json.
 Надпись «Каталог» над «Диски, АКБ и автотовары» удалена.
@@ -195,8 +205,8 @@ def main():
 
 График магазинов выровнен в две колонки — дни и часы. Диапазон
 «сб — вс» сохраняется в одной строке; исходные часы и выходные сохранены.
-Логотипы Mastercard, Visa и Мир заменены оригинальными файлами брендов,
-размещены на одинаковых светлых плашках. Источники и контрольные суммы —
+Логотипы Mastercard, Visa и Мир размещены на одинаковых светлых плашках.
+Источники и контрольные суммы —
 assets/payments/sources.json. Скрытые меню не реагируют на наведение в первом
 экране; наведение на кнопку каталога и пункты меню сохраняется.
 Шинные центры перенесены сразу после подбора. Тёплые светлые фоны,
@@ -235,7 +245,7 @@ assets/payments/sources.json. Скрытые меню не реагируют н
 форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
  report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
- report.update(design_version=11,latest=latest,compact_layout=compact,company_logos=company_logos,all_content_preserved_except_requested_removals=True)
+ report.update(design_version=12,latest=latest,compact_layout=compact,company_logos=company_logos,all_content_preserved_except_requested_removals=True)
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

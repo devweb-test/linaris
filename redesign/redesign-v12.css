@@ -1,0 +1,9 @@
+/* Catalog rows share the white menu panel, including hover and focus states. */
+.redesign.rd-v3.rd-v5.rd-v12 #site-header #department-menu > ul > li,
+.redesign.rd-v3.rd-v5.rd-v12 #site-header #department-menu > ul > li > a {
+ background:transparent!important;
+}
+/* Keep the icon color feedback without a separate tile behind header controls. */
+.redesign.rd-v3.rd-v5.rd-v12 #site-header :is(.header-account,.header-wishlist,.header-cart) > a {
+ background:transparent!important;
+}
