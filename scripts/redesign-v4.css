@@ -1,0 +1,148 @@
+/* Catalog, new campaign artwork, separate advantages and contact panel. */
+.redesign.rd-v2.rd-v4 :is(.rd-catalog,.rd-advantages) {width:calc(100% - 96px);max-width:var(--rd-width);margin:64px auto 0;color:var(--rd-ink);}
+.redesign.rd-v2.rd-v4 .rd-catalog + .rd-catalog {margin-top:42px;}
+.redesign.rd-v2.rd-v4 .rd-block-head {display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:26px;}
+.redesign.rd-v2.rd-v4 .rd-eyebrow {color:#b74a17;font-size:14px;line-height:1.5;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px;}
+.redesign.rd-v2.rd-v4 .rd-block-head h2 {font-size:clamp(30px,3vw,44px);line-height:1.15;letter-spacing:-.045em;font-weight:700;margin:0;}
+.redesign.rd-v2.rd-v4 .rd-block-head > a {display:flex;align-items:center;gap:12px;flex-shrink:0;font-size:17px;font-weight:600;color:#b74512;padding-bottom:5px;}
+.redesign.rd-v2.rd-v4 .rd-block-head > a .rd-icon {width:23px;height:23px;}
+.redesign.rd-v2.rd-v4 .rd-catalog-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;}
+.redesign.rd-v2.rd-v4 .rd-catalog-card {position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #e3e7e1;border-radius:17px;background:#f3f4f1;color:#182a34;transition:transform .35s,border-color .35s,box-shadow .35s;}
+.redesign.rd-v2.rd-v4 .rd-catalog-card:hover {transform:translateY(-6px);border-color:#f18a52;box-shadow:0 18px 45px #182a3410;color:#b74512;}
+.redesign.rd-v2.rd-v4 .rd-catalog-caption {padding:24px 24px 0;min-height:100px;position:relative;z-index:1;}
+.redesign.rd-v2.rd-v4 .rd-catalog-caption h3 {font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.03em;color:inherit;margin:0 0 9px;}
+.redesign.rd-v2.rd-v4 .rd-catalog-caption > span {display:block;font-size:16px;line-height:1.4;color:#60707a;}
+.redesign.rd-v2.rd-v4 .rd-catalog-card > img {width:100%;height:auto;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;transition:transform .55s;}
+.redesign.rd-v2.rd-v4 .rd-catalog-card:hover > img {transform:scale(1.045);}
+.redesign.rd-v2.rd-v4 .rd-catalog-arrow {position:absolute;right:18px;bottom:18px;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;color:#c04c15;box-shadow:0 4px 16px #132a3510;transition:background .3s,color .3s;}
+.redesign.rd-v2.rd-v4 .rd-catalog-arrow .rd-icon {width:22px;height:22px;}
+.redesign.rd-v2.rd-v4 .rd-catalog-card:hover .rd-catalog-arrow {background:#f26122;color:#fff;}
+/* Copy stays in HTML; the new photos have no baked-in typography. */
+.redesign.rd-v2.rd-v4 .rd-campaigns {margin-top:62px!important;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .swiper {border-radius:20px!important;background:#071923;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .swiper-slide {height:510px!important;background:#071923!important;overflow:hidden;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .rd-banner .swiper-slide-bg {top:0!important;bottom:0!important;left:auto!important;right:0!important;width:66%!important;height:100%!important;background-size:cover!important;background-position:center center!important;transform:none!important;opacity:1!important;}
+.redesign.rd-v2.rd-v4 .rd-banner::after {content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#071923 15%,#071923ef 34%,#071923a6 49%,#07192300 75%);}
+.redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-inner {position:absolute!important;inset:0!important;z-index:2;display:flex!important;align-items:center!important;justify-content:flex-start!important;padding:38px 86px!important;text-align:left!important;}
+.redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-contents {max-width:none!important;width:57%!important;margin:0!important;text-align:left!important;}
+.redesign.rd-v2.rd-v4 .rd-banner-tag {font-size:14px!important;font-weight:700;line-height:1.5;letter-spacing:.055em;text-transform:uppercase;color:#ff9e67!important;margin:0 0 16px;}
+.redesign.rd-v2.rd-v4 .rd-banner h2 {font-size:clamp(32px,3vw,44px)!important;line-height:1.08!important;letter-spacing:-.045em!important;font-weight:700!important;color:#fff!important;margin:0 0 18px!important;}
+.redesign.rd-v2.rd-v4 .rd-banner-description {font-size:19px!important;line-height:1.5!important;color:#ebf1f5!important;margin:0 0 12px;}
+.redesign.rd-v2.rd-v4 .rd-banner-fine {font-size:14px!important;line-height:1.5!important;color:#b6c8d3!important;margin:0!important;}
+.redesign.rd-v2.rd-v4 .rd-banner-cta {display:inline-flex;align-items:center;justify-content:space-between;gap:20px;min-height:50px;margin-top:24px;padding:13px 20px;border-radius:9px;font-size:17px;line-height:1.35;font-weight:600;background:#ff641d;color:#fff;transition:background .3s;}
+.redesign.rd-v2.rd-v4 .rd-banner-cta .rd-icon {width:22px;height:22px;}
+.redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-inner:hover .rd-banner-cta {background:#df4f0e;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button {display:grid!important;place-items:center!important;position:absolute!important;top:50%!important;transform:translateY(-50%)!important;width:52px!important;height:52px!important;margin:0!important;padding:0!important;border:1px solid #ffffff40;border-radius:50%!important;background:#092231b3!important;color:#fff!important;box-shadow:none!important;line-height:1!important;z-index:5;transition:background .25s,border-color .25s;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button:hover {background:#f26122!important;border-color:#f26122;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button-prev {left:16px!important;right:auto!important;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button-next {right:16px!important;left:auto!important;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button .rd-icon {display:block!important;position:static!important;inset:auto!important;margin:0!important;width:26px!important;height:26px!important;line-height:1!important;transform:none!important;}
+.redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button-prev .rd-icon {transform:rotate(180deg)!important;}
+/* All four badges and the first line of all four service titles share a baseline. */
+.redesign.rd-v2.rd-v4 .rd-service-card {position:relative!important;min-height:420px!important;padding:28px!important;}
+.redesign.rd-v2.rd-v4 .rd-service-card .rd-service-price {position:absolute!important;top:24px!important;left:24px!important;right:auto!important;width:auto!important;max-width:calc(100% - 48px)!important;margin:0!important;}
+.redesign.rd-v2.rd-v4 .rd-service-card .rd-service-price > .elementor-widget-container {background:transparent!important;padding:0!important;margin:0!important;border-radius:9px!important;}
+.redesign.rd-v2.rd-v4 .rd-service-card .rd-service-price .elementor-heading-title {display:flex!important;align-items:center;justify-content:center;min-height:54px;padding:12px 18px!important;border-radius:9px!important;font-size:18px!important;line-height:1.35!important;margin:0!important;}
+.redesign.rd-v2.rd-v4 .rd-service-card .rd-service-title {position:absolute!important;top:auto!important;left:26px!important;right:26px!important;bottom:26px!important;width:auto!important;min-height:104px!important;height:104px!important;margin:0!important;display:flex!important;align-items:flex-start!important;}
+.redesign.rd-v2.rd-v4 .rd-service-card .rd-service-title h3 {font-size:clamp(26px,2.1vw,32px)!important;line-height:1.15!important;letter-spacing:-.035em!important;margin:0!important;text-align:left!important;}
+.redesign.rd-v2.rd-v4 .rd-service-heading {padding-top:76px!important;}
+.redesign.rd-v2.rd-v4 .rd-advantages {margin-top:88px;margin-bottom:70px;}
+.redesign.rd-v2.rd-v4 .rd-advantages-copy {display:block!important;width:100%!important;max-width:none!important;padding:0!important;margin:0!important;}
+.redesign.rd-v2.rd-v4 .rd-advantages-copy > .elementor-widget {width:100%!important;max-width:none!important;}
+.redesign.rd-v2.rd-v4 .rd-advantages-copy h3 {font-size:clamp(34px,3.8vw,52px)!important;line-height:1.15!important;letter-spacing:-.045em!important;font-weight:700!important;color:#172d39!important;margin:0 0 32px!important;}
+.redesign.rd-v2.rd-v4 .rd-advantages-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;font-style:normal!important;}
+.redesign.rd-v2.rd-v4 .rd-advantage {padding:28px 25px;min-width:0;border:1px solid #e0e6e2;border-radius:16px;background:#fff;transition:transform .3s,box-shadow .3s;}
+.redesign.rd-v2.rd-v4 .rd-advantage:hover {transform:translateY(-5px);box-shadow:0 18px 40px #172d390a;}
+.redesign.rd-v2.rd-v4 .rd-advantage-icon {display:grid;place-items:center;width:58px;height:58px;background:#fff0e7;border-radius:15px;color:#d95013;margin-bottom:27px;}
+.redesign.rd-v2.rd-v4 .rd-advantage-icon .rd-icon {width:31px;height:31px;}
+.redesign.rd-v2.rd-v4 .rd-advantage h4 {font-size:22px;line-height:1.25;font-weight:700;letter-spacing:-.025em;color:#192f3c;margin:0 0 13px;}
+.redesign.rd-v2.rd-v4 .rd-advantage p {font-size:17px;line-height:1.55;color:#61717b;margin:0;}
+.redesign.rd-v2.rd-v4 .rd-advantages-note {margin:25px 0 0;font-size:15px;color:#627480;}
+.redesign.rd-v2.rd-v4 .rd-advantages-note a {color:#bd4816;text-decoration:underline;text-underline-offset:4px;}
+/* Questions now focuses on support, separated from the advantages above. */
+.redesign.rd-v2.rd-v4 .rd-questions {width:calc(100% - 96px)!important;max-width:var(--rd-width)!important;padding:48px 52px!important;margin:0 auto 80px!important;border-radius:22px!important;background:#0a1c27!important;border:1px solid #193441;overflow:hidden;}
+.redesign.rd-v2.rd-v4 .rd-questions > .e-con-inner {display:grid!important;grid-template-columns:1.15fr 1fr!important;gap:40px!important;width:100%!important;max-width:none!important;padding:0!important;align-items:center!important;}
+.redesign.rd-v2.rd-v4 .rd-questions .rd-benefits-contact {grid-column:1;grid-row:1;width:100%!important;padding:0!important;align-items:flex-start!important;}
+.redesign.rd-v2.rd-v4 .rd-questions .rd-eyebrow {color:#ff9b62;}
+.redesign.rd-v2.rd-v4 .rd-questions h3 {font-size:clamp(34px,3.5vw,50px)!important;line-height:1.1!important;letter-spacing:-.045em!important;font-weight:700!important;text-align:left!important;color:#fff!important;margin:0 0 18px!important;}
+.redesign.rd-v2.rd-v4 .rd-questions-intro {max-width:550px;font-size:19px;line-height:1.55;color:#bfcfd8;margin:0 0 26px;}
+.redesign.rd-v2.rd-v4 .rd-questions .rd-benefits-image {grid-column:2;grid-row:1;width:100%!important;max-width:100%!important;padding:0!important;align-self:center;}
+.redesign.rd-v2.rd-v4 .rd-questions .rd-benefits-image img {width:100%!important;height:auto!important;max-width:100%!important;mix-blend-mode:screen;}
+.redesign.rd-v2.rd-v4 .rd-questions-phones {display:flex;flex-wrap:wrap;gap:24px!important;font-size:22px!important;line-height:1.4!important;color:#fff!important;}
+.redesign.rd-v2.rd-v4 .rd-questions-phones a {display:block;color:#fff!important;font-size:23px!important;letter-spacing:-.025em;white-space:nowrap;}
+.redesign.rd-v2.rd-v4 .rd-questions-phones small {display:block;font-size:13px!important;font-weight:500;line-height:1.4;letter-spacing:.03em;text-transform:uppercase;color:#97acb9;margin-bottom:6px;}
+.redesign.rd-v2.rd-v4 .rd-phone-separator {display:none;}
+.redesign.rd-v2.rd-v4 .rd-questions .elementor-button {margin-top:26px!important;padding:17px 26px!important;min-height:56px;font-size:18px!important;border-radius:9px!important;background:#ff641d!important;color:#fff!important;}
+@media(max-width:1199px){
+ .redesign.rd-v2.rd-v4 :is(.rd-catalog,.rd-advantages) {width:calc(100% - 56px);}
+ .redesign.rd-v2.rd-v4 .rd-catalog-grid {gap:16px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption {padding:21px 18px 0;min-height:112px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption h3 {font-size:20px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption > span {font-size:15px;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .swiper-slide {height:570px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-inner {padding:36px 72px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-contents {width:67%!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner h2 {font-size:36px!important;}
+ .redesign.rd-v2.rd-v4 .rd-advantages-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .redesign.rd-v2.rd-v4 .rd-questions {width:calc(100% - 56px)!important;padding:40px!important;}
+ .redesign.rd-v2.rd-v4 .rd-questions > .e-con-inner {grid-template-columns:1.3fr 1fr!important;gap:24px!important;}
+ .redesign.rd-v2.rd-v4 .rd-questions-phones {flex-direction:column;gap:18px!important;}
+ .redesign.rd-v2.rd-v4 .rd-service-card .rd-service-title h3 {font-size:32px!important;}
+}
+@media(max-width:767px){
+ .redesign.rd-v2.rd-v4 :is(.rd-catalog,.rd-advantages) {width:calc(100% - 40px);margin-top:48px;}
+ .redesign.rd-v2.rd-v4 .rd-block-head {align-items:start;gap:18px;}
+ .redesign.rd-v2.rd-v4 .rd-block-head h2 {font-size:30px;}
+ .redesign.rd-v2.rd-v4 .rd-block-head > a {font-size:0;gap:0;display:grid;place-items:center;flex-shrink:0;width:42px;height:42px;border:1px solid #dfe5df;border-radius:50%;padding:0;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-card {border-radius:12px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption {padding:18px 14px 0;min-height:108px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption h3 {font-size:19px;line-height:1.2;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption > span {font-size:14px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-arrow {width:33px;height:33px;right:10px;bottom:10px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-arrow .rd-icon {width:19px;height:19px;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns {margin-top:44px!important;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .swiper-slide {height:750px!important;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .rd-banner .swiper-slide-bg {width:100%!important;height:300px!important;bottom:auto!important;background-position:75% center!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner::after {background:linear-gradient(180deg,#07192300 10%,#07192300 25%,#071923 42%);}
+ .redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-inner {align-items:flex-start!important;padding:280px 26px 26px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-contents {width:100%!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner-tag {font-size:12px!important;margin-bottom:14px;}
+ .redesign.rd-v2.rd-v4 .rd-banner h2 {font-size:31px!important;line-height:1.12!important;margin-bottom:18px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner-description {font-size:17px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner-fine {font-size:13px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner-cta {font-size:16px;margin-top:22px;min-height:48px;max-width:100%;gap:16px;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button {top:210px!important;width:44px!important;height:44px!important;background:#082333d1!important;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button-prev {left:14px!important;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .elementor-swiper-button-next {right:14px!important;}
+ .redesign.rd-v2.rd-v4 .rd-service-card {min-height:390px!important;}
+ .redesign.rd-v2.rd-v4 .rd-service-card .rd-service-price {top:24px!important;left:24px!important;}
+ .redesign.rd-v2.rd-v4 .rd-service-card .rd-service-title {height:96px!important;min-height:96px!important;bottom:28px!important;}
+ .redesign.rd-v2.rd-v4 .rd-service-card .rd-service-title h3 {font-size:31px!important;}
+ .redesign.rd-v2.rd-v4 .rd-advantages {margin-bottom:48px;}
+ .redesign.rd-v2.rd-v4 .rd-advantages-copy h3 {font-size:37px!important;}
+ .redesign.rd-v2.rd-v4 .rd-advantages-grid {grid-template-columns:1fr;gap:14px;}
+ .redesign.rd-v2.rd-v4 .rd-advantage {padding:25px;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:18px;}
+ .redesign.rd-v2.rd-v4 .rd-advantage-icon {grid-row:1/3;margin:0;width:52px;height:52px;border-radius:13px;}
+ .redesign.rd-v2.rd-v4 .rd-advantage h4 {font-size:21px;margin-bottom:10px;}
+ .redesign.rd-v2.rd-v4 .rd-advantage p {font-size:16px;}
+ .redesign.rd-v2.rd-v4 .rd-questions {width:calc(100% - 24px)!important;padding:32px 26px!important;margin-bottom:50px!important;}
+ .redesign.rd-v2.rd-v4 .rd-questions > .e-con-inner {display:flex!important;flex-direction:column!important;gap:32px!important;}
+ .redesign.rd-v2.rd-v4 .rd-questions .rd-benefits-contact {order:0;}
+ .redesign.rd-v2.rd-v4 .rd-questions .rd-benefits-image {order:1;}
+ .redesign.rd-v2.rd-v4 .rd-questions h3 {font-size:38px!important;}
+ .redesign.rd-v2.rd-v4 .rd-questions-intro {font-size:18px;}
+ .redesign.rd-v2.rd-v4 .rd-questions-phones a {font-size:24px!important;}
+}
+@media(max-width:359px){
+ .redesign.rd-v2.rd-v4 .rd-catalog-grid {grid-template-columns:1fr;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption {min-height:0;padding:24px 22px 0;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-caption h3 {font-size:23px;}
+ .redesign.rd-v2.rd-v4 .rd-catalog-card > img {max-height:250px;}
+ .redesign.rd-v2.rd-v4 .rd-banner .swiper-slide-inner {padding-left:22px!important;padding-right:22px!important;}
+ .redesign.rd-v2.rd-v4 .rd-banner h2 {font-size:28px!important;}
+ .redesign.rd-v2.rd-v4 .rd-campaigns .swiper-slide {height:800px!important;}
+ .redesign.rd-v2.rd-v4 .rd-advantage {display:block;}
+ .redesign.rd-v2.rd-v4 .rd-advantage-icon {margin-bottom:22px;}
+ .redesign.rd-v2.rd-v4 .rd-questions {padding:30px 23px!important;}
+}

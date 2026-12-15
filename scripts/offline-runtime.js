@@ -19,7 +19,7 @@
     notice('Это локальная копия главной страницы. Поиск по каталогу, вход в аккаунт и отправка данных доступны на linaris.ru. Данные не отправлены.');
   }, true);
   document.addEventListener('click', event => {
-    const chat = event.target.closest('a[onclick*="jivo"], [onclick*="jivo_api"]');
+    const chat = event.target.closest('a[onclick*="jivo"], [onclick*="jivo_api"], [data-offline-chat]');
     if (chat) {event.preventDefault(); event.stopImmediatePropagation(); notice('Чат доступен на linaris.ru при подключении к интернету. Телефон поддержки: 8 (831) 262-12-62.');}
   }, true);
   document.addEventListener('change', event => {

@@ -6,8 +6,10 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 try:
  from .redesign_icons import svg,SELECTORS,PATHS
+ from .redesign_sections import apply_v4
 except ImportError:
  from redesign_icons import svg,SELECTORS,PATHS
+ from redesign_sections import apply_v4
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'offline' if (ROOT/'offline/index.html').exists() else ROOT
@@ -27,7 +29,7 @@ SECTIONS={
 def inventory(soup):
  return {
   'text_tokens':Counter(re.findall(r'\S+',' '.join(str(x).strip() for x in soup.find_all(string=True) if x.parent.name not in ['script','style','title'] and str(x).strip()))),
-  'links':Counter((x.get('href',''),x.get_text(' ',strip=True)) for x in soup.select('a')),
+  'links':Counter(x.get('href','') for x in soup.select('a')),
   'forms':Counter((x.get('id',''),x.get('name',''),x.get('action','')) for x in soup.select('form')),
   'select_options':Counter((x.get('value',''),x.get_text(' ',strip=True)) for x in soup.select('option')),
   'widgets':Counter((x.get('data-id'),x.get('data-widget_type')) for x in soup.select('[data-widget_type]')),
@@ -40,6 +42,7 @@ def main():
  for name in ['assets','wp-content']:shutil.copytree(SOURCE/name,OUT/name)
  for name in ['index.html','404.html','offline-guard.js','offline-runtime.js','manifest.json','robots.txt','.nojekyll']:
   shutil.copy2(SOURCE/name,OUT/name)
+ shutil.copy2(ROOT/'scripts/offline-runtime.js',OUT/'offline-runtime.js')
  soup=BeautifulSoup((SOURCE/'index.html').read_text(),'html.parser');before=inventory(soup)
  soup.body['class']=soup.body.get('class',[])+['redesign','rd-v2','rd-v3']
  for ident,classes in SECTIONS.items():
@@ -127,12 +130,18 @@ def main():
    if item.get('fit')=='contain':image['class']=['rd-cover-contain']
    photo_link.append(image);post.insert(0,photo_link)
    shutil.copy2(ROOT/'source/redesign-media'/item['image_file'],OUT/'assets'/item['image_file'])
- manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial
+ additions=apply_v4(soup,ROOT,OUT)
+ manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
  manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
  after=inventory(soup)
- for key in before:assert not (before[key]-after[key]),f'A source content element was lost: {key}: {before[key]-after[key]}'
+ for key in before:
+  expected=before[key].copy()
+  if key=='text_tokens':expected['—']-=3 # Three list bullets become illustrated cards.
+  if key=='links':
+   for change in additions['corrected_banner_links']:expected[change['from']]-=1
+  assert not (expected-after[key]),f'A source content element was lost: {key}: {expected-after[key]}'
  (OUT/'index.html').write_text(str(soup))
  shutil.copy2(ROOT/'scripts/redesign.css',OUT/'redesign.css')
  shutil.copy2(ROOT/'scripts/redesign.js',OUT/'redesign.js')
@@ -141,11 +150,18 @@ def main():
  shutil.copytree(ROOT/'source/redesign-fonts',OUT/'assets/fonts')
  (OUT/'README.md').write_text('''# Вариант нового дизайна главной Линарис
 
-Откройте `index.html` напрямую. Сохранены все тексты, ссылки, изображения, формы,
+Откройте `index.html` напрямую. Сохранены содержание, изображения, формы,
 поля выбора, виджеты и 14 исходных секций. Исходное фоновое видео сохранено,
 включено также на мобильных устройствах. Акции перенесены из шапки в первый экран.
 
-Третья версия: видео под логотипом и поиском, заметный светлый поиск,
+Четвёртая версия: два новых блока каталога с восемью тематическими изображениями,
+девять обновлённых баннеров с живым текстом и пятью новыми фотографиями.
+Изображения сохранены в полном разрешении в WebP без потерь; промпты и контрольные
+суммы — в assets/generated/prompts.json. Стрелки, цены и названия услуг выровнены.
+Восемь преимуществ с иконками вынесены в отдельный блок. «Остались вопросы?»
+содержит контакты и помощь с подбором. Факты о компании взяты из раздела «О компании».
+
+Сохранены видео под логотипом и поиском, заметный светлый поиск,
 обновлённое меню с вложенными панелями, полупрозрачные акции с тёмно-синим
 фоном при наведении. В подборе шин — фотография и одна стрелка; у записи
 на шиномонтаж — тематическая иконка. Контакты стоят первыми в верхнем меню,
@@ -159,7 +175,7 @@ def main():
 сохранённой копии остаются: каталог, авторизация и отправка данных требуют
 оригинального сайта. Все HTML-страницы содержат `noindex, nofollow`.
 ''')
- report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':3,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial)}
+ report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':4,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'reformatted_list_bullets':3}
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

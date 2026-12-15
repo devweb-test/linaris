@@ -49,7 +49,7 @@
     document.querySelectorAll('.rd-hero-title, .rd-hero-phones, .rd-hero-selector').forEach((node, i) => {
       node.animate([{opacity:0,transform:'translateY(22px)'},{opacity:1,transform:'translateY(0)'}], {duration:850,delay:i*100,easing:'cubic-bezier(.2,.8,.2,1)'});
     });
-    const cards = [...document.querySelectorAll('.rd-category-card, .rd-service-card, .rd-extra-card, .rd-story, .rd-benefits')];
+    const cards = [...document.querySelectorAll('.rd-category-card, .rd-catalog-card, .rd-advantage, .rd-service-card, .rd-extra-card, .rd-story, .rd-benefits')];
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (!entry.isIntersecting) return;
       const node = entry.target;

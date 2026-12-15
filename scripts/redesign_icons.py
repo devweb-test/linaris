@@ -27,6 +27,9 @@ PATHS={
  'tools':'<path d="m14 7 3 3 4-4a6 6 0 0 1-7 8l-7 7a2.8 2.8 0 0 1-4-4l7-7a6 6 0 0 1 8-7Z"/>',
  'car':'<path d="M4 17v3m16-3v3M3 17V11l3-6h12l3 6v6ZM3 11h18M6.5 14h1m9 0h1"/>',
  'sliders':'<path d="M5 3v3m0 4v11M12 3v9m0 4v5M19 3v3m0 4v11"/><rect x="3" y="6" width="4" height="4" rx="1"/><rect x="10" y="12" width="4" height="4" rx="1"/><rect x="17" y="6" width="4" height="4" rx="1"/>',
+ 'support':'<path d="M3 13v-2a9 9 0 0 1 18 0v2M5 11H3v7h4v-7Zm14 0h2v7h-4v-7Zm2 7a4 4 0 0 1-4 4h-3"/><path d="M11 21h3v2h-3z"/>',
+ 'history':'<path d="M3 10a9 9 0 1 1 2 9M3 4v6h6M12 7v5l3 2"/>',
+ 'clock':'<circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/>',
 }
 def svg(name,classes=''):
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="rd-icon {classes}" data-rd-icon="{name}">{PATHS[name]}</svg>'

@@ -178,6 +178,72 @@
       "fit": "cover"
     }
   ],
+  "redesign_v4": {
+    "catalog": [
+      {
+        "title": "Зимние шины",
+        "href": "https://linaris.ru/product-category/legkovye-shiny/?filter_sezonnost=winter&product_cat=legkovye-shiny&filter=1",
+        "image": "catalog-winter.webp"
+      },
+      {
+        "title": "Летние шины",
+        "href": "https://linaris.ru/product-category/legkovye-shiny/?filter_sezonnost=summer&product_cat=legkovye-shiny&filter=1",
+        "image": "catalog-summer.webp"
+      },
+      {
+        "title": "Для грузовых авто",
+        "href": "https://linaris.ru/product-category/gruzovye-shiny/",
+        "image": "catalog-truck.webp"
+      },
+      {
+        "title": "Для сельхозтехники",
+        "href": "https://linaris.ru/product-category/selskohozyajstvennye-shiny/",
+        "image": "catalog-agri.webp"
+      },
+      {
+        "title": "Легковые диски",
+        "href": "https://linaris.ru/product-category/legkovye-diski/",
+        "image": "catalog-wheels.webp"
+      },
+      {
+        "title": "Аккумуляторы",
+        "href": "https://linaris.ru/product-category/avtomobilnye-akkumulyatory/",
+        "image": "catalog-battery.webp"
+      },
+      {
+        "title": "Датчики давления",
+        "href": "https://linaris.ru/product-category/dop-oborudovanie/datchiki-davleniya-v-shinah/",
+        "image": "catalog-pressure.webp"
+      },
+      {
+        "title": "Автотовары",
+        "href": "https://linaris.ru/product-category/avtomobilnye-tovary/",
+        "image": "catalog-autogoods.webp"
+      }
+    ],
+    "advantages": 8,
+    "advantage_source": "https://linaris.ru/o-kompanii/",
+    "campaigns": 9,
+    "corrected_banner_links": [
+      {
+        "from": "https://linaris.ru/obsluzhivanie-avtoparkov-dlya-yuridicheskih-licz/",
+        "to": "https://linaris.ru/vakansii/"
+      },
+      {
+        "from": "https://linaris.ru/obsluzhivanie-avtoparkov-dlya-yuridicheskih-licz/",
+        "to": "https://linaris.ru/kontakty-i-kniga-zhalob/"
+      },
+      {
+        "from": "https://linaris.ru/obsluzhivanie-avtoparkov-dlya-yuridicheskih-licz/",
+        "to": "https://linaris.ru/vakansii/"
+      },
+      {
+        "from": "https://linaris.ru/obsluzhivanie-avtoparkov-dlya-yuridicheskih-licz/",
+        "to": "https://linaris.ru/kontakty-i-kniga-zhalob/"
+      }
+    ],
+    "generated_images": 13
+  },
   "redesign_fonts": {
     "family": "Manrope",
     "weight_range": "200 800",
