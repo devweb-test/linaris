@@ -1,0 +1,281 @@
+{
+  "retrieved": "2026-12-15",
+  "stores": [
+    {
+      "id": "1",
+      "address": "Нижний Новгород, ул. Ларина, д. 19Г кор. 6",
+      "url": "https://linaris.ru/magazin-shin-i-diskov-nizhnij-novgorod-ul-larina-d-19a/",
+      "phone": "+7(831)262-12-62",
+      "phones": [
+        "+7(831)262-12-62",
+        "+7(986)150-07-01"
+      ],
+      "email": "larina@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб — вс: 9:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Грузовой шиномонтаж",
+        "Правка дисков",
+        "Повторная ошиповка шин",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Сезонное хранение шин и дисков",
+        "Экспертиза шин",
+        "Установка датчиков давления",
+        "Автосервис"
+      ],
+      "auto_service": true,
+      "lat": 56.237582,
+      "lng": 44.003583,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?ll=44.003583%2C56.237582&z=17&l=stv%2Csta&panorama%5Bpoint%5D=44.004398%2C56.237964&panorama%5Bdirection%5D=198.402847%2C-4.071024&panorama%5Bspan%5D=120.000000%2C64.838060&panorama%5Bfull%5D=true",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9B%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%2C%20%D0%B4.%2019%D0%93%20%D0%BA%D0%BE%D1%80.%206&rtt=auto"
+    },
+    {
+      "id": "2",
+      "address": "Нижний Новгород, ул. Ивлиева, д. 22а",
+      "url": "https://linaris.ru/nizhnij-novgorod-ul-ivlieva-d-22a/",
+      "phone": "+7(831)266-00-13",
+      "phones": [
+        "+7(831)266-00-13",
+        "+7(986)150-07-05"
+      ],
+      "email": "ivlieva@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб — вс: 8:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Правка дисков",
+        "Развал и схождение колес",
+        "Заправка и ремонт кондиционеров",
+        "Повторная ошиповка шин",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Сезонное хранение шин и дисков",
+        "Установка датчиков давления",
+        "Автосервис",
+        "Регулировка фар"
+      ],
+      "auto_service": true,
+      "lat": 56.295215,
+      "lng": 44.053265,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=44.053265%2C56.295215&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgozMDc5NDcwMzY0Em_QoNC-0YHRgdC40Y8sINCd0LjQttC90LjQuSDQndC-0LLQs9C-0YDQvtC0LCDRg9C70LjRhtCwINC40LzQtdC90Lgg0JPQtdC90LXRgNCw0LvQsCDQmC7QlC4g0JjQstC70LjQtdCy0LAsIDIy0JAiCg2LNjBCFU0uYUI%2C&panorama%5Bdirection%5D=353.948442%2C0.672489&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=44.052793%2C56.295048&panorama%5Bspan%5D=116.422917%2C60.000000&source=serp_navig&tab=panorama&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%98%D0%B2%D0%BB%D0%B8%D0%B5%D0%B2%D0%B0%2C%20%D0%B4.%2022%D0%B0&rtt=auto"
+    },
+    {
+      "id": "3",
+      "address": "Нижний Новгород, ул. Коминтерна, д. 47Б",
+      "url": "https://linaris.ru/nizhnij-novgorod-ul-kominterna-d-47b/",
+      "phone": "+7(831)411-15-14",
+      "phones": [
+        "+7(831)411-15-14",
+        "+7(831)411-15-24",
+        "+7(915)933-76-05"
+      ],
+      "email": "cominterna@linaris.ru",
+      "hours": "Магазин: пн — пт: 9:00 — 21:00 сб — вс: 9:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Правка дисков",
+        "Развал и схождение колес",
+        "Заправка и ремонт кондиционеров",
+        "Повторная ошиповка шин",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Сезонное хранение шин и дисков",
+        "Установка датчиков давления",
+        "Автосервис",
+        "Регулировка фар"
+      ],
+      "auto_service": true,
+      "lat": 56.341019,
+      "lng": 43.87962,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=43.879620%2C56.341019&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1NzAwMTA5MxJS0KDQvtGB0YHQuNGPLCDQndC40LbQvdC40Lkg0J3QvtCy0LPQvtGA0L7QtCwg0YPQu9C40YbQsCDQmtC-0LzQuNC90YLQtdGA0L3QsCwgNDfQkSIKDbyEL0IVNF1hQg%2C%2C&panorama%5Bdirection%5D=12.063541%2C-2.113537&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=43.879413%2C56.340734&panorama%5Bspan%5D=116.422917%2C60.000000&source=serp_navig&tab=panorama&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D0%BC%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%2C%20%D0%B4.%2047%D0%91&rtt=auto"
+    },
+    {
+      "id": "4",
+      "address": "Нижний Новгород, ул. Электровозная, д. 7А",
+      "url": "https://linaris.ru/n-novgorod-ul-ehlektrovoznaya-d-7a/",
+      "phone": "+7(831)410-42-71",
+      "phones": [
+        "+7(831)410-42-71",
+        "+7(831)262-16-04"
+      ],
+      "email": "elektrovoznaya@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб: 9:00 — 17:00 вс: выходной",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Грузовой шиномонтаж",
+        "Ремонт грузовых автомобилей",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Замена масла",
+        "Замена тормозных колодок",
+        "Ремонт тентов"
+      ],
+      "auto_service": false,
+      "lat": 56.298662,
+      "lng": 43.864349,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=43.864349%2C56.298662&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgoxNjE0OTMzMDI5ElfQoNC-0YHRgdC40Y8sINCd0LjQttC90LjQuSDQndC-0LLQs9C-0YDQvtC0LCDQrdC70LXQutGC0YDQvtCy0L7Qt9C90LDRjyDRg9C70LjRhtCwLCA30JAiCg0YdS9CFdUxYUI%2C&panorama%5Bdirection%5D=272.935099%2C3.650655&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=43.865419%2C56.298122&panorama%5Bspan%5D=116.422917%2C60.000000&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%B7%D0%BD%D0%B0%D1%8F%2C%20%D0%B4.%207%D0%90&rtt=auto"
+    },
+    {
+      "id": "5",
+      "address": "Нижний Новгород, ул. Раевского, д. 2А",
+      "url": "https://linaris.ru/n-novgorod-ul-raevskogo-d-2a/",
+      "phone": "+7(831)297-27-05",
+      "phones": [
+        "+7(831)297-27-05",
+        "+7(910)870-31-90"
+      ],
+      "email": "rayevskogo@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб — вс: 8:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Правка дисков",
+        "Развал и схождение колес",
+        "Заправка и ремонт кондиционеров",
+        "Повторная ошиповка шин",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Сезонное хранение шин и дисков",
+        "Установка датчиков давления",
+        "Автосервис",
+        "Регулировка фар"
+      ],
+      "auto_service": true,
+      "lat": 56.257998,
+      "lng": 43.868823,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=43.868823%2C56.257998&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1Njk2MzY2OBJP0KDQvtGB0YHQuNGPLCDQndC40LbQvdC40Lkg0J3QvtCy0LPQvtGA0L7QtCwg0YPQu9C40YbQsCDQoNCw0LXQstGB0LrQvtCz0L4sIDLQkCIKDax5L0IVMAhhQg%2C%2C&panorama%5Bdirection%5D=54.765160%2C-3.458515&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=43.868118%2C56.257767&panorama%5Bspan%5D=116.422917%2C60.000000&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%A0%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B4.%202%D0%90&rtt=auto"
+    },
+    {
+      "id": "6",
+      "address": "с.п. Новинки ул. Приокская, д. 3",
+      "url": "https://linaris.ru/magazin-shin-i-diskov-p-novinki-ul-priokskaya-d-3/",
+      "phone": "+7 (831) 262-12-08",
+      "phones": [
+        "+7 (831) 262-12-08"
+      ],
+      "email": "novinki@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб — вс: 8:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Хранение шин",
+        "Ремонт подвески",
+        "Замена тормозных колодок и дисков",
+        "Установка и программирование датчиков давления колёс",
+        "Замена масла"
+      ],
+      "auto_service": false,
+      "lat": 56.199547,
+      "lng": 43.851761,
+      "coordinate_source": "https://yandex.ru/maps/org/linaris/17973982292/",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D1%81.%D0%BF.%20%D0%9D%D0%BE%D0%B2%D0%B8%D0%BD%D0%BA%D0%B8%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%B8%D0%BE%D0%BA%D1%81%D0%BA%D0%B0%D1%8F%2C%20%D0%B4.%203&rtt=auto",
+      "coordinate_accuracy": "business"
+    },
+    {
+      "id": "7",
+      "address": "г. Кстово ул. Магистральная, д. 26",
+      "url": "https://linaris.ru/g-kstovo-ul-magistralnaya-d-26/",
+      "phone": "+7(800)500-32-89",
+      "phones": [
+        "+7(800)500-32-89",
+        "+7(831)232-40-20"
+      ],
+      "email": "kstovo@linaris.ru",
+      "hours": "Магазин: пн — пт: 8:00 — 20:00 сб — вс: 8:00 — 18:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Правка дисков",
+        "Развал и схождение колес",
+        "Заправка и ремонт кондиционеров",
+        "Повторная ошиповка шин",
+        "Нарезка протектора шин",
+        "Ремонт шин",
+        "Сезонное хранение шин и дисков",
+        "Установка датчиков давления",
+        "Автосервис",
+        "Регулировка фар"
+      ],
+      "auto_service": true,
+      "lat": 56.145574,
+      "lng": 44.214754,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=44.214754%2C56.145574&mode=whatshere&panorama%5Bdirection%5D=198.001653%2C-4.323144&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=44.215626%2C56.146756&panorama%5Bspan%5D=87.328004%2C37.710401&whatshere%5Bpoint%5D=44.215545%2C56.145996&whatshere%5Bzoom%5D=17&z=16.4",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%B3.%20%D0%9A%D1%81%D1%82%D0%BE%D0%B2%D0%BE%20%D1%83%D0%BB.%20%D0%9C%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%2C%20%D0%B4.%2026&rtt=auto"
+    },
+    {
+      "id": "8",
+      "address": "г. Бор ул. Кольцова, д. 20",
+      "url": "https://linaris.ru/magazin-shin-i-diskov-g-bor-ul-kolczova-d-20/",
+      "phone": "+7(83159)99-500",
+      "phones": [
+        "+7(83159)99-500",
+        "+7(910)884-55-55"
+      ],
+      "email": null,
+      "hours": "Магазин: пн — пт: 9:00 — 18:00 сб — вс: 9:00 — 15:00",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Грузовой шиномонтаж",
+        "Ремонт шин"
+      ],
+      "auto_service": false,
+      "lat": 56.373016,
+      "lng": 44.057576,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=44.057576%2C56.373016&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgo0Njg5NTY1MTczEmDQoNC-0YHRgdC40Y8sINCd0LjQttC10LPQvtGA0L7QtNGB0LrQsNGPINC-0LHQu9Cw0YHRgtGMLCDQkdC-0YAsINGD0LvQuNGG0LAg0JrQvtC70YzRhtC-0LLQsCwgMjAiCg32OjBCFfh9YUI%2C&panorama%5Bdirection%5D=2.313608%2C-2.496575&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=44.057680%2C56.372696&panorama%5Bspan%5D=116.422917%2C60.000000&tab=panorama&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%B3.%20%D0%91%D0%BE%D1%80%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0%2C%20%D0%B4.%2020&rtt=auto"
+    },
+    {
+      "id": "9",
+      "address": "г. Павлово с. Б.Давыдово, ул. Дорожная, д. 66",
+      "url": "https://linaris.ru/g-pavlovo-s-b-davydovo-ul-dorozhnaya-d-66/",
+      "phone": "+7(83171)5-59-74",
+      "phones": [
+        "+7(83171)5-59-74",
+        "+7(915)947-82-87"
+      ],
+      "email": null,
+      "hours": "Магазин: пн — пт: 9:00 — 18:00 сб: 9:00 — 15:00 вс: выходной",
+      "services": [
+        "Продажа шин",
+        "Продажа дисков",
+        "Продажа АКБ",
+        "Легковой шиномонтаж",
+        "Грузовой шиномонтаж",
+        "Ремонт шин",
+        "Правка дисков",
+        "Замена тормозных колодок"
+      ],
+      "auto_service": false,
+      "lat": 55.949542,
+      "lng": 43.113339,
+      "coordinate_source": "https://yandex.ru/map-widget/v1/?l=stv%2Csta&ll=43.113339%2C55.949542&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgoxNDk5NTI4ODY0Er4B0KDQvtGB0YHQuNGPLCDQndC40LbQtdCz0L7RgNC-0LTRgdC60LDRjyDQvtCx0LvQsNGB0YLRjCwg0J_QsNCy0LvQvtCy0YHQutC40Lkg0LzRg9C90LjRhtC40L_QsNC70YzQvdGL0Lkg0L7QutGA0YPQsywg0YHQtdC70L4g0JHQvtC70YzRiNC-0LUg0JTQsNCy0YvQtNC-0LLQviwg0JTQvtGA0L7QttC90LDRjyDRg9C70LjRhtCwLCA2NiIKDRB0LEIVVcxfQg%2C%2C&panorama%5Bdirection%5D=152.662058%2C-3.842795&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=43.113031%2C55.949751&panorama%5Bspan%5D=116.422917%2C60.000000&tab=panorama&z=17.08",
+      "map_url": "https://yandex.ru/maps/?rtext=~%D0%B3.%20%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%BE%20%D1%81.%20%D0%91.%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%D0%BE%2C%20%D1%83%D0%BB.%20%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F%2C%20%D0%B4.%2066&rtt=auto"
+    }
+  ],
+  "tile_url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+}

@@ -30,6 +30,7 @@ PATHS={
  'support':'<path d="M3 13v-2a9 9 0 0 1 18 0v2M5 11H3v7h4v-7Zm14 0h2v7h-4v-7Zm2 7a4 4 0 0 1-4 4h-3"/><path d="M11 21h3v2h-3z"/>',
  'history':'<path d="M3 10a9 9 0 1 1 2 9M3 4v6h6M12 7v5l3 2"/>',
  'clock':'<circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/>',
+ 'offer':'<path d="M3 3h8l10 10-8 8L3 11Z"/><circle cx="7.5" cy="7.5" r="1"/><path d="m10 15 5-5m-4 0h.01M14 15h.01"/>',
 }
 def svg(name,classes=''):
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="rd-icon {classes}" data-rd-icon="{name}">{PATHS[name]}</svg>'

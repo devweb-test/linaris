@@ -1,0 +1,190 @@
+/* Compact navigation, untouched original banners and a light contact/footer area. */
+.redesign.rd-v3.rd-v5 .form-search {height:50px!important;min-height:50px!important;box-sizing:border-box;border-width:1px!important;border-radius:9px!important;align-items:stretch!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #site-header form.form-search {border-width:1px!important;}
+.redesign.rd-v3.rd-v5 #site-header .search-field,.redesign.rd-v3.rd-v5 .form-search .search-field {height:48px!important;font-size:14px!important;padding:0 16px!important;line-height:48px!important;}
+.redesign.rd-v3.rd-v5 #site-header .product-cat {height:48px!important;min-width:154px!important;margin-right:50px;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #site-header .product-cat-label {display:flex;align-items:center;justify-content:space-between;gap:6px;height:48px!important;line-height:48px!important;font-size:14px!important;padding:0 12px!important;}
+.redesign.rd-v3.rd-v5 #site-header .product-cat-label .merchant-svg-icon {display:inline-flex;align-items:center;margin:0!important;}
+.redesign.rd-v3.rd-v5 #site-header .product-cat-dd {height:48px!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #site-header .search-submit,.redesign.rd-v3.rd-v5 .form-search .search-submit {width:46px!important;height:46px!important;top:1px!important;right:1px!important;border-radius:7px!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #site-header .search-submit .rd-icon {width:23px!important;height:23px!important;}
+.redesign.rd-v3.rd-v5 #search-modal form.form-search {height:auto!important;min-height:0!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #search-modal .search-inner-content {display:grid!important;grid-template-columns:1fr;gap:12px;}
+.redesign.rd-v3.rd-v5 #search-modal .product-cat {height:50px!important;margin:0!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #search-modal .product-cat-label {height:50px!important;line-height:50px!important;font-size:14px!important;border-radius:8px;}
+.redesign.rd-v3.rd-v5 #search-modal .product-cat-dd {height:50px!important;font-size:14px!important;}
+.redesign.rd-v3.rd-v5 #search-modal .search-wrapper {height:50px!important;position:relative;border:1px solid #d5ded6;border-radius:8px;}
+.redesign.rd-v3.rd-v5 #search-modal .search-field {height:48px!important;line-height:48px!important;font-size:14px!important;padding:0 56px 0 14px!important;border:0!important;}
+.redesign.rd-v3.rd-v5 #search-modal .search-submit {width:46px!important;height:46px!important;top:1px!important;right:1px!important;font-size:14px!important;color:#fff!important;background:#f26122!important;border-radius:7px;}
+.redesign.rd-v3.rd-v5 #site-header .header-main {height:90px!important;}
+.redesign.rd-v3.rd-v5 #site-header .header-bottom {height:66px!important;}
+.redesign.rd-v3.rd-v5 #site-header .merchant-header-container {margin:0 auto!important;max-width:var(--rd-width)!important;}
+.redesign.rd-v3.rd-v5 #site-header .header-department {height:66px;display:flex;align-items:center;margin-right:25px!important;}
+.redesign.rd-v3.rd-v5 #site-header .department-icon {box-sizing:border-box;display:flex;align-items:center;height:50px!important;min-height:50px!important;max-height:50px!important;margin:0!important;padding:0 18px!important;line-height:1!important;gap:12px;border-radius:9px;}
+.redesign.rd-v3.rd-v5 #site-header .department-text {font-size:16px!important;line-height:1.3!important;}
+.redesign.rd-v3.rd-v5 #site-header .department-icon .rd-icon {width:25px!important;height:25px!important;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu > .nav-menu {justify-content:space-between;gap:18px;width:100%;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > li > a {font-size:16px!important;min-height:50px;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > .zapis > a {min-height:46px;padding:10px 14px!important;font-size:15px!important;}
+.redesign.rd-v3.rd-v5 #site-header .header-custom-text_2 > div {font-size:14px!important;line-height:1.6!important;}
+.redesign.rd-v3.rd-v5 #site-header .header-custom-text_2 .wplb_op {color:#eef5f8!important;opacity:1!important;font-weight:500;}
+.redesign.rd-v3.rd-v5 .rd-hero-phones h3 small {color:#e0eaf0!important;}
+.redesign.rd-v3.rd-v5 #topbar .topbar-right-items {gap:24px;}
+.redesign.rd-v3.rd-v5 #topbar .rd-topbar-promotion {display:inline-flex;align-items:center;align-self:center;gap:8px;flex-shrink:0;box-sizing:border-box;min-height:32px;height:32px;max-height:32px;padding:0 12px;border:1px solid #ff985770;border-radius:7px;background:#ff641d1f;color:#ffad7e!important;font-size:14px;font-weight:700;line-height:1.3;transition:background .25s,color .25s;}
+.redesign.rd-v3.rd-v5 #topbar .rd-topbar-promotion:hover {background:#f26122;color:#fff!important;}
+.redesign.rd-v3.rd-v5 #topbar .rd-topbar-promotion .rd-icon {width:20px;height:20px;}
+/* Equal menu widths, compact rows and natural text wrapping, without scroll bars. */
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > li > .dropdown-submenu {width:380px!important;min-width:380px!important;max-width:380px!important;max-height:none!important;height:auto!important;overflow:visible!important;padding:7px!important;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .dropdown-submenu > li {padding:0!important;margin:0!important;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .dropdown-submenu > li > a {display:block!important;box-sizing:border-box;width:100%;padding:8px 11px!important;white-space:normal!important;overflow-wrap:anywhere;line-height:1.4!important;font-size:14px!important;min-height:0!important;}
+.redesign.rd-v3.rd-v5 #primary-menu .rd-menu-address {display:block;}
+.redesign.rd-v3.rd-v5 #primary-menu .rd-menu-phone {display:block;font-size:12px;color:#687b85;margin-top:3px;}
+.redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > li:last-child > .dropdown-submenu {left:auto!important;right:0!important;}
+.redesign.rd-v3.rd-v5 #site-header .department-content {width:278px!important;}
+.redesign.rd-v3.rd-v5 #department-menu > ul {padding:5px!important;border-radius:10px 0 10px 10px;}
+.redesign.rd-v3.rd-v5 #department-menu > ul > li > a {font-size:14px!important;padding:11px 12px!important;gap:11px;min-height:43px;}
+.redesign.rd-v3.rd-v5 #department-menu > ul > li > a > .rd-icon {width:22px!important;height:22px!important;}
+.redesign.rd-v3.rd-v5 #department-menu > ul > li > .dropdown-submenu {width:490px!important;min-width:0!important;max-height:none!important;overflow:visible!important;padding:20px!important;background:#fff!important;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .mega-menu-content {gap:14px;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .menu_mega_title {font-size:20px!important;line-height:1.25!important;margin:0 0 3px!important;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .menu_get_car_tiers {font-style:normal!important;font-size:13px!important;line-height:1.4!important;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu * {font-style:normal!important;text-decoration:none!important;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .sub-menu > li > a {font-size:14px!important;line-height:1.4!important;padding:5px 8px!important;white-space:normal!important;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .menu_d_flex {gap:10px;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .menu_d_flex a {font-size:14px!important;padding:8px 10px!important;min-height:37px;gap:7px;}
+.redesign.rd-v3.rd-v5 #department-menu .dropdown-submenu .menu_d_flex svg {width:21px!important;height:21px!important;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul {display:flex!important;justify-content:space-between!important;gap:9px;border-top:1px solid #e8ede8!important;border-bottom:1px solid #e8ede8!important;padding:11px 0!important;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul li {flex:0 1 auto;margin:0!important;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul a {flex-direction:row;align-items:center;min-height:0;background:transparent!important;padding:4px 0!important;white-space:nowrap!important;gap:6px;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul img {width:18px;height:18px;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(3) ul a,.redesign.rd-v3.rd-v5 #department-menu .car_tires .mega-menu-content > div:nth-child(4) ul a {padding:4px 10px!important;font-size:13px!important;}
+.redesign.rd-v3.rd-v5 .rd-menu-corner {position:absolute;top:-4px;left:-4px;width:85px;height:85px;object-fit:contain;pointer-events:none;}
+.redesign.rd-v3.rd-v5 #department-menu .car_tires > ul,.redesign.rd-v3.rd-v5 #department-menu .this_is_rims > ul {padding-top:27px!important;}
+.redesign.rd-v3.rd-v5 #department-menu .this_is_trucks .sub-menu .sub-menu {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px;}
+.redesign.rd-v3.rd-v5 #department-menu .this_is_trucks .dropdown-toggle {font-size:15px!important;line-height:1.3!important;white-space:normal!important;}
+/* Original artwork is displayed at its real proportions and at most native size. */
+.redesign.rd-v3.rd-v5 .rd-campaigns {margin-top:32px!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns-desktop {display:block!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns-mobile {display:none!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .swiper {background:#fff!important;border-radius:16px!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .swiper-slide {height:244px!important;background:#fff!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .swiper-slide::after {display:none!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .rd-original-banner .swiper-slide-bg {display:flex!important;align-items:center;justify-content:center;position:absolute;inset:0!important;width:100%!important;height:100%!important;background:none!important;transform:none!important;}
+.redesign.rd-v3.rd-v5 .rd-original-banner-image {display:block!important;max-width:min(1170px,calc(100% - 112px))!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain!important;transform:none!important;filter:none!important;image-rendering:auto;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .rd-original-banner .swiper-slide-inner {inset:0!important;padding:0!important;display:block!important;width:100%!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button {width:42px!important;height:42px!important;top:50%!important;border-color:#dde5de!important;background:#fff!important;color:#1b303a!important;box-shadow:0 4px 18px #162b3510!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button:hover {background:#f26122!important;color:#fff!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button-prev {left:8px!important;}
+.redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button-next {right:8px!important;}
+/* Keep the tire photo visible on hover: never replace its background shorthand. */
+.redesign.rd-v3.rd-v5 .rd-hero-selector .lq-cta,.redesign.rd-v3.rd-v5 .rd-hero-selector .lq-cta:hover {background-color:#ff641d!important;background-image:linear-gradient(90deg,#ff641df2 10%,#ff641dca 60%,#ff641d80),var(--rd-cta-photo)!important;background-size:cover,310px auto!important;background-repeat:no-repeat!important;background-position:center,right -35px center!important;}
+/* Light footer with the existing brand and modern payment badges. */
+.redesign.rd-v3.rd-v5 #site-footer {background:#f8faf6!important;color:#263d48;}
+.redesign.rd-v3.rd-v5 #site-footer .footer-widgets {background:#f8faf6!important;border-top:1px solid #dde5de!important;padding:56px 0 42px!important;}
+.redesign.rd-v3.rd-v5 #site-footer .footer-widgets .row-flex {grid-template-columns:1.35fr 1fr 1.25fr 1fr;gap:45px;}
+.redesign.rd-v3.rd-v5 #site-footer .widget-title {color:#203641!important;font-size:17px!important;font-weight:700!important;line-height:1.4!important;letter-spacing:-.02em!important;text-transform:none!important;}
+.redesign.rd-v3.rd-v5 #site-footer a,.redesign.rd-v3.rd-v5 #site-footer a:visited {color:#344d59!important;font-size:16px!important;text-decoration:none!important;}
+.redesign.rd-v3.rd-v5 #site-footer a:hover,.redesign.rd-v3.rd-v5 #site-footer a:focus-visible {color:#c24915!important;background:transparent!important;}
+.redesign.rd-v3.rd-v5 #site-footer a span {color:inherit!important;}
+.redesign.rd-v3.rd-v5 #site-footer #block-4 p,.redesign.rd-v3.rd-v5 #site-footer #block-4 small {color:#60747d!important;}
+.redesign.rd-v3.rd-v5 #site-footer #block-4 p strong {color:#1e3440!important;}
+.redesign.rd-v3.rd-v5 #site-footer #block-4 > p:first-of-type {margin-top:20px!important;margin-bottom:16px!important;}
+.redesign.rd-v3.rd-v5 #site-footer #block-4 p strong[style] {font-size:25px!important;font-weight:700;}
+.redesign.rd-v3.rd-v5 #site-footer #block-4 small {font-size:14px!important;}
+.redesign.rd-v3.rd-v5 .rd-footer-logo {display:inline-block;width:210px;max-width:100%;}
+.redesign.rd-v3.rd-v5 .rd-footer-logo img {display:block;width:100%;height:auto;}
+.redesign.rd-v3.rd-v5 .rd-payment-legacy {display:none!important;}
+.redesign.rd-v3.rd-v5 .rd-payments {display:flex;gap:8px;flex-wrap:wrap;margin-top:15px;}
+.redesign.rd-v3.rd-v5 .rd-payment {display:grid;place-items:center;width:78px;height:44px;background:#fff;border:1px solid #dfe6df;border-radius:8px;}
+.redesign.rd-v3.rd-v5 .rd-payment svg {display:block;width:78px;height:44px;}
+.redesign.rd-v3.rd-v5 #site-footer .footer-main {background:#f1f5ee!important;border-color:#dde5dc!important;color:#526b76!important;}
+.redesign.rd-v3.rd-v5 #site-footer .copyright,.redesign.rd-v3.rd-v5 #site-footer .copyright * {color:#526b76!important;}
+.redesign.rd-v3.rd-v5 #site-footer .footer-extra,.redesign.rd-v3.rd-v5 #page > div[style*="background"] {background:#eef3eb!important;color:#667c84!important;}
+.redesign.rd-v3.rd-v5 #site-footer .footer-extra .custom-text {color:#667c84!important;}
+/* Store finder. Search and contact details work without a map connection. */
+.redesign.rd-v3.rd-v5 .rd-stores {width:calc(100% - 96px);max-width:var(--rd-width);margin:76px auto 0;color:#203641;}
+.redesign.rd-v3.rd-v5 .rd-stores-layout {display:grid;grid-template-columns:360px minmax(0,1fr);gap:24px;}
+.redesign.rd-v3.rd-v5 .rd-stores-sidebar {min-width:0;}
+.redesign.rd-v3.rd-v5 .rd-store-search {display:flex;align-items:center;gap:12px;height:50px;border:1px solid #ccd8d1;background:white;border-radius:9px;padding:0 15px;}
+.redesign.rd-v3.rd-v5 .rd-store-search .rd-icon {width:21px;height:21px;color:#647981;}
+.redesign.rd-v3.rd-v5 .rd-store-search input {width:100%;height:48px;min-width:0;background:transparent;border:0!important;box-shadow:none;padding:0;font-size:14px!important;color:#1c3542;}
+.redesign.rd-v3.rd-v5 .rd-store-filters {display:flex;gap:8px;margin:12px 0;}
+.redesign.rd-v3.rd-v5 .rd-store-filters button {flex:1;background:#eaf0e8;color:#4c6571;border:1px solid #d8e2d7;border-radius:7px;padding:8px 10px;font-size:13px;line-height:1.4;min-height:36px;}
+.redesign.rd-v3.rd-v5 .rd-store-filters button[aria-pressed="true"] {background:#fff0e7;border-color:#ef9c73;color:#b94715;}
+.redesign.rd-v3.rd-v5 .rd-store-count {font-size:13px;color:#67808b;margin:0 0 12px;}
+.redesign.rd-v3.rd-v5 .rd-store-list {max-height:470px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b9c9bc transparent;padding-right:6px;}
+.redesign.rd-v3.rd-v5 .rd-store {border:1px solid #dce5dc;border-radius:10px;margin-bottom:9px;background:#fff;overflow:hidden;}
+.redesign.rd-v3.rd-v5 .rd-store[hidden] {display:none!important;}
+.redesign.rd-v3.rd-v5 .rd-store summary {display:flex;align-items:center;gap:10px;list-style:none;padding:14px 12px;cursor:pointer;font-size:14px;line-height:1.4;color:#2c4552;}
+.redesign.rd-v3.rd-v5 .rd-store summary::-webkit-details-marker {display:none;}
+.redesign.rd-v3.rd-v5 .rd-store-number {display:grid;place-items:center;flex-shrink:0;width:25px;height:25px;font-size:12px;font-weight:700;border-radius:50%;background:#eef3ec;color:#4d6972;}
+.redesign.rd-v3.rd-v5 .rd-store-address {flex:1;min-width:0;}
+.redesign.rd-v3.rd-v5 .rd-store summary .rd-icon {width:17px;height:17px;flex-shrink:0;}
+.redesign.rd-v3.rd-v5 .rd-store[open] {border-color:#ed9d77;}
+.redesign.rd-v3.rd-v5 .rd-store[open] summary {background:#fff4ed;color:#b3481a;}
+.redesign.rd-v3.rd-v5 .rd-store[open] summary .rd-icon {transform:rotate(180deg);}
+.redesign.rd-v3.rd-v5 .rd-store-body {padding:3px 16px 18px 47px;}
+.redesign.rd-v3.rd-v5 .rd-store-phone {display:block;color:#203e4c;font-size:16px;font-weight:700;line-height:1.6;}
+.redesign.rd-v3.rd-v5 .rd-store-hours {font-size:13px;line-height:1.6;color:#677e86;margin:9px 0;}
+.redesign.rd-v3.rd-v5 .rd-store-hours span {display:block;}
+.redesign.rd-v3.rd-v5 .rd-store-tags {display:flex;flex-wrap:wrap;gap:5px;margin:9px 0 12px;}
+.redesign.rd-v3.rd-v5 .rd-store-tags span {padding:4px 7px;border-radius:5px;background:#f0f4ee;color:#4c6a73;font-size:11px;line-height:1.4;}
+.redesign.rd-v3.rd-v5 .rd-store-links {display:flex;gap:18px;}
+.redesign.rd-v3.rd-v5 .rd-store-links a {color:#bb4917;font-size:13px;font-weight:600;}
+.redesign.rd-v3.rd-v5 .rd-store-empty {padding:25px 20px;background:#fff;border:1px solid #dce5dc;border-radius:10px;}
+.redesign.rd-v3.rd-v5 .rd-store-empty p {font-size:15px;line-height:1.5;color:#637c86;}
+.redesign.rd-v3.rd-v5 .rd-store-empty button,.redesign.rd-v3.rd-v5 .rd-map-retry {background:#f26122;color:#fff;border:0;border-radius:8px;padding:12px 18px;font-size:14px;line-height:1.4;}
+.redesign.rd-v3.rd-v5 .rd-store-map-shell {height:600px;position:relative;overflow:hidden;border:1px solid #dce5dc;border-radius:14px;background:#edf2e8;}
+.redesign.rd-v3.rd-v5 .rd-store-map {width:100%;height:100%;background:#edf2e8;z-index:0;}
+.redesign.rd-v3.rd-v5 .rd-store-map .leaflet-tile {width:256px!important;height:256px!important;max-width:none!important;max-height:none!important;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback {position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:40px;text-align:center;background:radial-gradient(ellipse at 75% 15%,#fce5d2,transparent 58%),#f0f4eb;z-index:800;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback[hidden],.redesign.rd-v3.rd-v5 .rd-store-empty[hidden] {display:none!important;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback > .rd-icon {width:52px;height:52px;color:#e36125;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback h3 {font-size:27px;line-height:1.2;font-weight:700;color:#28434e;margin:4px 0 0;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback p {font-size:16px;line-height:1.6;max-width:390px;color:#6b8086;margin:0;}
+.redesign.rd-v3.rd-v5 .rd-map-fallback > a {font-size:13px;color:#a9512a;}
+.redesign.rd-v3.rd-v5 .rd-map-marker {background:transparent;border:0;}
+.redesign.rd-v3.rd-v5 .rd-map-marker > span {display:grid;place-items:center;width:34px;height:34px;background:#f26122;border:3px solid white;color:white;font-size:13px;font-weight:700;border-radius:50% 50% 50% 5px;transform:rotate(-45deg);box-shadow:0 3px 12px #20364140;}
+.redesign.rd-v3.rd-v5 .rd-map-marker-auto > span {background:#1b6871;}
+.redesign.rd-v3.rd-v5 .rd-map-marker b {display:block;transform:rotate(45deg);}
+.redesign.rd-v3.rd-v5 .rd-store-popup strong {display:block;font-size:14px;line-height:1.4;margin-bottom:8px;color:#263f4c;}
+.redesign.rd-v3.rd-v5 .rd-store-popup a {display:block;font-size:13px;color:#be4a16;margin:6px 0;}
+.redesign.rd-v3.rd-v5 .leaflet-control-attribution {font-size:10px!important;color:#637d87;}
+.redesign.rd-v3.rd-v5 .leaflet-control-attribution a {font-size:10px!important;color:#336679;}
+@media(min-width:1200px){
+ .redesign.rd-v3.rd-v5 .rd-hero {min-height:836px!important;padding-top:228px!important;}
+ .redesign.rd-v3.rd-v5 .rd-promotions {top:232px;}
+}
+@media(min-width:1200px) and (max-width:1279px){
+ .redesign.rd-v3.rd-v5 #site-header .department-text {font-size:15px!important;}
+ .redesign.rd-v3.rd-v5 #site-header .department-icon {padding:0 14px!important;gap:9px;}
+ .redesign.rd-v3.rd-v5 #site-header .header-department {margin-right:18px!important;}
+ .redesign.rd-v3.rd-v5 #site-header #primary-menu > .nav-menu {gap:10px;}
+ .redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > li > a {font-size:15px!important;}
+ .redesign.rd-v3.rd-v5 #site-header #primary-menu .nav-menu > .zapis > a {font-size:14px!important;padding:10px!important;}
+}
+@media(max-width:1199px){
+ .redesign.rd-v3.rd-v5 .rd-stores {width:calc(100% - 56px);}
+ .redesign.rd-v3.rd-v5 .rd-stores-layout {grid-template-columns:320px minmax(0,1fr);gap:20px;}
+ .redesign.rd-v3.rd-v5 #site-footer .footer-widgets .row-flex {grid-template-columns:1fr 1fr;gap:38px;}
+ .redesign.rd-v3.rd-v5 .rd-original-banner-image {max-width:calc(100% - 104px)!important;}
+ .redesign.rd-v3.rd-v5 .rd-campaigns .swiper-slide {height:auto!important;aspect-ratio:1170/244;min-height:150px;}
+}
+@media(max-width:767px){
+ .redesign.rd-v3.rd-v5 .rd-campaigns-desktop {display:none!important;}
+ .redesign.rd-v3.rd-v5 .rd-campaigns-mobile {display:block!important;width:calc(100% - 40px)!important;max-width:400px!important;margin-left:auto!important;margin-right:auto!important;}
+ .redesign.rd-v3.rd-v5 .rd-campaigns .swiper-slide {height:auto!important;aspect-ratio:1;min-height:0;}
+ .redesign.rd-v3.rd-v5 .rd-original-banner-image {max-width:100%!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain!important;}
+ .redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button {width:34px!important;height:34px!important;background:#fffffff2!important;top:50%!important;}
+ .redesign.rd-v3.rd-v5 .rd-campaigns .elementor-swiper-button .rd-icon {width:21px!important;height:21px!important;}
+ .redesign.rd-v3.rd-v5 .rd-hero-selector .lq-cta,.redesign.rd-v3.rd-v5 .rd-hero-selector .lq-cta:hover {background-size:cover,250px auto!important;background-position:center,right -75px center!important;}
+ .redesign.rd-v3.rd-v5 .rd-stores {width:calc(100% - 40px);margin-top:58px;}
+ .redesign.rd-v3.rd-v5 .rd-stores-layout {grid-template-columns:1fr;gap:22px;}
+ .redesign.rd-v3.rd-v5 .rd-store-list {max-height:420px;}
+ .redesign.rd-v3.rd-v5 .rd-store-map-shell {height:430px;}
+ .redesign.rd-v3.rd-v5 .rd-map-fallback {padding:24px;}
+ .redesign.rd-v3.rd-v5 .rd-map-fallback h3 {font-size:25px;}
+ .redesign.rd-v3.rd-v5 .rd-map-fallback p {font-size:15px;}
+ .redesign.rd-v3.rd-v5 #site-footer .footer-widgets-area:not(:first-child) {border-color:#dce5da!important;}
+ .redesign.rd-v3.rd-v5 #site-footer .widget-title {font-size:17px!important;}
+}

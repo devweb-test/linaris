@@ -242,7 +242,144 @@
         "to": "https://linaris.ru/kontakty-i-kniga-zhalob/"
       }
     ],
-    "generated_images": 13
+    "generated_images": 8
+  },
+  "redesign_v5": {
+    "stores": 9,
+    "auto_services": 5,
+    "banners": [
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-99d8ec1",
+        "file": "assets/c96e234f17759458e468.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-91491d3",
+        "file": "assets/0e10262ac856e42e641a.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-9c18747",
+        "file": "assets/d02e8813da79bdafc4b5.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-17de506",
+        "file": "assets/e60d9a351749a1ec3222.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-420b2a0",
+        "file": "assets/b4c65abc08577349af68.jpg",
+        "width": 1170,
+        "height": 245
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-399b04b",
+        "file": "assets/4c4e1d6663f5c9769a2e.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-77e7e75",
+        "file": "assets/634961ad38d660141376.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-32e7b73",
+        "file": "assets/df0d4e45a499717e4cab.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "75d8081",
+        "slide": "elementor-repeater-item-13b5680",
+        "file": "assets/8dbecac1c9c654ab8705.jpg",
+        "width": 1170,
+        "height": 244
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-99d8ec1",
+        "file": "assets/9b18fe6e24120b553665.jpg",
+        "width": 400,
+        "height": 390
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-91491d3",
+        "file": "assets/aaaa6bd4e875e46a7b50.jpg",
+        "width": 400,
+        "height": 390
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-9c18747",
+        "file": "assets/f24add352c6a17681405.jpg",
+        "width": 400,
+        "height": 390
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-17de506",
+        "file": "assets/9c6be00aa9bb52e28224.jpg",
+        "width": 390,
+        "height": 400
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-420b2a0",
+        "file": "assets/8e88a3d3626ea354592c.jpg",
+        "width": 390,
+        "height": 400
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-399b04b",
+        "file": "assets/7ef1276c806edad3b456.jpg",
+        "width": 400,
+        "height": 390
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-77e7e75",
+        "file": "assets/fe51867ac9e4c8e41de9.jpg",
+        "width": 400,
+        "height": 390
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-5e5919b",
+        "file": "assets/85f2b162f5e1a680831c.jpg",
+        "width": 390,
+        "height": 400
+      },
+      {
+        "group": "7c19700",
+        "slide": "elementor-repeater-item-f1e6ef7",
+        "file": "assets/2aa7bd1e7cade60bcb03.jpg",
+        "width": 390,
+        "height": 400
+      }
+    ],
+    "banner_artwork": "original source files, no recompression",
+    "search_height": 50,
+    "search_font": 14,
+    "map_provider": "OpenStreetMap / Leaflet 1.9.4",
+    "map_requires_internet": true
   },
   "redesign_fonts": {
     "family": "Manrope",

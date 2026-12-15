@@ -7,9 +7,11 @@ from bs4 import BeautifulSoup
 try:
  from .redesign_icons import svg,SELECTORS,PATHS
  from .redesign_sections import apply_v4
+ from .redesign_v5 import apply_v5
 except ImportError:
  from redesign_icons import svg,SELECTORS,PATHS
  from redesign_sections import apply_v4
+ from redesign_v5 import apply_v5
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'offline' if (ROOT/'offline/index.html').exists() else ROOT
@@ -131,7 +133,10 @@ def main():
    photo_link.append(image);post.insert(0,photo_link)
    shutil.copy2(ROOT/'source/redesign-media'/item['image_file'],OUT/'assets'/item['image_file'])
  additions=apply_v4(soup,ROOT,OUT)
+ refinements=apply_v5(soup,ROOT,SOURCE,OUT)
+ additions['generated_images']=8
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
+ manifest['redesign_v5']=refinements
  manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -150,32 +155,28 @@ def main():
  shutil.copytree(ROOT/'source/redesign-fonts',OUT/'assets/fonts')
  (OUT/'README.md').write_text('''# Вариант нового дизайна главной Линарис
 
-Откройте `index.html` напрямую. Сохранены содержание, изображения, формы,
-поля выбора, виджеты и 14 исходных секций. Исходное фоновое видео сохранено,
-включено также на мобильных устройствах. Акции перенесены из шапки в первый экран.
+Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
+виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Четвёртая версия: два новых блока каталога с восемью тематическими изображениями,
-девять обновлённых баннеров с живым текстом и пятью новыми фотографиями.
-Изображения сохранены в полном разрешении в WebP без потерь; промпты и контрольные
-суммы — в assets/generated/prompts.json. Стрелки, цены и названия услуг выровнены.
-Восемь преимуществ с иконками вынесены в отдельный блок. «Остались вопросы?»
-содержит контакты и помощь с подбором. Факты о компании взяты из раздела «О компании».
+Версия 5: поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
+заметная ссылка «Акции», светлый футер с логотипом и векторными знаками оплаты.
+Исходные баннеры расположены сразу после подбора; файлы не пережимаются,
+изображения не обрезаются и не увеличиваются сверх их исходного размера.
 
-Сохранены видео под логотипом и поиском, заметный светлый поиск,
-обновлённое меню с вложенными панелями, полупрозрачные акции с тёмно-синим
-фоном при наведении. В подборе шин — фотография и одна стрелка; у записи
-на шиномонтаж — тематическая иконка. Контакты стоят первыми в верхнем меню,
-доставка ведёт на исходную страницу. Шрифт Manrope (200–800), включая кириллицу,
-сохранён локально, лицензия — в assets/fonts/OFL.txt.
-Сохранены тёмный первый экран и шапка, более крупные шрифты и элементы,
-единый набор современных SVG-иконок, анимация появления и эффекты наведения.
-Тексты и структура сохранены. Фотографии услуг оформлены с новым кадрированием
-и плавным приближением; исходное видео не изменено.
-Меню, слайдеры и локальные окна продолжают работать. Серверные ограничения
-сохранённой копии остаются: каталог, авторизация и отправка данных требуют
-оригинального сайта. Все HTML-страницы содержат `noindex, nofollow`.
+Сохранены два блока каталога, восемь иллюстраций товаров, отдельные новости
+и статьи с обложками, восемь преимуществ и блок «Остались вопросы?».
+
+Девять магазинов доступны в поиске и фильтре автосервиса. Контакты, телефоны
+и график работают офлайн. Для карты требуется интернет; без него показывается
+блок той же высоты. Карта повторно загружается при восстановлении соединения
+или по кнопке. Библиотека Leaflet сохранена локально, тайлы OpenStreetMap
+загружаются только для просматриваемой карты и не входят в архив.
+
+Меню, слайдеры, локальные окна и фильтры продолжают работать. Каталог,
+авторизация, чат и отправка данных требуют основного сайта; в этой копии данные
+форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
- report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':4,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'reformatted_list_bullets':3}
+ report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

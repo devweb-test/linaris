@@ -1,0 +1,453 @@
+{
+  "assets": {
+    "assets/c96e234f17759458e468.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/0e10262ac856e42e641a.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/d02e8813da79bdafc4b5.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/e60d9a351749a1ec3222.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/b4c65abc08577349af68.jpg": {
+      "width": 1170,
+      "height": 245
+    },
+    "assets/4c4e1d6663f5c9769a2e.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/634961ad38d660141376.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/df0d4e45a499717e4cab.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/8dbecac1c9c654ab8705.jpg": {
+      "width": 1170,
+      "height": 244
+    },
+    "assets/9b18fe6e24120b553665.jpg": {
+      "width": 400,
+      "height": 390
+    },
+    "assets/aaaa6bd4e875e46a7b50.jpg": {
+      "width": 400,
+      "height": 390
+    },
+    "assets/f24add352c6a17681405.jpg": {
+      "width": 400,
+      "height": 390
+    },
+    "assets/9c6be00aa9bb52e28224.jpg": {
+      "width": 390,
+      "height": 400
+    },
+    "assets/8e88a3d3626ea354592c.jpg": {
+      "width": 390,
+      "height": 400
+    },
+    "assets/7ef1276c806edad3b456.jpg": {
+      "width": 400,
+      "height": 390
+    },
+    "assets/fe51867ac9e4c8e41de9.jpg": {
+      "width": 400,
+      "height": 390
+    },
+    "assets/85f2b162f5e1a680831c.jpg": {
+      "width": 390,
+      "height": 400
+    },
+    "assets/2aa7bd1e7cade60bcb03.jpg": {
+      "width": 390,
+      "height": 400
+    }
+  },
+  "policy": "Original site campaign artwork, full files, no recompression. Desktop display never exceeds native width. Mobile originals use their own aspect ratio.",
+  "media_audit": {
+    "https://linaris.ru/wp-content/uploads/2026/12/menedzher-1-mob-dzhpg.jpg": {
+      "dimensions": [
+        390,
+        400
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/menedzher-1-dzhpg.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/09/menedzher.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/09/1170-na-244-g.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/09/1170-na-244-c.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-gislaved-2.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-cordiant-2.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-gislaved-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-cordiant-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-gislaved.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/1170-na-244-cordiant.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/trejdin-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/torm-zhidkost-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/skidka1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/razval-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/zamena-kolodok-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/03/zamena-antifriza-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/02/63e9765ac5e311f0a2ad2cea7f780a2f_f89efb19117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/02/46dc221dc5e311f0a2ad2cea7f780a2f_b1c39238117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/02/23eb495dc5e011f0a2ad2cea7f780a2f_3679d8ac117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/02/84f7d85cc5df11f0a2ad2cea7f780a2f_1f3d2f06117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/02/2d19978ac53211f0a2ad2cea7f780a2f_069280b5117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2023/07/45b1d569f53311ea9452049226c06598_b1c391a8117011f1a2c22cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/09/gislaved-zima-1170-na-244-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/09/gislaved-zima-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/09/torero-zima-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/09/kordiant-zima-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/06/1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/torero-1170-na-244-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/gislaved-1170-na-244-2.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/1-kordiant-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/ban-na-sajt1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/torero-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/gislaved-1170-na-244-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/gislaved-1170-na-244.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2024/06/kordiant1170-na-244-1.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2024/11/10b2cad6f54111ea9452049226c06598_249d1170ac1b11efa2642cea7f780a2f.jpg": {
+      "dimensions": [
+        600,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2024/07/trejd-in-1170-na-422.jpg": {
+      "dimensions": [
+        1170,
+        422
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2023/07/1170.jpg": {
+      "dimensions": [
+        400,
+        268
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/grafik-nov-mob.-dzhpg.jpg": {
+      "dimensions": [
+        390,
+        400
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/grafik-novogodnij-dzhpg.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/banner-3-mob.-dzhpg.jpg": {
+      "dimensions": [
+        390,
+        400
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/banner-3-dzhpg.jpg": {
+      "dimensions": [
+        1170,
+        244
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/banner-2-moyu-dzhpg.jpg": {
+      "dimensions": [
+        390,
+        400
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2026/12/banner2-dzhpg.jpg": {
+      "dimensions": [
+        1170,
+        245
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2025/03/banner-imidzh-scaled.jpg": {
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2022/11/banner-lookbook-menu-2.jpg": {
+      "dimensions": [
+        590,
+        341
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2022/11/banner-lookbook-menu.jpg": {
+      "dimensions": [
+        530,
+        600
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2022/11/bannershop.jpg": {
+      "dimensions": [
+        1900,
+        562
+      ],
+      "original": null
+    },
+    "https://linaris.ru/wp-content/uploads/2022/11/banner90x.jpg": {
+      "dimensions": [
+        247,
+        500
+      ],
+      "original": null
+    }
+  },
+  "slides": {
+    "75d8081": {
+      "elementor-repeater-item-99d8ec1": "assets/c96e234f17759458e468.jpg",
+      "elementor-repeater-item-91491d3": "assets/0e10262ac856e42e641a.jpg",
+      "elementor-repeater-item-9c18747": "assets/d02e8813da79bdafc4b5.jpg",
+      "elementor-repeater-item-17de506": "assets/e60d9a351749a1ec3222.jpg",
+      "elementor-repeater-item-420b2a0": "assets/b4c65abc08577349af68.jpg",
+      "elementor-repeater-item-399b04b": "assets/4c4e1d6663f5c9769a2e.jpg",
+      "elementor-repeater-item-77e7e75": "assets/634961ad38d660141376.jpg",
+      "elementor-repeater-item-32e7b73": "assets/df0d4e45a499717e4cab.jpg",
+      "elementor-repeater-item-13b5680": "assets/8dbecac1c9c654ab8705.jpg"
+    },
+    "7c19700": {
+      "elementor-repeater-item-99d8ec1": "assets/9b18fe6e24120b553665.jpg",
+      "elementor-repeater-item-91491d3": "assets/aaaa6bd4e875e46a7b50.jpg",
+      "elementor-repeater-item-9c18747": "assets/f24add352c6a17681405.jpg",
+      "elementor-repeater-item-17de506": "assets/9c6be00aa9bb52e28224.jpg",
+      "elementor-repeater-item-420b2a0": "assets/8e88a3d3626ea354592c.jpg",
+      "elementor-repeater-item-399b04b": "assets/7ef1276c806edad3b456.jpg",
+      "elementor-repeater-item-77e7e75": "assets/fe51867ac9e4c8e41de9.jpg",
+      "elementor-repeater-item-5e5919b": "assets/85f2b162f5e1a680831c.jpg",
+      "elementor-repeater-item-f1e6ef7": "assets/2aa7bd1e7cade60bcb03.jpg"
+    }
+  }
+}

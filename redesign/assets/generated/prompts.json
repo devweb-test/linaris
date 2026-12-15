@@ -88,61 +88,6 @@
       "lossless": true,
       "png_sha256": "4d303b5a459f25838a06dc7db9aecefbe4447616ed5463ace745e7dd90854790",
       "webp_sha256": "bc277e7badbf7bc291c43bf6308b35f657479390df36a579659db54bf5a3d945"
-    },
-    {
-      "key": "banner-winter",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: Four premium unbranded black winter car tires with beautiful graphite alloy rims, arranged as a precise dramatic product still life on a very dark navy studio floor. Realistic tiny winter sipes, subtle frost on the furthest tread, a restrained warm orange rim light from the right and cool studio light from the left. Products occupy the RIGHT two thirds; left third is dark negative space. No snowflake sculpture or sun.",
-      "file": "banner-winter.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "0e35bcced791a453759159cf9bd884399610e156d4950bfa9b738b898a77f5b5",
-      "webp_sha256": "e0b8d456b2516f59d1982fdc13444da1b12960ef8894afed3515e97729e2baef"
-    },
-    {
-      "key": "banner-manager",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A friendly professional male automotive sales consultant in his early thirties wearing a dark navy smart shirt, holding a slim tablet, standing in a beautiful contemporary tire showroom with soft-focus rows of tires and clean glass. Natural confident smile, believable hands. Subject on RIGHT third, medium portrait, left half of composition has softly blurred navy showroom and negative space. Restrained warm orange showroom lighting.",
-      "file": "banner-manager.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "ff9446a68898dde954f38d974af604b759efa9445736aa7eed231bfef8f5b564",
-      "webp_sha256": "5e0feea92ca5ddc774d4811dc04439fac41f0d7247f1f37a46b63489bb43eedb"
-    },
-    {
-      "key": "banner-technician",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A skilled friendly male tire-service technician about 40, wearing pristine dark navy workwear with orange shoulder panels and black gloves, standing naturally next to a modern tire changing machine with a black wheel. Clean premium modern service workshop, authentic accurate tools, soft-focus background, no customers. Subject on RIGHT third, medium portrait, left half dark workshop negative space. Natural anatomy and hands, crisp fabric and rubber textures.",
-      "file": "banner-technician.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "b31db6714f2f8c2ab1ad21b443c19a4a1e01fe9f78d364b3827cf598171e39a4",
-      "webp_sha256": "b0cc2557e0805f0fdc11b71087daadb23dba5eddb745fa6506c3434d4004b1f1"
-    },
-    {
-      "key": "banner-fleet",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A premium editorial automotive photograph of a spotless modern white commercial delivery truck and a graphite passenger car parked in front of a contemporary automotive service center at blue hour, framed three-quarter front. Restrained orange architecture lighting, realistic wheels, glass and headlights. Vehicles on RIGHT two thirds; LEFT third softly blurred dark navy building negative space. No people or writing.",
-      "file": "banner-fleet.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "3216290cc1e6ac675cb172c89d1ce52e910770af56172712ca87def0bb7dfe7d",
-      "webp_sha256": "50b7cc64a4c7ecc8254175df20cd640a3e6c377ccde0e34183eb4755b9bb9a69"
-    },
-    {
-      "key": "banner-holiday",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A beautiful close view of the front wheel of a graphite passenger car on a pristine snowy ground, premium dark alloy rim and authentic black winter tire, subtle tasteful warm Christmas string-light bokeh and fir branches in far background. Realistic winter dusk product advertising photography. Wheel on RIGHT half, left half dark navy atmospheric negative space. Elegant, no tiny people, no ornaments blocking wheel, no text.",
-      "file": "banner-holiday.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "f94b0714effb03313ff4a43ffb5e3edab98e2eaa1547b4f56fa4aee75922848c",
-      "webp_sha256": "5f08de05d849997b70cae73e6d96493f0b1873f3649b659d00f16ad198e1ff59"
     }
   ]
 }

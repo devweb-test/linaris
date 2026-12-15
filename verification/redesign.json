@@ -1,9 +1,9 @@
 {
   "date": "2026-12-15",
-  "design_version": 4,
+  "design_version": 5,
   "variant_url": "https://devweb-test.github.io/linaris/redesign/",
   "browser": "Chromium 156 / Linux",
-  "delivery": "file: with network disabled",
+  "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
     "all_content_preserved": true,
     "sections": 14,
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 4,
+    "design_version": 5,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -88,7 +88,144 @@
           "to": "https://linaris.ru/kontakty-i-kniga-zhalob/"
         }
       ],
-      "generated_images": 13
+      "generated_images": 8
+    },
+    "refinements": {
+      "stores": 9,
+      "auto_services": 5,
+      "banners": [
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-99d8ec1",
+          "file": "assets/c96e234f17759458e468.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-91491d3",
+          "file": "assets/0e10262ac856e42e641a.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-9c18747",
+          "file": "assets/d02e8813da79bdafc4b5.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-17de506",
+          "file": "assets/e60d9a351749a1ec3222.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-420b2a0",
+          "file": "assets/b4c65abc08577349af68.jpg",
+          "width": 1170,
+          "height": 245
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-399b04b",
+          "file": "assets/4c4e1d6663f5c9769a2e.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-77e7e75",
+          "file": "assets/634961ad38d660141376.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-32e7b73",
+          "file": "assets/df0d4e45a499717e4cab.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "75d8081",
+          "slide": "elementor-repeater-item-13b5680",
+          "file": "assets/8dbecac1c9c654ab8705.jpg",
+          "width": 1170,
+          "height": 244
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-99d8ec1",
+          "file": "assets/9b18fe6e24120b553665.jpg",
+          "width": 400,
+          "height": 390
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-91491d3",
+          "file": "assets/aaaa6bd4e875e46a7b50.jpg",
+          "width": 400,
+          "height": 390
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-9c18747",
+          "file": "assets/f24add352c6a17681405.jpg",
+          "width": 400,
+          "height": 390
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-17de506",
+          "file": "assets/9c6be00aa9bb52e28224.jpg",
+          "width": 390,
+          "height": 400
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-420b2a0",
+          "file": "assets/8e88a3d3626ea354592c.jpg",
+          "width": 390,
+          "height": 400
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-399b04b",
+          "file": "assets/7ef1276c806edad3b456.jpg",
+          "width": 400,
+          "height": 390
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-77e7e75",
+          "file": "assets/fe51867ac9e4c8e41de9.jpg",
+          "width": 400,
+          "height": 390
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-5e5919b",
+          "file": "assets/85f2b162f5e1a680831c.jpg",
+          "width": 390,
+          "height": 400
+        },
+        {
+          "group": "7c19700",
+          "slide": "elementor-repeater-item-f1e6ef7",
+          "file": "assets/2aa7bd1e7cade60bcb03.jpg",
+          "width": 390,
+          "height": 400
+        }
+      ],
+      "banner_artwork": "original source files, no recompression",
+      "search_height": 50,
+      "search_font": 14,
+      "map_provider": "OpenStreetMap / Leaflet 1.9.4",
+      "map_requires_internet": true
     },
     "reformatted_list_bullets": 3
   },
@@ -96,7 +233,7 @@
   "viewports": [
     {
       "viewport": 1440,
-      "page_height": 7769,
+      "page_height": 8231,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -111,9 +248,9 @@
           "category": "18px",
           "story": "23px",
           "date": "15px",
-          "footer": "17px"
+          "footer": "16px"
         },
-        "icons": 130,
+        "icons": 89,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -123,7 +260,7 @@
     },
     {
       "viewport": 1024,
-      "page_height": 9000,
+      "page_height": 9418,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -138,9 +275,9 @@
           "category": "18px",
           "story": "21px",
           "date": "15px",
-          "footer": "17px"
+          "footer": "16px"
         },
-        "icons": 130,
+        "icons": 89,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -150,7 +287,7 @@
     },
     {
       "viewport": 768,
-      "page_height": 9517,
+      "page_height": 9905,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -165,9 +302,9 @@
           "category": "18px",
           "story": "21px",
           "date": "15px",
-          "footer": "17px"
+          "footer": "16px"
         },
-        "icons": 130,
+        "icons": 89,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -177,7 +314,7 @@
     },
     {
       "viewport": 390,
-      "page_height": 14408,
+      "page_height": 15324,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -192,9 +329,9 @@
           "category": "18px",
           "story": "23px",
           "date": "16px",
-          "footer": "18px"
+          "footer": "16px"
         },
-        "icons": 130,
+        "icons": 89,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -204,7 +341,7 @@
     },
     {
       "viewport": 320,
-      "page_height": 17334,
+      "page_height": 18165,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -219,9 +356,9 @@
           "category": "18px",
           "story": "22px",
           "date": "16px",
-          "footer": "18px"
+          "footer": "16px"
         },
-        "icons": 130,
+        "icons": 89,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -231,7 +368,7 @@
     }
   ],
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 524 local references resolved",
+  "static_check": "PASS: 535 local references resolved",
   "interactions": [
     {
       "viewport": 1440,
@@ -317,754 +454,310 @@
       "failed_resources": []
     }
   ],
-  "sections": [
+  "refinements": [
     {
       "viewport": 1440,
       "checks": {
-        "catalogLinksFromMenu": true,
-        "catalogGroups": true,
-        "separateAdvantages": true,
-        "callablePhones": true,
-        "chatBoundaryExplained": true,
-        "allBannerCopyFits": true,
-        "allBannersHaveNewArtwork": true,
-        "arrowsCentered": true,
-        "serviceBadgesAligned": true,
-        "serviceTitlesAligned": true,
-        "serviceRowsAligned": true
+        "search50px14px": true,
+        "catalogAligned50px": true,
+        "clearPhoneLabels": true,
+        "promotionsLink": true,
+        "primaryMenus380pxNoScroll": true,
+        "catalogMenus490pxNoScroll": true,
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "footerOrangeHover": true,
+        "noHorizontalScroll": true
       },
-      "campaigns": [
-        {
-          "campaign": "99d8ec1",
-          "fits": true,
-          "height": 283.8125,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "91491d3",
-          "fits": true,
-          "height": 237.15625,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "9c18747",
-          "fits": true,
-          "height": 237.15625,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "17de506",
-          "fits": true,
-          "height": 283.8125,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-manager.webp\")"
-        },
-        {
-          "campaign": "420b2a0",
-          "fits": true,
-          "height": 237.15625,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "399b04b",
-          "fits": true,
-          "height": 237.15625,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "77e7e75",
-          "fits": true,
-          "height": 312.3125,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-fleet.webp\")"
-        },
-        {
-          "campaign": "32e7b73",
-          "fits": true,
-          "height": 283.8125,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "13b5680",
-          "fits": true,
-          "height": 286.65625,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-holiday.webp\")"
-        }
-      ],
-      "services": [
-        {
-          "top": 290.21875,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 290.21875,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 290.21875,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 290.21875,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        }
-      ]
+      "errors": [],
+      "external_requests": []
     },
     {
       "viewport": 1280,
       "checks": {
-        "catalogLinksFromMenu": true,
-        "catalogGroups": true,
-        "separateAdvantages": true,
-        "callablePhones": true,
-        "chatBoundaryExplained": true,
-        "allBannerCopyFits": true,
-        "allBannersHaveNewArtwork": true,
-        "arrowsCentered": true,
-        "serviceBadgesAligned": true,
-        "serviceTitlesAligned": true,
-        "serviceRowsAligned": true
+        "search50px14px": true,
+        "catalogAligned50px": true,
+        "clearPhoneLabels": true,
+        "promotionsLink": true,
+        "primaryMenus380pxNoScroll": true,
+        "catalogMenus490pxNoScroll": true,
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "footerOrangeHover": true,
+        "noHorizontalScroll": true
       },
-      "campaigns": [
-        {
-          "campaign": "99d8ec1",
-          "fits": true,
-          "height": 273.4375,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "91491d3",
-          "fits": true,
-          "height": 231.96875,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "9c18747",
-          "fits": true,
-          "height": 231.96875,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "17de506",
-          "fits": true,
-          "height": 273.4375,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-manager.webp\")"
-        },
-        {
-          "campaign": "420b2a0",
-          "fits": true,
-          "height": 273.4375,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "399b04b",
-          "fits": true,
-          "height": 231.96875,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "77e7e75",
-          "fits": true,
-          "height": 301.9375,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-fleet.webp\")"
-        },
-        {
-          "campaign": "32e7b73",
-          "fits": true,
-          "height": 273.4375,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "13b5680",
-          "fits": true,
-          "height": 281.46875,
-          "slideHeight": 510,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-holiday.webp\")"
-        }
-      ],
-      "services": [
-        {
-          "top": 580.3125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 580.3125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 580.3125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 580.3125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        }
-      ]
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 1200,
+      "checks": {
+        "search50px14px": true,
+        "catalogAligned50px": true,
+        "clearPhoneLabels": true,
+        "promotionsLink": true,
+        "primaryMenus380pxNoScroll": true,
+        "catalogMenus490pxNoScroll": true,
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "footerOrangeHover": true,
+        "noHorizontalScroll": true
+      },
+      "errors": [],
+      "external_requests": []
     },
     {
       "viewport": 768,
       "checks": {
-        "catalogLinksFromMenu": true,
-        "catalogGroups": true,
-        "separateAdvantages": true,
-        "callablePhones": true,
-        "chatBoundaryExplained": true,
-        "allBannerCopyFits": true,
-        "allBannersHaveNewArtwork": true,
-        "arrowsCentered": true,
-        "serviceBadgesAligned": true,
-        "serviceTitlesAligned": true,
-        "serviceRowsAligned": true
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "footerOrangeHover": true,
+        "noHorizontalScroll": true
       },
-      "campaigns": [
-        {
-          "campaign": "99d8ec1",
-          "fits": true,
-          "height": 307.125,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "91491d3",
-          "fits": true,
-          "height": 289.25,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "9c18747",
-          "fits": true,
-          "height": 317.75,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "17de506",
-          "fits": true,
-          "height": 335.625,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-manager.webp\")"
-        },
-        {
-          "campaign": "420b2a0",
-          "fits": true,
-          "height": 296.75,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "399b04b",
-          "fits": true,
-          "height": 229.375,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "77e7e75",
-          "fits": true,
-          "height": 325.25,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-fleet.webp\")"
-        },
-        {
-          "campaign": "32e7b73",
-          "fits": true,
-          "height": 356.625,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "13b5680",
-          "fits": true,
-          "height": 317.75,
-          "slideHeight": 570,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-holiday.webp\")"
-        }
-      ],
-      "services": [
-        {
-          "top": 68.03125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 68.03125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 512.03125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        },
-        {
-          "top": 512.03125,
-          "height": 420,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 290,
-          "textY": 330,
-          "textFits": true
-        }
-      ]
+      "errors": [],
+      "external_requests": []
     },
     {
       "viewport": 390,
       "checks": {
-        "catalogLinksFromMenu": true,
-        "catalogGroups": true,
-        "separateAdvantages": true,
-        "callablePhones": true,
-        "chatBoundaryExplained": true,
-        "allBannerCopyFits": true,
-        "allBannersHaveNewArtwork": true,
-        "arrowsCentered": true,
-        "serviceBadgesAligned": true,
-        "serviceTitlesAligned": true,
-        "serviceRowsAligned": true
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "noHorizontalScroll": true
       },
-      "campaigns": [
-        {
-          "campaign": "99d8ec1",
-          "fits": true,
-          "height": 300.65625,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "91491d3",
-          "fits": true,
-          "height": 291.4375,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "9c18747",
-          "fits": true,
-          "height": 291.4375,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "17de506",
-          "fits": true,
-          "height": 306.65625,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-manager.webp\")"
-        },
-        {
-          "campaign": "420b2a0",
-          "fits": true,
-          "height": 271.9375,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "399b04b",
-          "fits": true,
-          "height": 211.71875,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
-        },
-        {
-          "campaign": "77e7e75",
-          "fits": true,
-          "height": 332.15625,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-fleet.webp\")"
-        },
-        {
-          "campaign": "32e7b73",
-          "fits": true,
-          "height": 360.875,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
-        },
-        {
-          "campaign": "13b5680",
-          "fits": true,
-          "height": 336.4375,
-          "slideHeight": 750,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-holiday.webp\")"
-        }
-      ],
-      "services": [
-        {
-          "top": -309.734375,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
-        },
-        {
-          "top": 100.265625,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
-        },
-        {
-          "top": 510.265625,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
-        },
-        {
-          "top": 920.265625,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
-        }
-      ]
+      "errors": [],
+      "external_requests": []
     },
     {
       "viewport": 320,
       "checks": {
-        "catalogLinksFromMenu": true,
-        "catalogGroups": true,
-        "separateAdvantages": true,
-        "callablePhones": true,
-        "chatBoundaryExplained": true,
-        "allBannerCopyFits": true,
-        "allBannersHaveNewArtwork": true,
-        "arrowsCentered": true,
-        "serviceBadgesAligned": true,
-        "serviceTitlesAligned": true,
-        "serviceRowsAligned": true
+        "tireImageKeptOnHover": true,
+        "bannersImmediatelyAfterSelection": true,
+        "nineOriginalBannersUncropped": true,
+        "addressSearch": true,
+        "storeDetailsWork": true,
+        "storePhoneLink": true,
+        "noResultsAndReset": true,
+        "allNineStoresRestored": true,
+        "autoServiceFilter": true,
+        "offlineMapFallback": true,
+        "lightFooterAndLogo": true,
+        "threeModernPaymentMarks": true,
+        "noHorizontalScroll": true
       },
-      "campaigns": [
+      "errors": [],
+      "external_requests": []
+    }
+  ],
+  "map_online": [
+    {
+      "url": "file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/index.html",
+      "state": "ready",
+      "reconnect": true,
+      "tiles": [
         {
-          "campaign": "99d8ec1",
-          "fits": true,
-          "height": 334.078125,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
+          "url": "https://tile.openstreetmap.org/9/318/158.png",
+          "status": 200
         },
         {
-          "campaign": "91491d3",
-          "fits": true,
-          "height": 302.71875,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
+          "url": "https://tile.openstreetmap.org/9/317/159.png",
+          "status": 200
         },
         {
-          "campaign": "9c18747",
-          "fits": true,
-          "height": 304.21875,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
+          "url": "https://tile.openstreetmap.org/9/317/158.png",
+          "status": 200
         },
         {
-          "campaign": "17de506",
-          "fits": true,
-          "height": 296.578125,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-manager.webp\")"
+          "url": "https://tile.openstreetmap.org/9/318/159.png",
+          "status": 200
         },
         {
-          "campaign": "420b2a0",
-          "fits": true,
-          "height": 265.21875,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
+          "url": "https://tile.openstreetmap.org/9/317/157.png",
+          "status": 200
         },
         {
-          "campaign": "399b04b",
-          "fits": true,
-          "height": 208.359375,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-winter.webp\")"
+          "url": "https://tile.openstreetmap.org/9/316/159.png",
+          "status": 200
         },
         {
-          "campaign": "77e7e75",
-          "fits": true,
-          "height": 368.765625,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-fleet.webp\")"
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "status": 200
         },
         {
-          "campaign": "32e7b73",
-          "fits": true,
-          "height": 347.4375,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-technician.webp\")"
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
         },
         {
-          "campaign": "13b5680",
-          "fits": true,
-          "height": 329.71875,
-          "slideHeight": 800,
-          "source": "url(\"file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/assets/generated/banner-holiday.webp\")"
+          "url": "https://tile.openstreetmap.org/9/316/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/317/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
         }
       ],
-      "services": [
+      "errors": []
+    },
+    {
+      "url": "http://127.0.0.1:40837/",
+      "state": "ready",
+      "reconnect": true,
+      "tiles": [
         {
-          "top": -309.53125,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
+          "url": "https://tile.openstreetmap.org/9/317/159.png",
+          "status": 200
         },
         {
-          "top": 100.46875,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
+          "url": "https://tile.openstreetmap.org/9/318/159.png",
+          "status": 200
         },
         {
-          "top": 510.46875,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
+          "url": "https://tile.openstreetmap.org/9/317/157.png",
+          "status": 200
         },
         {
-          "top": 920.46875,
-          "height": 390,
-          "priceY": 24,
-          "priceH": 54,
-          "titleY": 266,
-          "textY": 306,
-          "textFits": true
+          "url": "https://tile.openstreetmap.org/9/317/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/317/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
         }
-      ]
+      ],
+      "errors": []
     }
-  ],
-  "generated_images": [
-    {
-      "key": "catalog-winter",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A single premium black winter car tire mounted on a graphite alloy wheel, upright three-quarter view. The right half of the wheel blends into a beautiful translucent pale icy-blue snowflake sculpture, like a clean seasonal product concept. Real rubber siped tread and crisp metallic spokes.",
-      "file": "catalog-winter.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "0530c15103ef5565a612b78590336d5f9f157a2e14d9d08a5610f2c9ec58fd2f",
-      "webp_sha256": "12b1d21b51d1ab83e389bb56d4deb8189343748d84333d62d4addd35695f2d8b"
-    },
-    {
-      "key": "catalog-summer",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A single premium black summer car tire mounted on a graphite alloy wheel, upright three-quarter view. The right half of the wheel blends into an elegant sculptural warm golden sun with restrained rays, like a clean seasonal product concept. Crisp road tread and metallic spokes.",
-      "file": "catalog-summer.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "e0c680f51f1a32956df952da1391fee95ce8a70ef1b4298a9e24b9a49736acb7",
-      "webp_sha256": "cc384ccfe765dcb5ed5c8b3ac68e62ba1036ac037502a90f29b13297ed89192c"
-    },
-    {
-      "key": "catalog-wheels",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: One premium graphite and polished silver multi-spoke alloy car rim, upright subtle three-quarter angle. Precision metal reflections, realistic bolt holes, unbranded center cap, very small orange rim detail. No tire.",
-      "file": "catalog-wheels.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "6692dee1303b565013212919e6b19f799904e0d97fd3cff7cd9fa5b4866227df",
-      "webp_sha256": "57062d27558d0d38d47dea59310ba6514d7778e2e5702c87ac90fb0729d8fb0d"
-    },
-    {
-      "key": "catalog-battery",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A premium modern black automotive starter battery, three-quarter angle, orange top panel and a tiny unlettered orange panel, clearly visible positive and negative terminals, realistic molded plastic and metal.",
-      "file": "catalog-battery.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "836479f900069f699d67e9a9a1359900ea957ae462d113262ed9240e13c02d5f",
-      "webp_sha256": "73113392dc435e29a33e8691980b1a3b6bdb850dd745bd6185bd4dd03c8a1f80"
-    },
-    {
-      "key": "catalog-truck",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A clean unbranded European heavy delivery truck with a white cab and a dark gray cargo body, visible large realistic commercial black tires, very restrained orange strip on cab, front three-quarter view. Complete vehicle visible, compact perspective, no road.",
-      "file": "catalog-truck.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "e6c035db793edadf25ed667fcecbad28dcc85aa1f521c054a988cbbb5cdcd4a9",
-      "webp_sha256": "46567e7f0bbc50d0c9dbc08515e4dbaa545fbd508f2c8749639880d907942b48"
-    },
-    {
-      "key": "catalog-agri",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A modern orange agricultural tractor with large deep-tread black rear tires, smaller front tires, dark glazed cab, front three-quarter view. Complete vehicle visible, accurate machinery, no attachments and no mud or field.",
-      "file": "catalog-agri.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "d5c5708c333cc95348063d8886b58a5f45aa475f050d68b570e7206e3d5f0dd8",
-      "webp_sha256": "0bb758e6a96ab16cdfd842ce22c111c847ec2e1e62c393e738affde641754b09"
-    },
-    {
-      "key": "catalog-pressure",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A carefully arranged group of three compact automotive tire-pressure monitoring sensors with silver metal valves and black molded electronic sensor housings, one front sensor and two behind, three-quarter angle. Realistic TPMS parts, extremely crisp brushed metal, subtle orange detail.",
-      "file": "catalog-pressure.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "5a2e5f3490de88a0a21e838a1f7704234aa4aa855b2307e40c0f7be014a4db12",
-      "webp_sha256": "ab0a78cb4b216403a6494937c0409d24be117726d6dad9d69380bc0d853923d2"
-    },
-    {
-      "key": "catalog-autogoods",
-      "prompt": "Use case: product-mockup. Asset type: high quality website category illustration. Create a standalone square 2048x2048 premium photorealistic 3D studio product render. Art direction: minimal clean online auto-parts catalog, matching a consistent family of product illustrations. Seamless very light warm-gray backdrop #f3f4f1 and floor, soft grounded contact shadow, large softbox upper left, restrained orange accents, exceptionally sharp details, realistic materials. Center the complete subject in the lower middle of the square, occupying about 78% of frame width with generous margins and no clipping. No text, numbers, letters, logos, watermark, UI, borders, extra objects, people or scene. Subject: A carefully composed automotive maintenance still life: one dark graphite motor-oil canister with a bright orange cap and blank orange label, one clean pleated air filter with orange frame, and one pair of black windshield wipers. All complete and visible, attractive compact arrangement.",
-      "file": "catalog-autogoods.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1254,
-      "height": 1254,
-      "lossless": true,
-      "png_sha256": "4d303b5a459f25838a06dc7db9aecefbe4447616ed5463ace745e7dd90854790",
-      "webp_sha256": "bc277e7badbf7bc291c43bf6308b35f657479390df36a579659db54bf5a3d945"
-    },
-    {
-      "key": "banner-winter",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: Four premium unbranded black winter car tires with beautiful graphite alloy rims, arranged as a precise dramatic product still life on a very dark navy studio floor. Realistic tiny winter sipes, subtle frost on the furthest tread, a restrained warm orange rim light from the right and cool studio light from the left. Products occupy the RIGHT two thirds; left third is dark negative space. No snowflake sculpture or sun.",
-      "file": "banner-winter.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "0e35bcced791a453759159cf9bd884399610e156d4950bfa9b738b898a77f5b5",
-      "webp_sha256": "e0b8d456b2516f59d1982fdc13444da1b12960ef8894afed3515e97729e2baef"
-    },
-    {
-      "key": "banner-manager",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A friendly professional male automotive sales consultant in his early thirties wearing a dark navy smart shirt, holding a slim tablet, standing in a beautiful contemporary tire showroom with soft-focus rows of tires and clean glass. Natural confident smile, believable hands. Subject on RIGHT third, medium portrait, left half of composition has softly blurred navy showroom and negative space. Restrained warm orange showroom lighting.",
-      "file": "banner-manager.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "ff9446a68898dde954f38d974af604b759efa9445736aa7eed231bfef8f5b564",
-      "webp_sha256": "5e0feea92ca5ddc774d4811dc04439fac41f0d7247f1f37a46b63489bb43eedb"
-    },
-    {
-      "key": "banner-technician",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A skilled friendly male tire-service technician about 40, wearing pristine dark navy workwear with orange shoulder panels and black gloves, standing naturally next to a modern tire changing machine with a black wheel. Clean premium modern service workshop, authentic accurate tools, soft-focus background, no customers. Subject on RIGHT third, medium portrait, left half dark workshop negative space. Natural anatomy and hands, crisp fabric and rubber textures.",
-      "file": "banner-technician.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "b31db6714f2f8c2ab1ad21b443c19a4a1e01fe9f78d364b3827cf598171e39a4",
-      "webp_sha256": "b0cc2557e0805f0fdc11b71087daadb23dba5eddb745fa6506c3434d4004b1f1"
-    },
-    {
-      "key": "banner-fleet",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A premium editorial automotive photograph of a spotless modern white commercial delivery truck and a graphite passenger car parked in front of a contemporary automotive service center at blue hour, framed three-quarter front. Restrained orange architecture lighting, realistic wheels, glass and headlights. Vehicles on RIGHT two thirds; LEFT third softly blurred dark navy building negative space. No people or writing.",
-      "file": "banner-fleet.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "3216290cc1e6ac675cb172c89d1ce52e910770af56172712ca87def0bb7dfe7d",
-      "webp_sha256": "50b7cc64a4c7ecc8254175df20cd640a3e6c377ccde0e34183eb4755b9bb9a69"
-    },
-    {
-      "key": "banner-holiday",
-      "prompt": "Use case: ads-marketing. Asset type: premium high resolution homepage campaign photograph. Create an exceptionally detailed landscape image at the highest available native resolution, intended as a 4K wide 16:9 advertising master. Photorealistic professional commercial automotive photography, sophisticated dark navy and warm orange Linaris art direction. No writing, letters, logos, labels, numbers, watermark, UI or borders. Do not generate any typography. Natural premium lighting, no illustration or cartoon. Scene: A beautiful close view of the front wheel of a graphite passenger car on a pristine snowy ground, premium dark alloy rim and authentic black winter tire, subtle tasteful warm Christmas string-light bokeh and fir branches in far background. Realistic winter dusk product advertising photography. Wheel on RIGHT half, left half dark navy atmospheric negative space. Elegant, no tiny people, no ornaments blocking wheel, no text.",
-      "file": "banner-holiday.webp",
-      "tool": "image_gen (built-in)",
-      "width": 1672,
-      "height": 941,
-      "lossless": true,
-      "png_sha256": "f94b0714effb03313ff4a43ffb5e3edab98e2eaa1547b4f56fa4aee75922848c",
-      "webp_sha256": "5f08de05d849997b70cae73e6d96493f0b1873f3649b659d00f16ad198e1ff59"
-    }
-  ],
-  "motion": {
-    "scroll_reveal_running": true,
-    "hover_card_moves": true,
-    "modern_outline_icons": true,
-    "news_and_articles_separate": true,
-    "story_text_is_large": true,
-    "reduced_motion_respected": true
-  }
+  ]
 }
