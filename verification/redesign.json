@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 7,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=7",
+  "design_version": 8,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=8",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 7,
+    "design_version": 8,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -261,6 +261,7 @@
         "Каталог",
         "Покупателям"
       ],
+      "footer_partner_position": "below company links, in the same column",
       "footer_categories": [
         "Летние шины",
         "Зимние шины",
@@ -862,7 +863,7 @@
     }
   ],
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 543 local references resolved across 16 HTML/CSS files",
+  "static_check": "PASS: 544 local references resolved across 17 HTML/CSS files",
   "interactions": [
     {
       "viewport": 1440,
@@ -1604,6 +1605,52 @@
       "viewport": 320,
       "passed": true,
       "catalogAccordion": true
+    }
+  ],
+  "footer_v8": [
+    {
+      "viewport": 1440,
+      "passed": true,
+      "geometry": {
+        "sameColumn": true,
+        "sameLeft": true,
+        "gap": 28,
+        "columns": 4
+      },
+      "errors": []
+    },
+    {
+      "viewport": 768,
+      "passed": true,
+      "geometry": {
+        "sameColumn": true,
+        "sameLeft": true,
+        "gap": 28,
+        "columns": 4
+      },
+      "errors": []
+    },
+    {
+      "viewport": 390,
+      "passed": true,
+      "geometry": {
+        "sameColumn": true,
+        "sameLeft": true,
+        "gap": 18,
+        "columns": 4
+      },
+      "errors": []
+    },
+    {
+      "viewport": 320,
+      "passed": true,
+      "geometry": {
+        "sameColumn": true,
+        "sameLeft": true,
+        "gap": 18,
+        "columns": 4
+      },
+      "errors": []
     }
   ]
 }

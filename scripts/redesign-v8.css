@@ -1,0 +1,9 @@
+/* Partners shares the company column; the remaining footer columns fill the row. */
+.redesign.rd-v3.rd-v5.rd-v8 #site-footer .footer-widgets-area-2 > .widget {margin-bottom:0!important;}
+.redesign.rd-v3.rd-v5.rd-v8 #site-footer #nav_menu-3 {margin-top:28px!important;}
+@media(min-width:1200px){
+ .redesign.rd-v3.rd-v5.rd-v8 #site-footer .footer-widgets .row-flex {grid-template-columns:1.25fr 1fr 1fr 1.4fr;gap:40px;}
+}
+@media(max-width:767px){
+ .redesign.rd-v3.rd-v5.rd-v8 #site-footer #nav_menu-3 {margin-top:18px!important;}
+}

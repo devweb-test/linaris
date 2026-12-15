@@ -6,15 +6,15 @@ def apply_v7(soup,root,out):
   n=soup.new_tag(name,attrs=attrs)
   if text is not None:n.string=text
   return n
- soup.body['class'].append('rd-v7')
+ soup.body['class']+=['rd-v7','rd-v8']
  promo=soup.select_one('.rd-promotions')
  promo.insert_before(tag('span',id='rd-promotion-position',hidden='',**{'aria-hidden':'true'}))
  promo.extract();soup.select_one('.rd-hero > .e-con-inner').append(promo)
  for text in soup.select('.department-text'):
   text.string=text.get_text().replace('акб','АКБ')
- row=soup.select_one('#site-footer .footer-widgets .row-flex')
  company=soup.select_one('#nav_menu-1').parent
- partners=soup.select_one('#nav_menu-3').parent;partners.extract();company.insert_after(partners)
+ partners=soup.select_one('#nav_menu-3');old_column=partners.parent
+ partners.extract();company.append(partners);old_column.decompose()
  column=tag('div',**{'class':'footer-widgets-area footer-widgets-catalog col-flex'})
  widget=tag('div',id='rd-footer-catalog',**{'class':'widget widget_nav_menu'})
  widget.append(tag('h2','Каталог',**{'class':'widget-title'}));menu=tag('ul',id='rd-footer-catalog-menu',**{'class':'menu'})
@@ -23,8 +23,9 @@ def apply_v7(soup,root,out):
   card=next(a for a in soup.select('.rd-catalog-card') if a.select_one('img')['src'].endswith('/'+key+'.webp'))
   item=tag('li',**{'class':'menu-item'});item.append(tag('a',title,href=card['href'],target='_blank',rel='noopener'));menu.append(item)
  container=tag('div',**{'class':'menu-rd-footer-catalog-container'});container.append(menu)
- widget.append(container);column.append(widget);partners.insert_after(column)
+ widget.append(container);column.append(widget);company.insert_after(column)
  soup.head.append(tag('link',rel='stylesheet',href='redesign-v7.css'))
+ soup.head.append(tag('link',rel='stylesheet',href='redesign-v8.css'))
  soup.body.append(tag('script',src='redesign-v7.js'))
- for name in ['redesign-v7.css','redesign-v7.js']:shutil.copy2(root/'scripts'/name,out/name)
- return {'hero':'compact two-column content, promotions in normal document flow','selection_position':'vertical midpoint aligned with hero bottom; horizontal center aligned with content','catalog_label':'Шины, диски и АКБ','footer_order':['О компании','Партнерам','Каталог','Покупателям'],'footer_categories':[x[0] for x in categories],'motion':'shared ease-out hover transitions; reduced-motion support'}
+ for name in ['redesign-v7.css','redesign-v8.css','redesign-v7.js']:shutil.copy2(root/'scripts'/name,out/name)
+ return {'hero':'compact two-column content, promotions in normal document flow','selection_position':'vertical midpoint aligned with hero bottom; horizontal center aligned with content','catalog_label':'Шины, диски и АКБ','footer_order':['О компании','Партнерам','Каталог','Покупателям'],'footer_partner_position':'below company links, in the same column','footer_categories':[x[0] for x in categories],'motion':'shared ease-out hover transitions; reduced-motion support'}
