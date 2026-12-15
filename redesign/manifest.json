@@ -423,6 +423,8 @@
       "Сельхозшины",
       "Аккумуляторы"
     ],
+    "stores_position": "immediately after the selection forms",
+    "stores_palette": "warm light backgrounds, dark navy typography and orange accents",
     "motion": "shared ease-out hover transitions; reduced-motion support"
   },
   "redesign_fonts": {

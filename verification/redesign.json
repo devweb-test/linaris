@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 8,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=8",
+  "design_version": 9,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=9",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 8,
+    "design_version": 9,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -270,6 +270,8 @@
         "Сельхозшины",
         "Аккумуляторы"
       ],
+      "stores_position": "immediately after the selection forms",
+      "stores_palette": "warm light backgrounds, dark navy typography and orange accents",
       "motion": "shared ease-out hover transitions; reduced-motion support"
     },
     "all_content_preserved_except_requested_removals": true
@@ -863,7 +865,7 @@
     }
   ],
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 544 local references resolved across 17 HTML/CSS files",
+  "static_check": "PASS: 545 local references resolved across 18 HTML/CSS files",
   "interactions": [
     {
       "viewport": 1440,
@@ -1148,11 +1150,7 @@
       "reconnect": true,
       "tiles": [
         {
-          "url": "https://tile.openstreetmap.org/9/316/159.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/318/159.png",
+          "url": "https://tile.openstreetmap.org/9/318/158.png",
           "status": 200
         },
         {
@@ -1164,27 +1162,11 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/318/158.png",
+          "url": "https://tile.openstreetmap.org/9/318/159.png",
           "status": 200
         },
         {
           "url": "https://tile.openstreetmap.org/9/317/157.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/316/157.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/316/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/157.png",
           "status": 200
         },
         {
@@ -1196,11 +1178,11 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/317/160.png",
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "url": "https://tile.openstreetmap.org/9/316/159.png",
           "status": 200
         },
         {
@@ -1208,7 +1190,15 @@
           "status": 200
         },
         {
+          "url": "https://tile.openstreetmap.org/9/316/160.png",
+          "status": 200
+        },
+        {
           "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/317/160.png",
           "status": 200
         },
         {
@@ -1220,31 +1210,47 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/158.png",
-          "status": 200
-        },
-        {
           "url": "https://tile.openstreetmap.org/9/319/160.png",
           "status": 200
         },
         {
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "status": 200
+        },
+        {
           "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
           "status": 200
         }
       ],
       "errors": []
     },
     {
-      "url": "http://127.0.0.1:33347/",
+      "url": "http://127.0.0.1:43495/",
       "state": "ready",
       "reconnect": true,
       "tiles": [
         {
-          "url": "https://tile.openstreetmap.org/9/318/159.png",
+          "url": "https://tile.openstreetmap.org/9/317/157.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/317/157.png",
+          "url": "https://tile.openstreetmap.org/9/318/159.png",
           "status": 200
         },
         {
@@ -1252,23 +1258,15 @@
           "status": 200
         },
         {
+          "url": "https://tile.openstreetmap.org/9/318/157.png",
+          "status": 200
+        },
+        {
           "url": "https://tile.openstreetmap.org/9/317/158.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/159.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/316/159.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "url": "https://tile.openstreetmap.org/9/317/159.png",
           "status": 200
         },
         {
@@ -1276,7 +1274,7 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "url": "https://tile.openstreetmap.org/9/316/159.png",
           "status": 200
         },
         {
@@ -1284,15 +1282,11 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/319/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/318/157.png",
-          "status": 200
-        },
-        {
           "url": "https://tile.openstreetmap.org/9/317/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
           "status": 200
         },
         {
@@ -1300,7 +1294,19 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/317/159.png",
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
           "status": 200
         }
       ],
@@ -1651,6 +1657,60 @@
         "columns": 4
       },
       "errors": []
+    }
+  ],
+  "stores_v9": [
+    {
+      "viewport": 1440,
+      "passed": true,
+      "storesAfterSelection": true,
+      "brandAccent": "rgb(201, 76, 21)",
+      "storeSearchAndFilters": true,
+      "offlineMapFallback": true,
+      "bannerEdgeCleared": true,
+      "nineOriginalBannersFillFrame": true,
+      "partnersBelowCompany": true,
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 1024,
+      "passed": true,
+      "storesAfterSelection": true,
+      "brandAccent": "rgb(201, 76, 21)",
+      "storeSearchAndFilters": true,
+      "offlineMapFallback": true,
+      "bannerEdgeCleared": true,
+      "nineOriginalBannersFillFrame": true,
+      "partnersBelowCompany": true,
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 390,
+      "passed": true,
+      "storesAfterSelection": true,
+      "brandAccent": "rgb(201, 76, 21)",
+      "storeSearchAndFilters": true,
+      "offlineMapFallback": true,
+      "bannerEdgeCleared": true,
+      "nineOriginalBannersFillFrame": true,
+      "partnersBelowCompany": true,
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 320,
+      "passed": true,
+      "storesAfterSelection": true,
+      "brandAccent": "rgb(201, 76, 21)",
+      "storeSearchAndFilters": true,
+      "offlineMapFallback": true,
+      "bannerEdgeCleared": true,
+      "nineOriginalBannersFillFrame": true,
+      "partnersBelowCompany": true,
+      "errors": [],
+      "external_requests": []
     }
   ]
 }

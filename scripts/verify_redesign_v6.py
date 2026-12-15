@@ -49,7 +49,7 @@ async def main():
    await page.mouse.move(0,0)
    cta=page.locator('.lq-cta');before=await cta.evaluate('e=>getComputedStyle(e).backgroundImage');await cta.hover();after=await cta.evaluate('e=>getComputedStyle(e).backgroundImage')
    checks['tireImageKeptOnHover']=before==after and '687c9cbcb1255ce63016.png' in after
-   checks['categoriesThenBannersAfterSelection']=await page.evaluate("() => {let e=document.querySelector('.rd-filters').nextElementSibling;return e.classList.contains('rd-categories')&&e.nextElementSibling.classList.contains('rd-campaigns-desktop')}")
+   checks['storesThenCategoriesAndBannersAfterSelection']=await page.evaluate("() => {let e=document.querySelector('.rd-filters').nextElementSibling;return e.classList.contains('rd-stores')&&e.nextElementSibling.classList.contains('rd-categories')&&e.nextElementSibling.nextElementSibling.classList.contains('rd-campaigns-desktop')}")
    slider=page.locator('.rd-campaigns-desktop .swiper' if width>=768 else '.rd-campaigns-mobile .swiper')
    await slider.scroll_into_view_if_needed();await slider.evaluate('e=>e.swiper.autoplay.stop()');art=[]
    for i in range(9):
@@ -65,7 +65,7 @@ async def main():
    checks['newCarLoaded']=await questions.locator('.rd-questions-car').evaluate("e=>e.complete&&e.naturalWidth===1881&&getComputedStyle(e).mixBlendMode==='normal'")
    await questions.screenshot(path=str(OUT/f'questions-{width}.png'))
    store=page.locator('.rd-stores');await store.scroll_into_view_if_needed();await page.wait_for_timeout(200)
-   checks['storeFilterBlue']=await store.locator('[aria-pressed="true"]').evaluate("e=>getComputedStyle(e).backgroundColor==='rgb(40, 99, 139)'&&getComputedStyle(e).color==='rgb(255, 255, 255)'")
+   checks['storeFilterBrandPalette']=await store.locator('[aria-pressed="true"]').evaluate("e=>getComputedStyle(e).backgroundColor==='rgb(201, 76, 21)'&&getComputedStyle(e).color==='rgb(255, 255, 255)'")
    input=store.locator('input[type="search"]');await input.fill('Раевского')
    visible=store.locator('.rd-store:not([hidden])');checks['addressSearch']=await visible.count()==1 and 'Раевского' in await visible.inner_text()
    await visible.locator('summary').click();checks['storeDetailsWork']=await visible.locator('.rd-store-phone').first.is_visible()

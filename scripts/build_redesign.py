@@ -174,7 +174,9 @@ def main():
 Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
 виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Версия 8: «Партнерам» находится под ссылками «О компании» в той же колонке.
+Версия 9: шинные центры перенесены сразу после подбора. Тёплые светлые фоны,
+тёмно-синяя типографика и оранжевые акценты соответствуют остальному сайту.
+«Партнерам» находится под ссылками «О компании» в той же колонке.
 Сохранён компактный первый экран; подбор располагается серединой на границе
 видеофона. Заголовок, телефоны, кнопка и акции уменьшены без потери содержания.
 Выравнивание сохраняется при переключении режима подбора и изменении ширины.
@@ -184,7 +186,8 @@ def main():
 
 Сохранены поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
 заметная ссылка «Акции», светлый футер с логотипом и векторными знаками оплаты.
-Сразу после подбора расположены плитки каталога, далее — исходные баннеры.
+Сразу после подбора расположены шинные центры, далее — плитки каталога
+и исходные баннеры.
 Изображения баннеров заполняют ширину без пустых полей и обрезки;
 пропорции сохраняются, исходные файлы не пережимаются.
 Меню выровнено и дополнено изображениями, карточки услуг ведут на страницы
@@ -207,7 +210,7 @@ def main():
 форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
  report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
- report.update(design_version=8,latest=latest,compact_layout=compact,all_content_preserved_except_requested_removals=True)
+ report.update(design_version=9,latest=latest,compact_layout=compact,all_content_preserved_except_requested_removals=True)
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()
