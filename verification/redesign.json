@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 10,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=10",
+  "design_version": 11,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=11",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 10,
+    "design_version": 11,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -273,6 +273,23 @@
       "stores_position": "immediately after the selection forms",
       "stores_palette": "warm light backgrounds, dark navy typography and orange accents",
       "motion": "shared ease-out hover transitions; reduced-motion support"
+    },
+    "company_logos": {
+      "images_replaced": 8,
+      "source_to_vector": {
+        "assets/9009bf45b83822974961.png": "assets/company/linaris-orange.svg",
+        "assets/5ad9f659433e7b9d4728.png": "assets/company/linaris-light.svg"
+      },
+      "canvas": [
+        190,
+        44
+      ],
+      "colors": [
+        "#e97018",
+        "#fffefe"
+      ],
+      "format": "SVG paths, no embedded raster images",
+      "layout": "existing CSS and image attributes preserved"
     },
     "all_content_preserved_except_requested_removals": true
   },
@@ -1906,5 +1923,307 @@
       }
     ],
     "presentation": "Equal white badges, original brand colors and original proportions. Original files are preserved byte for byte."
+  },
+  "company_logos_v11": {
+    "sources": {
+      "description": "Vector contours of the existing Linaris company logos. Original PNGs are retained in the cloned assets. The two original single-color marks keep their transparency, canvas, proportions, and respective colors.",
+      "conversion": {
+        "tool": "Potrace 1.16",
+        "input": "original alpha channel, bicubic upsampling 8x, 1px padding, threshold 128",
+        "parameters": {
+          "turdsize": 0,
+          "alphamax": 0.7,
+          "opttolerance": 0.05,
+          "unit": 100
+        },
+        "raster_embedded": false
+      },
+      "assets": [
+        {
+          "file": "linaris-orange.svg",
+          "variant": "orange",
+          "original_url": "https://linaris.ru/wp-content/uploads/2023/08/linaris-logo.png",
+          "original_local_path": "assets/9009bf45b83822974961.png",
+          "original_sha256": "970a084cde5950261a80a46cacd2987f836be6b59b9d996374b8af8265630934",
+          "sha256": "e189e479de97cde0a1f04b40a1da88a4d5f9df76b6474c427ec312943aa2cafd",
+          "canvas": [
+            190,
+            44
+          ],
+          "fill": "#e97018"
+        },
+        {
+          "file": "linaris-light.svg",
+          "variant": "light",
+          "original_url": "https://linaris.ru/wp-content/uploads/2023/08/linaris-logo-2.png",
+          "original_local_path": "assets/5ad9f659433e7b9d4728.png",
+          "original_sha256": "c7078f9676b7d04c1df6c01faad75a9afde49911ddefe47f83eaa3ec4f76bbc9",
+          "sha256": "1a9d327467747f02e2368266fddafc88a91511f19452683b3cd854f208f7eaa5",
+          "canvas": [
+            190,
+            44
+          ],
+          "fill": "#fffefe"
+        }
+      ]
+    },
+    "responsive_results": [
+      {
+        "viewport": 1440,
+        "header": {
+          "x": 48,
+          "y": 66.6875,
+          "width": 210,
+          "height": 48.625
+        },
+        "footer": {
+          "x": 48,
+          "y": 475.875,
+          "width": 210,
+          "height": 48.625
+        },
+        "logos": [
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": null,
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          }
+        ],
+        "errors": [],
+        "remote": []
+      },
+      {
+        "viewport": 1280,
+        "header": {
+          "x": 48,
+          "y": 66.6875,
+          "width": 210,
+          "height": 48.625
+        },
+        "footer": {
+          "x": 48,
+          "y": 475.328125,
+          "width": 210,
+          "height": 48.625
+        },
+        "logos": [
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": null,
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          }
+        ],
+        "errors": [],
+        "remote": []
+      },
+      {
+        "viewport": 390,
+        "header": {
+          "x": 86,
+          "y": 21.28125,
+          "width": 166,
+          "height": 38.4375
+        },
+        "footer": {
+          "x": 20,
+          "y": 614.21875,
+          "width": 210,
+          "height": 48.625
+        },
+        "logos": [
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": null,
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          }
+        ],
+        "errors": [],
+        "remote": []
+      },
+      {
+        "viewport": 320,
+        "header": {
+          "x": 66,
+          "y": 24.75,
+          "width": 136,
+          "height": 31.484375
+        },
+        "footer": {
+          "x": 20,
+          "y": 585.640625,
+          "width": 210,
+          "height": 48.625
+        },
+        "logos": [
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": "assets/company/linaris-orange.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-light.svg",
+            "lazy": "assets/company/linaris-light.svg",
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          },
+          {
+            "src": "assets/company/linaris-orange.svg",
+            "lazy": null,
+            "width": 190,
+            "height": 44,
+            "loaded": true
+          }
+        ],
+        "errors": [],
+        "remote": []
+      }
+    ],
+    "original_dimensions_and_horizontal_positions_preserved": true,
+    "pure_vector_paths": true,
+    "original_pngs_retained": true,
+    "visual_comparison": "Chromium, same viewport and fixed backgrounds; shape, proportions and colors preserved, with vector edge antialiasing."
+  },
+  "white_canvas_v11": {
+    "background": "#ffffff",
+    "content_cards": [
+      "#f6f8fa",
+      "#f4f6f8"
+    ],
+    "verified_widths": [
+      1440,
+      1280,
+      390,
+      320
+    ],
+    "original_dark_video_hero_retained": true,
+    "footer": "light neutral blue-gray"
+  },
+  "catalog_parts_v11": {
+    "removed_eyebrow": "Каталог",
+    "title": "Диски, АКБ и автотовары",
+    "all_four_categories_and_images_preserved": true,
+    "tires_catalog_eyebrow_preserved": true
+  },
+  "store_search_focus_v11": {
+    "inner_outline": "none",
+    "inner_border": "0px",
+    "inner_box_shadow": "none",
+    "outer_box_shadow": "none",
+    "outer_border": "1px",
+    "query": "Кстово",
+    "matching_stores": 1,
+    "verified_widths": [
+      1440,
+      1280,
+      390,
+      320
+    ]
   }
 }

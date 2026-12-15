@@ -1,0 +1,42 @@
+{
+  "description": "Vector contours of the existing Linaris company logos. Original PNGs are retained in the cloned assets. The two original single-color marks keep their transparency, canvas, proportions, and respective colors.",
+  "conversion": {
+    "tool": "Potrace 1.16",
+    "input": "original alpha channel, bicubic upsampling 8x, 1px padding, threshold 128",
+    "parameters": {
+      "turdsize": 0,
+      "alphamax": 0.7,
+      "opttolerance": 0.05,
+      "unit": 100
+    },
+    "raster_embedded": false
+  },
+  "assets": [
+    {
+      "file": "linaris-orange.svg",
+      "variant": "orange",
+      "original_url": "https://linaris.ru/wp-content/uploads/2023/08/linaris-logo.png",
+      "original_local_path": "assets/9009bf45b83822974961.png",
+      "original_sha256": "970a084cde5950261a80a46cacd2987f836be6b59b9d996374b8af8265630934",
+      "sha256": "e189e479de97cde0a1f04b40a1da88a4d5f9df76b6474c427ec312943aa2cafd",
+      "canvas": [
+        190,
+        44
+      ],
+      "fill": "#e97018"
+    },
+    {
+      "file": "linaris-light.svg",
+      "variant": "light",
+      "original_url": "https://linaris.ru/wp-content/uploads/2023/08/linaris-logo-2.png",
+      "original_local_path": "assets/5ad9f659433e7b9d4728.png",
+      "original_sha256": "c7078f9676b7d04c1df6c01faad75a9afde49911ddefe47f83eaa3ec4f76bbc9",
+      "sha256": "1a9d327467747f02e2368266fddafc88a91511f19452683b3cd854f208f7eaa5",
+      "canvas": [
+        190,
+        44
+      ],
+      "fill": "#fffefe"
+    }
+  ]
+}

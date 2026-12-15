@@ -1,0 +1,44 @@
+/* White page canvas with distinct, softly tinted content cards. */
+body.redesign.rd-v2.rd-v3.rd-v11 {
+ --rd-paper:#fff;
+ background:#fff;
+}
+/* The surrounding search field already indicates focus; avoid a second inner ring. */
+.redesign.rd-v3.rd-v5.rd-v11 .rd-store-search input,
+.redesign.rd-v3.rd-v5.rd-v11 .rd-store-search input:focus,
+.redesign.rd-v3.rd-v5.rd-v11 .rd-store-search input:focus-visible {
+ outline:none!important;
+ border:0!important;
+ box-shadow:none!important;
+}
+.redesign.rd-v3.rd-v5.rd-v11 .rd-store-search:focus-within {
+ box-shadow:none!important;
+}
+.redesign.rd-v3.rd-v5.rd-v11 :is(.rd-category-card,.rd-extra-card,.rd-advantage),
+.redesign.rd-v3.rd-v5.rd-v11 .rd-editorial-news .elementor-post {
+ background:#f6f8fa!important;
+ border-color:#e0e6eb!important;
+ box-shadow:0 4px 18px #172d3905;
+}
+.redesign.rd-v3.rd-v5.rd-v11 .rd-catalog-card {
+ background:#f4f6f8!important;
+ border-color:#dfe5ea;
+}
+.redesign.rd-v3.rd-v5.rd-v11 :is(.rd-category-card,.rd-extra-card,.rd-advantage,.rd-catalog-card):hover,
+.redesign.rd-v3.rd-v5.rd-v11 .rd-editorial-news .elementor-post:hover {
+ border-color:#f18a52!important;
+ box-shadow:0 14px 36px #172d3910;
+}
+.redesign.rd-v3.rd-v5.rd-v11 #site-footer,
+.redesign.rd-v3.rd-v5.rd-v11 #site-footer .footer-widgets {
+ background:#f6f8fa!important;
+ border-color:#e0e6eb!important;
+}
+.redesign.rd-v3.rd-v5.rd-v11 #site-footer .footer-main {
+ background:#f0f3f6!important;
+ border-color:#e0e6eb!important;
+}
+.redesign.rd-v3.rd-v5.rd-v11 #site-footer .footer-extra,
+.redesign.rd-v3.rd-v5.rd-v11 #page > div[style*="background"] {
+ background:#edf1f4!important;
+}

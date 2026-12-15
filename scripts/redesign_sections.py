@@ -58,7 +58,9 @@ def apply_v4(soup,root,out):
  for kind,title,items in CATALOG:
   section=tag('section',id='catalog-'+kind,**{'class':'rd-catalog rd-catalog-'+kind,'aria-labelledby':'catalog-title-'+kind})
   header=tag('div',**{'class':'rd-block-head'})
-  words=tag('div');words.append(tag('p','Каталог',**{'class':'rd-eyebrow'}));words.append(tag('h2',title,id='catalog-title-'+kind));header.append(words)
+  words=tag('div')
+  if kind!='parts':words.append(tag('p','Каталог',**{'class':'rd-eyebrow'}))
+  words.append(tag('h2',title,id='catalog-title-'+kind));header.append(words)
   archive=link('Все товары','https://linaris.ru/shop/');archive.append(icon('arrow'));header.append(archive);section.append(header)
   grid=tag('div',**{'class':'rd-catalog-grid'})
   for title,menu_text,key,description in items:

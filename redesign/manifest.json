@@ -427,6 +427,23 @@
     "stores_palette": "warm light backgrounds, dark navy typography and orange accents",
     "motion": "shared ease-out hover transitions; reduced-motion support"
   },
+  "redesign_company_logos": {
+    "images_replaced": 8,
+    "source_to_vector": {
+      "assets/9009bf45b83822974961.png": "assets/company/linaris-orange.svg",
+      "assets/5ad9f659433e7b9d4728.png": "assets/company/linaris-light.svg"
+    },
+    "canvas": [
+      190,
+      44
+    ],
+    "colors": [
+      "#e97018",
+      "#fffefe"
+    ],
+    "format": "SVG paths, no embedded raster images",
+    "layout": "existing CSS and image attributes preserved"
+  },
   "redesign_fonts": {
     "family": "Manrope",
     "weight_range": "200 800",
