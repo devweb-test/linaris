@@ -1,0 +1,4 @@
+.clone-work/
+.venv/
+offline/
+__pycache__/
