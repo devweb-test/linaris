@@ -1,0 +1,120 @@
+/* Revision 3: one video backdrop for the header and hero; clearer navigation. */
+body.redesign.rd-v2.rd-v3 {font-family:Manrope,Arial,sans-serif;}
+body.redesign.rd-v2.rd-v3 :is(#page,#cookie-notice,#offline-notice,.wplb-modal) :is(h1,h2,h3,h4,h5,h6,p,a,span,div,label,input,select,button,textarea,strong,small,li,td,th):not(.fa,.fas,.far,.fab,[class^="eicon-"],[class*=" eicon-"]) {font-family:Manrope,Arial,sans-serif!important;}
+.redesign.rd-v3 #topbar {background:#0b1821!important;height:46px!important;}
+.redesign.rd-v3 #topbar .topbar-menu {display:flex;align-items:center;gap:26px;}
+.redesign.rd-v3 #topbar .topbar-menu > li {padding:0!important;}
+.redesign.rd-v3 #topbar .topbar-menu a {display:inline-flex;align-items:center;gap:8px;color:#d4dee4!important;}
+.redesign.rd-v3 #topbar .topbar-menu a:hover {color:#ff8a50!important;}
+.redesign.rd-v3 #topbar .topbar-menu a > .rd-icon {width:20px;height:20px;color:#ff8a50;}
+.redesign.rd-v3 #topbar .rd-delivery-link {display:flex;align-items:center;min-height:44px;color:#e3edf3!important;}
+.redesign.rd-v3 #topbar .rd-delivery-link .merchant-topbar__text {display:flex;align-items:center;gap:12px;color:inherit!important;transition:color .25s;}
+.redesign.rd-v3 #topbar .rd-delivery-link:hover {color:#ff8a50!important;}
+.redesign.rd-v3 #topbar .merchant-topbar__text .merchant-svg-icon {display:flex;align-items:center;}
+.redesign.rd-v3 #topbar .merchant-topbar__text svg {width:29px;height:29px;margin:0;color:#ff8a50;fill:none;stroke-width:1.75;}
+.redesign.rd-v3 #site-header {position:absolute!important;top:46px!important;left:0!important;width:100%;background:transparent!important;}
+.redesign.rd-v3 #site-header .header-main {background:linear-gradient(180deg,#07141cd9,#07141c40)!important;}
+.redesign.rd-v3 #site-header .header-bottom {background:#081923a3!important;backdrop-filter:blur(14px);border-color:#ffffff20!important;}
+.redesign.rd-v3 #site-header .header-bottom .header-left-items {flex:1 1 0%!important;min-width:0;}
+.redesign.rd-v3 #site-header .header-bottom .header-right-items {flex:0 0 auto!important;width:auto!important;margin:0!important;}
+.redesign.rd-v3 #site-header .primary-navigation {padding:0!important;}
+.redesign.rd-v3 .rd-hero {min-height:862px!important;padding-top:254px!important;}
+.redesign.rd-v3 .rd-hero::before {background:linear-gradient(90deg,#061018e3,#07141cb3 48%,#07141c45)!important;}
+.redesign.rd-v3 .rd-promotions {top:258px;background:#08233470;backdrop-filter:blur(9px);border-color:#ffffff30;}
+.redesign.rd-v3 .rd-promotions .wplb_promo_box > div {padding:0!important;background:transparent!important;transition:background .3s;}
+.redesign.rd-v3 .rd-promotions .wplb_promo_box > div > a {display:block;padding:18px 28px;background:transparent!important;transition:background .3s;}
+.redesign.rd-v3 .rd-promotions .wplb_promo_box > div > a:hover,
+.redesign.rd-v3 .rd-promotions .wplb_promo_box > div > a:focus-visible {background:#031725c9!important;}
+.redesign.rd-v3 .rd-promotions .a_date {color:#d2e0e8!important;}
+.redesign.rd-v3 .rd-promotions .a_desc {color:#dce7ee!important;}
+.redesign.rd-v3 #site-header form.form-search {height:64px;background:#fff!important;border:2px solid #fff!important;border-radius:12px;box-shadow:0 10px 38px #0003;}
+.redesign.rd-v3 #site-header form.form-search:focus-within {border-color:#ff8a50!important;box-shadow:0 0 0 4px #ff8a5033,0 10px 38px #0003;}
+.redesign.rd-v3 #site-header .search-field {height:60px!important;font-size:18px!important;color:#15232c!important;}
+.redesign.rd-v3 #site-header .search-field::placeholder {color:#53636e!important;}
+.redesign.rd-v3 #site-header .product-cat {height:60px!important;border-color:#dbe3e7!important;color:#344a58!important;min-width:154px;margin-right:62px;}
+.redesign.rd-v3 #site-header .product-cat-label {height:60px!important;line-height:60px!important;font-size:15px!important;color:#344a58!important;border:0!important;}
+.redesign.rd-v3 #site-header .product-cat-dd {height:60px!important;}
+.redesign.rd-v3 #site-header .product-cat-label svg,
+.redesign.rd-v3 #site-header .product-cat-label .merchant-svg-icon {color:#344a58!important;}
+.redesign.rd-v3 #site-header .search-submit {width:58px!important;height:56px!important;top:2px!important;right:2px!important;background:#ff641d!important;border-radius:8px!important;transition:background .25s;}
+.redesign.rd-v3 #site-header .search-submit:hover {background:#df4d0b!important;}
+.redesign.rd-v3 #site-header .department-icon {min-height:64px;padding:16px 18px!important;gap:12px;border-radius:11px;}
+.redesign.rd-v3 #site-header .header-department {position:relative;flex:0 0 auto;margin-right:24px!important;}
+.redesign.rd-v3 #site-header #primary-menu > .nav-menu {gap:20px;align-items:center;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li {flex:0 1 auto!important;min-width:0;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li > a {display:flex;align-items:center;gap:8px;min-height:62px;line-height:1.35;white-space:normal;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li > a .merchant-svg-icon {display:inline-flex;align-items:center;margin-left:0;color:#bacbd6!important;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li > a .merchant-svg-icon svg {width:16px;height:16px;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li > a .merchant-svg-icon .rd-icon {width:16px!important;height:16px!important;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis {background:transparent!important;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis > a {padding:12px 15px!important;min-height:48px;gap:10px;border:1px solid #ff8a5070;border-radius:9px;background:#b93b08!important;color:#fff!important;transition:background .25s,border-color .25s;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis > a:hover,
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis > a:focus-visible {background:#ed570d!important;color:#fff!important;border-color:#ff9b67;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis > a .rd-icon {width:25px!important;height:25px!important;}
+.redesign.rd-v3 #site-header #primary-menu .nav-menu > li > .dropdown-submenu {max-height:calc(100dvh - 245px);overflow-y:auto;padding:10px!important;border:1px solid #dfe7ea;border-radius:13px;background:#fff!important;box-shadow:0 22px 65px #020d184d;}
+.redesign.rd-v3 #site-header #primary-menu .dropdown-submenu li {border:0!important;}
+.redesign.rd-v3 #site-header #primary-menu .dropdown-submenu a {padding:12px 14px!important;border-radius:7px;line-height:1.5!important;transition:background .2s,color .2s;}
+.redesign.rd-v3 #site-header #primary-menu .dropdown-submenu a:hover,
+.redesign.rd-v3 #site-header #primary-menu .dropdown-submenu a:focus-visible {background:#fff0e7!important;color:#c3440c!important;}
+/* Catalog still opens on hover, with category panels opening to its right. */
+.redesign.rd-v3 #site-header .department-content {width:300px!important;margin:0!important;}
+.redesign.rd-v3 #site-header .header-department:hover .department-content,
+.redesign.rd-v3 #site-header .header-department:focus-within .department-content {top:100%!important;opacity:1!important;pointer-events:auto!important;}
+.redesign.rd-v3 #department-menu > ul {padding:10px!important;border:1px solid #dfe7ea!important;border-radius:13px 0 13px 13px;background:#fff!important;box-shadow:0 22px 65px #020d184d;}
+.redesign.rd-v3 #department-menu > ul > li {position:static!important;border:0!important;}
+.redesign.rd-v3 #department-menu > ul > li > a {display:flex!important;align-items:center;gap:13px;padding:15px 13px!important;border-radius:8px;font-size:16px!important;font-weight:500;line-height:1.35!important;color:#233945!important;transition:background .2s,color .2s;}
+.redesign.rd-v3 #department-menu > ul > li > a > .rd-icon {width:25px!important;height:25px!important;color:#ea5b18;}
+.redesign.rd-v3 #department-menu > ul > li > a > .merchant-svg-icon {margin-left:auto!important;color:#587281!important;}
+.redesign.rd-v3 #department-menu > ul > li:hover > a,
+.redesign.rd-v3 #department-menu > ul > li:focus-within > a {background:#fff0e7!important;color:#c3440c!important;}
+.redesign.rd-v3 #department-menu > ul > li > .dropdown-submenu {left:100%!important;top:0!important;width:560px!important;min-width:280px!important;max-height:calc(100dvh - 245px);overflow-y:auto;padding:28px!important;border:1px solid #dfe7ea!important;border-radius:0 13px 13px 13px;background:#fff!important;box-shadow:18px 22px 65px #020d1826;}
+.redesign.rd-v3 #department-menu > ul > li:hover > .dropdown-submenu,
+.redesign.rd-v3 #department-menu > ul > li:focus-within > .dropdown-submenu {display:block!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .mega-menu-content {margin:0!important;gap:18px;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu-item-mega {padding:0!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_get_car_tiers {margin:0!important;padding:0!important;border:0!important;font-size:15px;color:#627480;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_mega_title {font-size:25px!important;line-height:1.3!important;font-weight:700!important;color:#172e3b;margin-bottom:4px;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .sub-menu {padding:0!important;margin:0!important;border:0!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .sub-menu > li > a {font-size:16px!important;line-height:1.45!important;color:#273e4b!important;padding:9px 10px!important;margin:0!important;border-radius:7px;transition:background .2s,color .2s;}
+.redesign.rd-v3 #department-menu .dropdown-submenu a:hover {background:#fff0e7!important;color:#c3440c!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_d_flex {display:flex;gap:12px;margin:0!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_d_flex a {display:flex;align-items:center;justify-content:center;gap:9px;min-height:49px;flex:1;padding:12px!important;font-size:16px!important;line-height:1.3!important;background:#f5f8fa;border:1px solid #dce5ea!important;border-radius:9px;color:#263e4d!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_d_flex a:hover {background:#f26122!important;border-color:#f26122!important;color:#fff!important;}
+.redesign.rd-v3 #department-menu .dropdown-submenu .menu_d_flex svg {width:24px!important;height:24px!important;}
+.redesign.rd-v3 #department-menu .car_tires > ul.dropdown-submenu {background-image:none!important;}
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;}
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul a {flex-direction:column;justify-content:center;gap:8px;min-height:88px;background:#f3f7fa;white-space:normal;text-align:center;}
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(2) ul img {width:21px;height:21px;}
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(3),
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(4) {text-align:center;}
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(3) ul a,
+.redesign.rd-v3 #department-menu .car_tires .mega-menu-content > div:nth-child(4) ul a {display:inline-block;background:#f3f7fa;}
+.redesign.rd-v3 #department-menu .dropdown-submenu > li:not(.mega-menu-content) > a {padding:13px!important;font-size:16px!important;border-radius:8px;color:#273e4b!important;}
+/* The original tire photograph sits under a warm orange wash. */
+.redesign.rd-v3 .rd-hero-selector .lq-cta {isolation:isolate;background-color:#ff641d!important;background-image:linear-gradient(90deg,#ff641df2 10%,#ff641dca 60%,#ff641d80),var(--rd-cta-photo)!important;background-size:cover,310px auto!important;background-repeat:no-repeat!important;background-position:center,right -35px center!important;}
+.redesign.rd-v3 .rd-hero-selector .lq-cta:hover {background-color:#ff7430!important;}
+.redesign.rd-v3 .rd-hero-selector .lq-cta__go {background:#a331084d!important;}
+.redesign.rd-v3 .tire_fitting a:hover {color:#fff!important;}
+@media(min-width:1200px) and (max-width:1399px){
+ .redesign.rd-v3 #site-header .header-department {margin-right:18px!important;}
+ .redesign.rd-v3 #site-header .department-icon {padding:14px!important;gap:10px;}
+ .redesign.rd-v3 #site-header .department-text {font-size:16px!important;}
+ .redesign.rd-v3 #site-header #primary-menu > .nav-menu {gap:14px;}
+ .redesign.rd-v3 #site-header #primary-menu .nav-menu > li > a {font-size:16px!important;gap:5px;}
+ .redesign.rd-v3 #site-header #primary-menu .nav-menu > .zapis > a {padding:11px!important;gap:8px;}
+ .redesign.rd-v3 #site-header .header-bottom .header-right-items {gap:10px;padding-left:16px;}
+}
+@media(max-width:1199px){
+ .redesign.rd-v3 #site-header {top:0!important;}
+ .redesign.rd-v3 #site-header .header-mobile {background:#07141c70!important;backdrop-filter:blur(10px);}
+ .redesign.rd-v3 #site-header .header-mobile .search-icon {border-radius:10px;background:#ff641d;box-shadow:0 4px 20px #0002;}
+ .redesign.rd-v3 .rd-hero {min-height:738px!important;padding-top:158px!important;}
+ .redesign.rd-v3 .rd-promotions {background:#082334d9;}
+ .redesign.rd-v3 .rd-promotions .wplb_promo_box > div {padding:0!important;}
+ .redesign.rd-v3 .rd-promotions .wplb_promo_box > div > a {padding:22px;}
+}
+@media(max-width:767px){
+ .redesign.rd-v3 .rd-hero {min-height:702px!important;padding-top:136px!important;}
+ .redesign.rd-v3 .rd-promotions .wplb_promo_box > div > a {padding:22px 25px;}
+ .redesign.rd-v3 .rd-hero-selector .lq-cta {background-size:cover,250px auto!important;background-position:center,right -75px center!important;}
+}

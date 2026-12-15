@@ -18,6 +18,15 @@ PATHS={
  'groove':'<rect x="5.5" y="2.5" width="13" height="19" rx="5"/><path d="m8.5 7 3.5 3 3.5-3m-7 6 3.5 3 3.5-3m-3.5-3v3"/>',
  'inspection':'<circle cx="10" cy="10" r="7.5"/><circle cx="10" cy="10" r="3"/><path d="m15.5 15.5 6 6M10 2.5V7m0 6v4.5M2.5 10H7m6 0h4.5"/>',
  'calendar':'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 5 3 3 6-6"/>',
+ 'tire-service':'<circle cx="8.5" cy="14" r="6"/><circle cx="8.5" cy="14" r="2"/><path d="M8.5 8v4m0 4v4m-6-6h4m4 0h4m.5-6 2 2 4-4a4 4 0 0 1-5 5l-2 2m.5-5a4 4 0 0 1 4-5l-2 3 2 2 3-2"/>',
+ 'location':'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+ 'delivery':'<path d="M3 6h11v12H3zM14 10h4l3 4v4h-7M3 10h7M1 14h6"/><circle cx="6.5" cy="18.5" r="2.5"/><circle cx="17.5" cy="18.5" r="2.5"/>',
+ 'truck':'<path d="M2 5h12v13H2zM14 10h4l4 4v4h-8m3-8v5h5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/>',
+ 'tractor':'<circle cx="7" cy="16" r="5"/><circle cx="19" cy="18" r="3"/><path d="M3 3h8v9m-6-9v8m6-4h5l2 8M7 11h10m-3-4V3m-7 13h.1"/>',
+ 'pressure':'<circle cx="12" cy="13" r="8.5"/><path d="M12 9v4l3 2M8 3h8M12 1v3M5.5 13h1m11 0h1M8 8.5l.5.5m7-.5-.5.5"/>',
+ 'tools':'<path d="m14 7 3 3 4-4a6 6 0 0 1-7 8l-7 7a2.8 2.8 0 0 1-4-4l7-7a6 6 0 0 1 8-7Z"/>',
+ 'car':'<path d="M4 17v3m16-3v3M3 17V11l3-6h12l3 6v6ZM3 11h18M6.5 14h1m9 0h1"/>',
+ 'sliders':'<path d="M5 3v3m0 4v11M12 3v9m0 4v5M19 3v3m0 4v11"/><rect x="3" y="6" width="4" height="4" rx="1"/><rect x="10" y="12" width="4" height="4" rx="1"/><rect x="17" y="6" width="4" height="4" rx="1"/>',
 }
 def svg(name,classes=''):
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="rd-icon {classes}" data-rd-icon="{name}">{PATHS[name]}</svg>'
@@ -31,6 +40,9 @@ SELECTORS={
  '.mobile-menu-toggle svg':'menu',
  '.button-close svg, .close-search-results svg, .dialog-close-button svg, .dialog-close-button i':'close',
  '.product-cat-label svg, .toggle-menu-children svg':'chevron',
+ '#primary-menu > ul > li > a .merchant-svg-icon svg':'chevron',
+ '#department-menu .tiers_a_auto svg, #department-menu .rims_a_auto svg':'car',
+ '#department-menu .menu_d_flex a:not([class]) svg':'sliders',
  '[data-id="2b39b6b"] .elementor-icon svg':'tire',
  '[data-id="75dff59"] .elementor-icon svg':'battery',
  '[data-id="68fc202"] .elementor-icon svg':'wheel',

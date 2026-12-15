@@ -41,7 +41,7 @@ def main():
  for name in ['index.html','404.html','offline-guard.js','offline-runtime.js','manifest.json','robots.txt','.nojekyll']:
   shutil.copy2(SOURCE/name,OUT/name)
  soup=BeautifulSoup((SOURCE/'index.html').read_text(),'html.parser');before=inventory(soup)
- soup.body['class']=soup.body.get('class',[])+['redesign','rd-v2']
+ soup.body['class']=soup.body.get('class',[])+['redesign','rd-v2','rd-v3']
  for ident,classes in SECTIONS.items():
   node=soup.select_one(f'[data-id="{ident}"]');assert node is not None,ident
   node['class']=node.get('class',[])+classes.split()
@@ -76,9 +76,27 @@ def main():
  booking=soup.select_one('.tire_fitting a')
  if booking:
   for image in booking.select('img'):image['class']=image.get('class',[])+['rd-legacy-icon-image']
-  booking.append(BeautifulSoup(svg('calendar'),'html.parser').svg)
+  booking.append(BeautifulSoup(svg('tire-service'),'html.parser').svg)
+ for booking in soup.select('#primary-menu .zapis > a'):
+  booking.insert(0,BeautifulSoup(svg('tire-service'),'html.parser').svg)
+ # Keep the existing utility links, put contacts first and make delivery clickable.
+ utility=soup.select_one('#topbar-menu > ul')
+ contact=next(a for a in utility.select('a') if a.get_text(strip=True)=='Контакты')
+ item=contact.parent.extract();utility.insert(0,item)
+ contact.insert(0,BeautifulSoup(svg('location'),'html.parser').svg)
+ delivery=soup.select_one('#topbar .merchant-topbar__text.text_1')
+ delivery_link=soup.new_tag('a',href='https://linaris.ru/dostavka-tovarov-ot-internet-magazina-linaris/',target='_blank',rel='noopener',attrs={'class':'rd-delivery-link'})
+ delivery.wrap(delivery_link)
+ delivery.select_one('svg').replace_with(BeautifulSoup(svg('delivery'),'html.parser').svg)
+ # Add clear category pictograms without changing the existing hover panels.
+ for item,name in zip(soup.select('#department-menu > ul > li'),['tire','wheel','truck','tractor','battery','pressure','tools']):
+  item.select_one('a').insert(0,BeautifulSoup(svg(name),'html.parser').svg)
  go=soup.select_one('.lq-cta__go')
+ cta=soup.select_one('.lq-cta')
+ cta['style']=cta.get('style','')+";--rd-cta-photo:url('assets/687c9cbcb1255ce63016.png')"
  if go:
+  # The source already contains an SVG arrow. Replace it instead of appending two.
+  for old in go.select('svg'):old.decompose()
   for node in list(go.find_all(string=True,recursive=False)):
    legacy=soup.new_tag('span',attrs={'class':'rd-legacy-icon-text','aria-hidden':'true'});legacy.string=str(node);node.replace_with(legacy)
   go.append(BeautifulSoup(svg('arrow'),'html.parser').svg)
@@ -87,6 +105,8 @@ def main():
  soup.body.append(icon_data)
  style=soup.new_tag('link',rel='stylesheet',href='redesign.css');soup.head.append(style)
  style=soup.new_tag('link',rel='stylesheet',href='redesign-v2.css');soup.head.append(style)
+ style=soup.new_tag('link',rel='stylesheet',href='redesign-v3.css');soup.head.append(style)
+ fonts=soup.new_tag('link',rel='stylesheet',href='assets/fonts/manrope.css');soup.head.append(fonts)
  script=soup.new_tag('script',src='redesign.js');soup.body.append(script)
  # News and articles are already separate source widgets; give each its own section.
  editorial=json.loads((ROOT/'source/editorial-media.json').read_text())
@@ -108,6 +128,7 @@ def main():
    photo_link.append(image);post.insert(0,photo_link)
    shutil.copy2(ROOT/'source/redesign-media'/item['image_file'],OUT/'assets'/item['image_file'])
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial
+ manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
  after=inventory(soup)
@@ -116,13 +137,21 @@ def main():
  shutil.copy2(ROOT/'scripts/redesign.css',OUT/'redesign.css')
  shutil.copy2(ROOT/'scripts/redesign.js',OUT/'redesign.js')
  shutil.copy2(ROOT/'scripts/redesign-v2.css',OUT/'redesign-v2.css')
+ shutil.copy2(ROOT/'scripts/redesign-v3.css',OUT/'redesign-v3.css')
+ shutil.copytree(ROOT/'source/redesign-fonts',OUT/'assets/fonts')
  (OUT/'README.md').write_text('''# Вариант нового дизайна главной Линарис
 
 Откройте `index.html` напрямую. Сохранены все тексты, ссылки, изображения, формы,
 поля выбора, виджеты и 14 исходных секций. Исходное фоновое видео сохранено,
 включено также на мобильных устройствах. Акции перенесены из шапки в первый экран.
 
-Вторая версия: тёмный первый экран и шапка, более крупные шрифты и элементы,
+Третья версия: видео под логотипом и поиском, заметный светлый поиск,
+обновлённое меню с вложенными панелями, полупрозрачные акции с тёмно-синим
+фоном при наведении. В подборе шин — фотография и одна стрелка; у записи
+на шиномонтаж — тематическая иконка. Контакты стоят первыми в верхнем меню,
+доставка ведёт на исходную страницу. Шрифт Manrope (200–800), включая кириллицу,
+сохранён локально, лицензия — в assets/fonts/OFL.txt.
+Сохранены тёмный первый экран и шапка, более крупные шрифты и элементы,
 единый набор современных SVG-иконок, анимация появления и эффекты наведения.
 Тексты и структура сохранены. Фотографии услуг оформлены с новым кадрированием
 и плавным приближением; исходное видео не изменено.
@@ -130,7 +159,7 @@ def main():
 сохранённой копии остаются: каталог, авторизация и отправка данных требуют
 оригинального сайта. Все HTML-страницы содержат `noindex, nofollow`.
 ''')
- report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+2,'design_version':2,'news':3,'articles':3,'editorial_images':len(editorial)}
+ report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':3,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial)}
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

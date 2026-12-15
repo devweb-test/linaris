@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "design_version": 2,
+  "design_version": 3,
   "variant_url": "https://devweb-test.github.io/linaris/redesign/",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled",
@@ -17,8 +17,10 @@
     },
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
-    "icons_replaced": 33,
-    "design_version": 2,
+    "icons_replaced": 48,
+    "design_version": 3,
+    "font": "Manrope",
+    "font_weights": "200–800",
     "news": 3,
     "articles": 3,
     "editorial_images": 6
@@ -27,7 +29,7 @@
   "viewports": [
     {
       "viewport": 1440,
-      "page_height": 5359,
+      "page_height": 5363,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -44,9 +46,9 @@
           "date": "15px",
           "footer": "17px"
         },
-        "icons": 43,
+        "icons": 58,
         "iconFill": "none",
-        "headerBackground": "rgb(14, 23, 29)",
+        "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
         "articles": 3,
         "covers": 6
@@ -71,9 +73,9 @@
           "date": "15px",
           "footer": "17px"
         },
-        "icons": 43,
+        "icons": 58,
         "iconFill": "none",
-        "headerBackground": "rgb(14, 23, 29)",
+        "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
         "articles": 3,
         "covers": 6
@@ -81,7 +83,7 @@
     },
     {
       "viewport": 768,
-      "page_height": 6907,
+      "page_height": 6997,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -98,9 +100,9 @@
           "date": "15px",
           "footer": "17px"
         },
-        "icons": 43,
+        "icons": 58,
         "iconFill": "none",
-        "headerBackground": "rgb(14, 23, 29)",
+        "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
         "articles": 3,
         "covers": 6
@@ -108,7 +110,7 @@
     },
     {
       "viewport": 390,
-      "page_height": 10467,
+      "page_height": 10492,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -125,9 +127,9 @@
           "date": "16px",
           "footer": "18px"
         },
-        "icons": 43,
+        "icons": 58,
         "iconFill": "none",
-        "headerBackground": "rgb(14, 23, 29)",
+        "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
         "articles": 3,
         "covers": 6
@@ -135,7 +137,7 @@
     },
     {
       "viewport": 320,
-      "page_height": 11313,
+      "page_height": 11344,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
@@ -152,9 +154,9 @@
           "date": "16px",
           "footer": "18px"
         },
-        "icons": 43,
+        "icons": 58,
         "iconFill": "none",
-        "headerBackground": "rgb(14, 23, 29)",
+        "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
         "articles": 3,
         "covers": 6
@@ -168,9 +170,53 @@
         "cookieDismissed": true,
         "logoVisible": true,
         "videoPlays": true,
+        "singleCtaArrow": true,
+        "ctaHasPhoto": true,
+        "manropeLoaded": true,
+        "manropeApplied": true,
+        "videoBehindHeader": true,
         "navigationFits": true,
+        "headerControlsFit": true,
+        "contactsFirst": true,
+        "deliveryLink": true,
+        "bookingWhiteOnHover": true,
         "storesDropdown": true,
         "catalogDropdown": true,
+        "catalogPanelsFit": true,
+        "promoNavyHover": true,
+        "promoTransparent": true,
+        "tireModeByCar": true,
+        "tireModeByParameters": true,
+        "rimModeByParameters": true,
+        "loginOpens": true,
+        "loginCloses": true,
+        "searchBoundaryNotice": true,
+        "sliderNext": true
+      },
+      "errors": [],
+      "failed_resources": []
+    },
+    {
+      "viewport": 1280,
+      "checks": {
+        "cookieDismissed": true,
+        "logoVisible": true,
+        "videoPlays": true,
+        "singleCtaArrow": true,
+        "ctaHasPhoto": true,
+        "manropeLoaded": true,
+        "manropeApplied": true,
+        "videoBehindHeader": true,
+        "navigationFits": true,
+        "headerControlsFit": true,
+        "contactsFirst": true,
+        "deliveryLink": true,
+        "bookingWhiteOnHover": true,
+        "storesDropdown": true,
+        "catalogDropdown": true,
+        "catalogPanelsFit": true,
+        "promoNavyHover": true,
+        "promoTransparent": true,
         "tireModeByCar": true,
         "tireModeByParameters": true,
         "rimModeByParameters": true,
@@ -188,6 +234,11 @@
         "cookieDismissed": true,
         "logoVisible": true,
         "videoPlays": true,
+        "singleCtaArrow": true,
+        "ctaHasPhoto": true,
+        "manropeLoaded": true,
+        "manropeApplied": true,
+        "videoBehindHeader": true,
         "mobileMenuOpens": true,
         "mobileSubmenuOpens": true,
         "mobileMenuCloses": true,
@@ -206,5 +257,48 @@
     "reduced_motion_respected": true
   },
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 488 local references resolved"
+  "static_check": "PASS: 497 local references resolved",
+  "actual_fonts": {
+    ".rd-hero-title h2": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 20
+      }
+    ],
+    ".rd-hero-accent": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 5
+      }
+    ],
+    "#primary-menu .zapis > a": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 20
+      }
+    ],
+    ".rd-story .elementor-post__title a": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 74
+      }
+    ],
+    ".rd-filters select": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 13
+      }
+    ]
+  },
+  "static_references": 497
 }
