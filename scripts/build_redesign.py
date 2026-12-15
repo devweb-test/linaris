@@ -8,10 +8,12 @@ try:
  from .redesign_icons import svg,SELECTORS,PATHS
  from .redesign_sections import apply_v4
  from .redesign_v5 import apply_v5
+ from .redesign_v6 import apply_v6
 except ImportError:
  from redesign_icons import svg,SELECTORS,PATHS
  from redesign_sections import apply_v4
  from redesign_v5 import apply_v5
+ from redesign_v6 import apply_v6
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'offline' if (ROOT/'offline/index.html').exists() else ROOT
@@ -134,18 +136,26 @@ def main():
    shutil.copy2(ROOT/'source/redesign-media'/item['image_file'],OUT/'assets'/item['image_file'])
  additions=apply_v4(soup,ROOT,OUT)
  refinements=apply_v5(soup,ROOT,SOURCE,OUT)
+ latest=apply_v6(soup,ROOT,OUT)
  additions['generated_images']=8
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
  manifest['redesign_v5']=refinements
+ manifest['redesign_v6']=latest
  manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
  after=inventory(soup)
  for key in before:
   expected=before[key].copy()
-  if key=='text_tokens':expected['—']-=3 # Three list bullets become illustrated cards.
+  if key=='text_tokens':
+   expected['—']-=3 # Three list bullets become illustrated cards.
+   expected['-']-=latest['removed_list_dashes']
+   for token in ['Читать','всё','→','ООО','"Линарис"']:expected[token]-=1
+   for token,count in latest['replaced_text_tokens'].items():expected[token]-=count
   if key=='links':
    for change in additions['corrected_banner_links']:expected[change['from']]-=1
+   expected['']-=5 # Removed archive control and four now-linked service titles.
+  if key=='widgets':expected[('11f0676','heading.default')]-=1
   assert not (expected-after[key]),f'A source content element was lost: {key}: {expected-after[key]}'
  (OUT/'index.html').write_text(str(soup))
  shutil.copy2(ROOT/'scripts/redesign.css',OUT/'redesign.css')
@@ -158,10 +168,16 @@ def main():
 Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
 виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Версия 5: поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
+Версия 6: поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
 заметная ссылка «Акции», светлый футер с логотипом и векторными знаками оплаты.
-Исходные баннеры расположены сразу после подбора; файлы не пережимаются,
-изображения не обрезаются и не увеличиваются сверх их исходного размера.
+Сразу после подбора расположены плитки каталога, далее — исходные баннеры.
+Изображения баннеров заполняют ширину без пустых полей и обрезки;
+пропорции сохраняются, исходные файлы не пережимаются.
+Меню выровнено и дополнено изображениями, карточки услуг ведут на страницы
+основного сайта. Удалены «Читать всё», тире списков и название ООО в футере.
+Добавлены иконки стрелок, запись закреплена слева, кнопка «Наверх» — справа.
+Автомобиль в блоке вопросов обновлён встроенным image_gen; прозрачная
+3D-иллюстрация и полный промпт находятся в assets/generated.
 
 Сохранены два блока каталога, восемь иллюстраций товаров, отдельные новости
 и статьи с обложками, восемь преимуществ и блок «Остались вопросы?».
@@ -177,6 +193,7 @@ def main():
 форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
  report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
+ report.update(design_version=6,latest=latest,all_content_preserved_except_requested_removals=True)
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

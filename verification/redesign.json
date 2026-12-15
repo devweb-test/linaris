@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 5,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/",
+  "design_version": 6,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=6",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 5,
+    "design_version": 6,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -227,19 +227,133 @@
       "map_provider": "OpenStreetMap / Leaflet 1.9.4",
       "map_requires_internet": true
     },
-    "reformatted_list_bullets": 3
+    "reformatted_list_bullets": 3,
+    "latest": {
+      "menu_illustrations": 6,
+      "service_links": [
+        "https://linaris.ru/legkovoj-shinomontazh-nizhniy-novgorod/",
+        "https://linaris.ru/sezonnoe-hranenie-shin/",
+        "https://linaris.ru/pravka-lityh-diskov/",
+        "https://linaris.ru/uslugi-po-remontu-mestnyh-povrezhdenij-shin-i-ezdovyh-kamer/"
+      ],
+      "removed_list_dashes": 10,
+      "replaced_text_tokens": {
+        "Подоборать": 3,
+        "униваерсальная": 1,
+        "…": 1
+      },
+      "banner_artwork": "original source files, full-width with preserved proportions",
+      "category_position": "immediately after the selection forms, before campaigns",
+      "car_image": "questions-car-v6.png",
+      "store_palette": "blue",
+      "removed_controls": [
+        "Читать всё",
+        "ООО \"Линарис\" in footer"
+      ]
+    },
+    "all_content_preserved_except_requested_removals": true
   },
   "video_sha256": "a3e3c180d3251ff07f9a1a0cfeb036147c5b045defabc5410dcc6cff409cbfa1",
   "viewports": [
     {
+      "height": 8249,
+      "width": 1440,
+      "robots": "noindex, nofollow",
+      "brokenImages": [],
+      "sliders": true,
+      "overflow": [],
+      "sections": [
+        {
+          "id": "1747c90",
+          "y": 46,
+          "height": 836
+        },
+        {
+          "id": "085f9c2",
+          "y": 827,
+          "height": 374
+        },
+        {
+          "id": "0031786",
+          "y": 1221,
+          "height": 171
+        },
+        {
+          "id": "75d8081",
+          "y": 1424,
+          "height": 280.28125
+        },
+        {
+          "id": "7c19700",
+          "y": 0,
+          "height": 0
+        },
+        {
+          "id": "8f6ce75",
+          "y": 2869.625,
+          "height": 270.875
+        },
+        {
+          "id": "cac37fd",
+          "y": 3140.5,
+          "height": 420
+        },
+        {
+          "id": "232cc24",
+          "y": 3560.5,
+          "height": 217.671875
+        },
+        {
+          "id": "dc2a484",
+          "y": 3778.171875,
+          "height": 95
+        },
+        {
+          "id": "534e038",
+          "y": 3873.171875,
+          "height": 206.1875
+        },
+        {
+          "id": "3578e1f",
+          "y": 4079.359375,
+          "height": 1222.453125
+        },
+        {
+          "id": "5354f10",
+          "y": 7006.421875,
+          "height": 483.25
+        },
+        {
+          "id": "6fa5c60",
+          "y": 7569.671875,
+          "height": 0
+        },
+        {
+          "id": "a6ab98d",
+          "y": 7569.671875,
+          "height": 0
+        }
+      ],
       "viewport": 1440,
-      "page_height": 8231,
-      "horizontal_scroll": false,
-      "video_playing": true,
-      "missing_images": 0,
-      "resource_errors": 0,
-      "javascript_errors": [],
-      "external_requests": [],
+      "errors": [],
+      "failed": [],
+      "remote": [],
+      "videoBefore": [
+        {
+          "time": 1.543,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
+      "videoAfter": [
+        {
+          "time": 2.0534,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
       "metrics": {
         "fonts": {
           "hero": "77.76px",
@@ -250,7 +364,7 @@
           "date": "15px",
           "footer": "16px"
         },
-        "icons": 89,
+        "icons": 91,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -259,14 +373,104 @@
       }
     },
     {
+      "height": 9375,
+      "width": 1024,
+      "robots": "noindex, nofollow",
+      "brokenImages": [],
+      "sliders": true,
+      "overflow": [],
+      "sections": [
+        {
+          "id": "1747c90",
+          "y": 0,
+          "height": 738
+        },
+        {
+          "id": "085f9c2",
+          "y": 683,
+          "height": 350.296875
+        },
+        {
+          "id": "0031786",
+          "y": 1053.296875,
+          "height": 171
+        },
+        {
+          "id": "75d8081",
+          "y": 1256.296875,
+          "height": 244
+        },
+        {
+          "id": "7c19700",
+          "y": 0,
+          "height": 0
+        },
+        {
+          "id": "8f6ce75",
+          "y": 2811.21875,
+          "height": 193.296875
+        },
+        {
+          "id": "cac37fd",
+          "y": 3004.515625,
+          "height": 864
+        },
+        {
+          "id": "232cc24",
+          "y": 3868.515625,
+          "height": 417.671875
+        },
+        {
+          "id": "dc2a484",
+          "y": 4286.1875,
+          "height": 95
+        },
+        {
+          "id": "534e038",
+          "y": 4381.1875,
+          "height": 188.796875
+        },
+        {
+          "id": "3578e1f",
+          "y": 4569.984375,
+          "height": 1056.078125
+        },
+        {
+          "id": "5354f10",
+          "y": 7733.4375,
+          "height": 526.046875
+        },
+        {
+          "id": "6fa5c60",
+          "y": 8339.484375,
+          "height": 0
+        },
+        {
+          "id": "a6ab98d",
+          "y": 8339.484375,
+          "height": 0
+        }
+      ],
       "viewport": 1024,
-      "page_height": 9418,
-      "horizontal_scroll": false,
-      "video_playing": true,
-      "missing_images": 0,
-      "resource_errors": 0,
-      "javascript_errors": [],
-      "external_requests": [],
+      "errors": [],
+      "failed": [],
+      "remote": [],
+      "videoBefore": [
+        {
+          "time": 1.5504,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
+      "videoAfter": [
+        {
+          "time": 2.0593,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
       "metrics": {
         "fonts": {
           "hero": "70px",
@@ -277,7 +481,7 @@
           "date": "15px",
           "footer": "16px"
         },
-        "icons": 89,
+        "icons": 91,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -286,14 +490,104 @@
       }
     },
     {
+      "height": 9799,
+      "width": 768,
+      "robots": "noindex, nofollow",
+      "brokenImages": [],
+      "sliders": true,
+      "overflow": [],
+      "sections": [
+        {
+          "id": "1747c90",
+          "y": 0,
+          "height": 760.25
+        },
+        {
+          "id": "085f9c2",
+          "y": 705.25,
+          "height": 400.296875
+        },
+        {
+          "id": "0031786",
+          "y": 1125.546875,
+          "height": 199.1875
+        },
+        {
+          "id": "75d8081",
+          "y": 1356.734375,
+          "height": 244
+        },
+        {
+          "id": "7c19700",
+          "y": 0,
+          "height": 0
+        },
+        {
+          "id": "8f6ce75",
+          "y": 2891,
+          "height": 234.09375
+        },
+        {
+          "id": "cac37fd",
+          "y": 3125.09375,
+          "height": 864
+        },
+        {
+          "id": "232cc24",
+          "y": 3989.09375,
+          "height": 417.671875
+        },
+        {
+          "id": "dc2a484",
+          "y": 4406.765625,
+          "height": 95
+        },
+        {
+          "id": "534e038",
+          "y": 4501.765625,
+          "height": 187.796875
+        },
+        {
+          "id": "3578e1f",
+          "y": 4689.5625,
+          "height": 1132.390625
+        },
+        {
+          "id": "5354f10",
+          "y": 8030.5625,
+          "height": 553.453125
+        },
+        {
+          "id": "6fa5c60",
+          "y": 8664.015625,
+          "height": 0
+        },
+        {
+          "id": "a6ab98d",
+          "y": 8664.015625,
+          "height": 0
+        }
+      ],
       "viewport": 768,
-      "page_height": 9905,
-      "horizontal_scroll": false,
-      "video_playing": true,
-      "missing_images": 0,
-      "resource_errors": 0,
-      "javascript_errors": [],
-      "external_requests": [],
+      "errors": [],
+      "failed": [],
+      "remote": [],
+      "videoBefore": [
+        {
+          "time": 1.4972,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
+      "videoAfter": [
+        {
+          "time": 2.0049,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
       "metrics": {
         "fonts": {
           "hero": "70px",
@@ -304,7 +598,7 @@
           "date": "15px",
           "footer": "16px"
         },
-        "icons": 89,
+        "icons": 91,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -313,14 +607,104 @@
       }
     },
     {
+      "height": 15247,
+      "width": 390,
+      "robots": "noindex, nofollow",
+      "brokenImages": [],
+      "sliders": true,
+      "overflow": [],
+      "sections": [
+        {
+          "id": "1747c90",
+          "y": 0,
+          "height": 702
+        },
+        {
+          "id": "085f9c2",
+          "y": 658,
+          "height": 818.1875
+        },
+        {
+          "id": "0031786",
+          "y": 1496.1875,
+          "height": 432
+        },
+        {
+          "id": "75d8081",
+          "y": 0,
+          "height": 0
+        },
+        {
+          "id": "7c19700",
+          "y": 1960.1875,
+          "height": 341.25
+        },
+        {
+          "id": "8f6ce75",
+          "y": 4408.5,
+          "height": 274.015625
+        },
+        {
+          "id": "cac37fd",
+          "y": 4682.515625,
+          "height": 1620
+        },
+        {
+          "id": "232cc24",
+          "y": 6302.515625,
+          "height": 458.453125
+        },
+        {
+          "id": "dc2a484",
+          "y": 6760.96875,
+          "height": 93
+        },
+        {
+          "id": "534e038",
+          "y": 6853.96875,
+          "height": 199.34375
+        },
+        {
+          "id": "3578e1f",
+          "y": 7053.3125,
+          "height": 2847.390625
+        },
+        {
+          "id": "5354f10",
+          "y": 12995,
+          "height": 757.484375
+        },
+        {
+          "id": "6fa5c60",
+          "y": 13802.484375,
+          "height": 0
+        },
+        {
+          "id": "a6ab98d",
+          "y": 13802.484375,
+          "height": 0
+        }
+      ],
       "viewport": 390,
-      "page_height": 15324,
-      "horizontal_scroll": false,
-      "video_playing": true,
-      "missing_images": 0,
-      "resource_errors": 0,
-      "javascript_errors": [],
-      "external_requests": [],
+      "errors": [],
+      "failed": [],
+      "remote": [],
+      "videoBefore": [
+        {
+          "time": 1.6781,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
+      "videoAfter": [
+        {
+          "time": 2.1852,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
       "metrics": {
         "fonts": {
           "hero": "52px",
@@ -331,7 +715,7 @@
           "date": "16px",
           "footer": "16px"
         },
-        "icons": 89,
+        "icons": 91,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -340,14 +724,104 @@
       }
     },
     {
+      "height": 18122,
+      "width": 320,
+      "robots": "noindex, nofollow",
+      "brokenImages": [],
+      "sliders": true,
+      "overflow": [],
+      "sections": [
+        {
+          "id": "1747c90",
+          "y": 0,
+          "height": 834.34375
+        },
+        {
+          "id": "085f9c2",
+          "y": 790.34375,
+          "height": 1022.1875
+        },
+        {
+          "id": "0031786",
+          "y": 1832.53125,
+          "height": 432
+        },
+        {
+          "id": "75d8081",
+          "y": 0,
+          "height": 0
+        },
+        {
+          "id": "7c19700",
+          "y": 2296.53125,
+          "height": 273
+        },
+        {
+          "id": "8f6ce75",
+          "y": 6358.453125,
+          "height": 361.359375
+        },
+        {
+          "id": "cac37fd",
+          "y": 6719.8125,
+          "height": 1620
+        },
+        {
+          "id": "232cc24",
+          "y": 8339.8125,
+          "height": 683.171875
+        },
+        {
+          "id": "dc2a484",
+          "y": 9022.984375,
+          "height": 104
+        },
+        {
+          "id": "534e038",
+          "y": 9126.984375,
+          "height": 199.34375
+        },
+        {
+          "id": "3578e1f",
+          "y": 9326.328125,
+          "height": 2728.53125
+        },
+        {
+          "id": "5354f10",
+          "y": 15798.90625,
+          "height": 752.9375
+        },
+        {
+          "id": "6fa5c60",
+          "y": 16601.84375,
+          "height": 0
+        },
+        {
+          "id": "a6ab98d",
+          "y": 16601.84375,
+          "height": 0
+        }
+      ],
       "viewport": 320,
-      "page_height": 18165,
-      "horizontal_scroll": false,
-      "video_playing": true,
-      "missing_images": 0,
-      "resource_errors": 0,
-      "javascript_errors": [],
-      "external_requests": [],
+      "errors": [],
+      "failed": [],
+      "remote": [],
+      "videoBefore": [
+        {
+          "time": 1.6561,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
+      "videoAfter": [
+        {
+          "time": 2.165,
+          "paused": false,
+          "ready": 4,
+          "src": "file:///home/v_chernyshov/linaris/redesign/assets/1de27507fc306653a8f1.mp4"
+        }
+      ],
       "metrics": {
         "fonts": {
           "hero": "47px",
@@ -358,7 +832,7 @@
           "date": "16px",
           "footer": "16px"
         },
-        "icons": 89,
+        "icons": 91,
         "iconFill": "none",
         "headerBackground": "rgba(0, 0, 0, 0)",
         "news": 3,
@@ -368,7 +842,7 @@
     }
   ],
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 535 local references resolved",
+  "static_check": "PASS: 541 local references resolved across 15 HTML/CSS files",
   "interactions": [
     {
       "viewport": 1440,
@@ -463,10 +937,18 @@
         "clearPhoneLabels": true,
         "promotionsLink": true,
         "primaryMenus380pxNoScroll": true,
+        "menuHeadersHaveArtwork": true,
+        "truckChoicesAligned": true,
         "catalogMenus490pxNoScroll": true,
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -474,6 +956,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "footerOrangeHover": true,
@@ -490,10 +973,18 @@
         "clearPhoneLabels": true,
         "promotionsLink": true,
         "primaryMenus380pxNoScroll": true,
+        "menuHeadersHaveArtwork": true,
+        "truckChoicesAligned": true,
         "catalogMenus490pxNoScroll": true,
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -501,6 +992,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "footerOrangeHover": true,
@@ -517,10 +1009,18 @@
         "clearPhoneLabels": true,
         "promotionsLink": true,
         "primaryMenus380pxNoScroll": true,
+        "menuHeadersHaveArtwork": true,
+        "truckChoicesAligned": true,
         "catalogMenus490pxNoScroll": true,
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -528,6 +1028,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "footerOrangeHover": true,
@@ -540,8 +1041,14 @@
       "viewport": 768,
       "checks": {
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -549,6 +1056,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "footerOrangeHover": true,
@@ -561,8 +1069,14 @@
       "viewport": 390,
       "checks": {
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -570,6 +1084,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "noHorizontalScroll": true
@@ -581,8 +1096,14 @@
       "viewport": 320,
       "checks": {
         "tireImageKeptOnHover": true,
-        "bannersImmediatelyAfterSelection": true,
+        "categoriesThenBannersAfterSelection": true,
         "nineOriginalBannersUncropped": true,
+        "removedReadAll": true,
+        "noListDashes": true,
+        "servicesLinked": true,
+        "promotionSvgArrow": true,
+        "newCarLoaded": true,
+        "storeFilterBlue": true,
         "addressSearch": true,
         "storeDetailsWork": true,
         "storePhoneLink": true,
@@ -590,6 +1111,7 @@
         "allNineStoresRestored": true,
         "autoServiceFilter": true,
         "offlineMapFallback": true,
+        "removedFooterNameAndUnderlines": true,
         "lightFooterAndLogo": true,
         "threeModernPaymentMarks": true,
         "noHorizontalScroll": true
@@ -600,12 +1122,16 @@
   ],
   "map_online": [
     {
-      "url": "file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/index.html",
+      "url": "file:///home/v_chernyshov/linaris/redesign/index.html",
       "state": "ready",
       "reconnect": true,
       "tiles": [
         {
-          "url": "https://tile.openstreetmap.org/9/318/158.png",
+          "url": "https://tile.openstreetmap.org/9/316/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/159.png",
           "status": 200
         },
         {
@@ -617,7 +1143,7 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/318/159.png",
+          "url": "https://tile.openstreetmap.org/9/318/158.png",
           "status": 200
         },
         {
@@ -625,15 +1151,11 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/159.png",
+          "url": "https://tile.openstreetmap.org/9/316/157.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/158.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
           "status": 200
         },
         {
@@ -641,7 +1163,7 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/157.png",
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
           "status": 200
         },
         {
@@ -653,23 +1175,15 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/319/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/318/160.png",
-          "status": 200
-        },
-        {
           "url": "https://tile.openstreetmap.org/9/317/160.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "url": "https://tile.openstreetmap.org/9/318/160.png",
           "status": 200
         },
         {
@@ -682,20 +1196,28 @@
         },
         {
           "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
           "status": 200
         }
       ],
       "errors": []
     },
     {
-      "url": "http://127.0.0.1:40837/",
+      "url": "http://127.0.0.1:33347/",
       "state": "ready",
       "reconnect": true,
       "tiles": [
-        {
-          "url": "https://tile.openstreetmap.org/9/317/159.png",
-          "status": 200
-        },
         {
           "url": "https://tile.openstreetmap.org/9/318/159.png",
           "status": 200
@@ -705,35 +1227,11 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/317/158.png",
-          "status": 200
-        },
-        {
           "url": "https://tile.openstreetmap.org/9/318/158.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/318/157.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/318/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/316/158.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/317/160.png",
-          "status": 200
-        },
-        {
-          "url": "https://tile.openstreetmap.org/9/319/158.png",
+          "url": "https://tile.openstreetmap.org/9/317/158.png",
           "status": 200
         },
         {
@@ -741,7 +1239,19 @@
           "status": 200
         },
         {
+          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "status": 200
+        },
+        {
           "url": "https://tile.openstreetmap.org/9/316/159.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/316/158.png",
           "status": 200
         },
         {
@@ -749,11 +1259,27 @@
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/319/159.png",
+          "url": "https://tile.openstreetmap.org/9/319/158.png",
           "status": 200
         },
         {
-          "url": "https://tile.openstreetmap.org/9/319/157.png",
+          "url": "https://tile.openstreetmap.org/9/319/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/157.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/317/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/318/160.png",
+          "status": 200
+        },
+        {
+          "url": "https://tile.openstreetmap.org/9/317/159.png",
           "status": 200
         }
       ],

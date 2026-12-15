@@ -1,0 +1,10 @@
+{
+  "key": "questions-car-v6",
+  "prompt": "Use case: precise-object-edit. Asset type: transparent illustration for a tire service website support block. Input image is the edit target and style reference. Rework this orange-and-white crossover SUV into a cleaner, high-quality contemporary 3D automotive illustration, preserving the original realistic 3D style, orange/white/charcoal palette and left-facing direction. Show the complete car in a slightly front three-quarter side view, with accurately shaped body panels, crisp glass, realistic alloy wheels and tires. All four wheels correctly fitted; a small tire stack, one alloy wheel and a compact floor jack sit beside the car, grounded and clearly separated. Keep the door graphic clean with orange and white panels, no lettering or invented logos. The car must be the dominant subject, fully inside the frame with comfortable edge clearance. Soft studio light, controlled highlights, subtle contact shadow only. Transparent background, wide horizontal composition, no opaque background, no text, no watermark. Refine awkward geometry and avoid chopped wheels, missing wheel or floating parts. This is a polished product illustration, not a photograph or a poster.",
+  "file": "questions-car-v6.png",
+  "tool": "image_gen (built-in)",
+  "width": 1881,
+  "height": 836,
+  "transparent": true,
+  "png_sha256": "df263d75d13f7deab51efd2359dc0120d71734aee20b39a8131eb7ccb1f7bad9"
+}

@@ -46,7 +46,7 @@ async def main():
     checks['catalogPanelsFit']=all(panels) and len(panels)==6
     await page.evaluate("scrollTo({top:0,behavior:'instant'})")
     promo=page.locator('.rd-promotions .wplb_promo_box > div > a').first
-    await promo.hover();await page.wait_for_timeout(350)
+    await promo.hover();await page.wait_for_timeout(550)
     checks['promoNavyHover']=await promo.evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(3, 23, 37, 0.79)'")
     checks['promoTransparent']=await page.locator('.rd-promotions').evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(8, 35, 52, 0.44)'")
     await page.mouse.move(50,220)

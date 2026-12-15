@@ -381,6 +381,29 @@
     "map_provider": "OpenStreetMap / Leaflet 1.9.4",
     "map_requires_internet": true
   },
+  "redesign_v6": {
+    "menu_illustrations": 6,
+    "service_links": [
+      "https://linaris.ru/legkovoj-shinomontazh-nizhniy-novgorod/",
+      "https://linaris.ru/sezonnoe-hranenie-shin/",
+      "https://linaris.ru/pravka-lityh-diskov/",
+      "https://linaris.ru/uslugi-po-remontu-mestnyh-povrezhdenij-shin-i-ezdovyh-kamer/"
+    ],
+    "removed_list_dashes": 10,
+    "replaced_text_tokens": {
+      "Подоборать": 3,
+      "униваерсальная": 1,
+      "…": 1
+    },
+    "banner_artwork": "original source files, full-width with preserved proportions",
+    "category_position": "immediately after the selection forms, before campaigns",
+    "car_image": "questions-car-v6.png",
+    "store_palette": "blue",
+    "removed_controls": [
+      "Читать всё",
+      "ООО \"Линарис\" in footer"
+    ]
+  },
   "redesign_fonts": {
     "family": "Manrope",
     "weight_range": "200 800",
