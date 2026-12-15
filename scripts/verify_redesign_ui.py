@@ -17,7 +17,7 @@ async def main():
    await page.goto((TARGET/'index.html').as_uri());await page.wait_for_timeout(2400)
    checks={}
    await page.locator('#cookie-notice-accept').click();checks['cookieDismissed']=not await page.locator('#cookie-notice').is_visible()
-   logo=page.locator('#site-header .header-mobile .logo-dark' if width<992 else '#site-header .header-main .logo-dark')
+   logo=page.locator('#site-header .header-mobile .logo-light' if width<1200 else '#site-header .header-main .logo-light')
    checks['logoVisible']=await logo.is_visible() and (await logo.bounding_box())['width']>=120
    checks['videoPlays']=await page.locator('.rd-hero video').evaluate('v=>!v.paused&&v.currentTime>0&&v.readyState>=3')
    if width==1440:

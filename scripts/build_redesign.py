@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Create a standalone redesign while preserving every original content element."""
-import json,shutil
+import json,shutil,re
 from collections import Counter
 from pathlib import Path
 from bs4 import BeautifulSoup
+try:
+ from .redesign_icons import svg,SELECTORS,PATHS
+except ImportError:
+ from redesign_icons import svg,SELECTORS,PATHS
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'offline' if (ROOT/'offline/index.html').exists() else ROOT
@@ -22,7 +26,7 @@ SECTIONS={
 
 def inventory(soup):
  return {
-  'visible_text_nodes':Counter(str(x).strip() for x in soup.find_all(string=True) if x.parent.name not in ['script','style','title'] and str(x).strip()),
+  'text_tokens':Counter(re.findall(r'\S+',' '.join(str(x).strip() for x in soup.find_all(string=True) if x.parent.name not in ['script','style','title'] and str(x).strip()))),
   'links':Counter((x.get('href',''),x.get_text(' ',strip=True)) for x in soup.select('a')),
   'forms':Counter((x.get('id',''),x.get('name',''),x.get('action','')) for x in soup.select('form')),
   'select_options':Counter((x.get('value',''),x.get_text(' ',strip=True)) for x in soup.select('option')),
@@ -37,7 +41,7 @@ def main():
  for name in ['index.html','404.html','offline-guard.js','offline-runtime.js','manifest.json','robots.txt','.nojekyll']:
   shutil.copy2(SOURCE/name,OUT/name)
  soup=BeautifulSoup((SOURCE/'index.html').read_text(),'html.parser');before=inventory(soup)
- soup.body['class']=soup.body.get('class',[])+['redesign']
+ soup.body['class']=soup.body.get('class',[])+['redesign','rd-v2']
  for ident,classes in SECTIONS.items():
   node=soup.select_one(f'[data-id="{ident}"]');assert node is not None,ident
   node['class']=node.get('class',[])+classes.split()
@@ -58,25 +62,75 @@ def main():
  if background:
   background['class']=[c for c in background.get('class',[]) if c!='elementor-hidden-mobile']
   background.extract();hero.insert(0,background)
+ # An accent changes the hierarchy without changing the existing headline text.
+ heading=soup.select_one('.rd-hero-title h2 a') or soup.select_one('.rd-hero-title h2')
+ text=heading.get_text()
+ if text.endswith('Nexen'):
+  heading.clear();heading.append(text[:-5]);accent=soup.new_tag('span',attrs={'class':'rd-hero-accent'});accent.string='Nexen';heading.append(accent)
+ replaced=0
+ for selector,name in SELECTORS.items():
+  for old in list(soup.select(selector)):
+   classes=' '.join(old.get('class',[]));new=BeautifulSoup(svg(name,classes),'html.parser').svg
+   old.replace_with(new);replaced+=1
+ # Keep the source decorative image in the archive and use a clearer action icon.
+ booking=soup.select_one('.tire_fitting a')
+ if booking:
+  for image in booking.select('img'):image['class']=image.get('class',[])+['rd-legacy-icon-image']
+  booking.append(BeautifulSoup(svg('calendar'),'html.parser').svg)
+ go=soup.select_one('.lq-cta__go')
+ if go:
+  for node in list(go.find_all(string=True,recursive=False)):
+   legacy=soup.new_tag('span',attrs={'class':'rd-legacy-icon-text','aria-hidden':'true'});legacy.string=str(node);node.replace_with(legacy)
+  go.append(BeautifulSoup(svg('arrow'),'html.parser').svg)
+ icon_data=soup.new_tag('script',id='redesign-icon-data',type='application/json')
+ icon_data.string=json.dumps({'icons':{name:svg(name) for name in PATHS},'selectors':SELECTORS},ensure_ascii=False)
+ soup.body.append(icon_data)
  style=soup.new_tag('link',rel='stylesheet',href='redesign.css');soup.head.append(style)
+ style=soup.new_tag('link',rel='stylesheet',href='redesign-v2.css');soup.head.append(style)
  script=soup.new_tag('script',src='redesign.js');soup.body.append(script)
- assert before==inventory(soup),'A source content element was lost'
+ # News and articles are already separate source widgets; give each its own section.
+ editorial=json.loads((ROOT/'source/editorial-media.json').read_text())
+ by_url={item['url']:item for item in editorial}
+ for ident,kind,title,link_text in [('27f9479','news','Новости','Все новости'),('5b588e9','articles','Статьи','Все статьи')]:
+  group=soup.select_one(f'[data-id="{ident}"]');group.name='section'
+  group['class']+=['rd-editorial-group','rd-editorial-'+kind]
+  group['id']='editorial-'+kind;group['aria-labelledby']='editorial-title-'+kind
+  head=soup.new_tag('div',attrs={'class':'rd-editorial-head'})
+  title_node=soup.new_tag('h2',id='editorial-title-'+kind);title_node.string=title;head.append(title_node)
+  archive=soup.new_tag('a',href='https://linaris.ru/category/'+('stati' if kind=='articles' else 'novosti')+'/',target='_blank',rel='noopener')
+  archive.append(link_text);archive.append(BeautifulSoup(svg('arrow'),'html.parser').svg);head.append(archive);group.insert(0,head)
+  for post in group.select('.elementor-post'):
+   post['class'].append('rd-story');anchor=post.select_one('.elementor-post__title a');item=by_url[anchor['href']]
+   assert item['category']==kind
+   photo_link=soup.new_tag('a',href=item['url'],target='_blank',rel='noopener',attrs={'class':'rd-story-image','aria-label':item['title']})
+   image=soup.new_tag('img',src='assets/'+item['image_file'],alt=item['title'],width='800',height='500',decoding='async')
+   if item.get('fit')=='contain':image['class']=['rd-cover-contain']
+   photo_link.append(image);post.insert(0,photo_link)
+   shutil.copy2(ROOT/'source/redesign-media'/item['image_file'],OUT/'assets'/item['image_file'])
+ manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial
+ for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
+ (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+ after=inventory(soup)
+ for key in before:assert not (before[key]-after[key]),f'A source content element was lost: {key}: {before[key]-after[key]}'
  (OUT/'index.html').write_text(str(soup))
  shutil.copy2(ROOT/'scripts/redesign.css',OUT/'redesign.css')
  shutil.copy2(ROOT/'scripts/redesign.js',OUT/'redesign.js')
+ shutil.copy2(ROOT/'scripts/redesign-v2.css',OUT/'redesign-v2.css')
  (OUT/'README.md').write_text('''# Вариант нового дизайна главной Линарис
 
 Откройте `index.html` напрямую. Сохранены все тексты, ссылки, изображения, формы,
 поля выбора, виджеты и 14 исходных секций. Исходное фоновое видео сохранено,
 включено также на мобильных устройствах. Акции перенесены из шапки в первый экран.
 
-Новый внешний вид: графитовый и фирменный оранжевый, крупная типографика,
-светлые блоки подбора, карточки услуг и новостей, тёмный подвал.
+Вторая версия: тёмный первый экран и шапка, более крупные шрифты и элементы,
+единый набор современных SVG-иконок, анимация появления и эффекты наведения.
+Тексты и структура сохранены. Фотографии услуг оформлены с новым кадрированием
+и плавным приближением; исходное видео не изменено.
 Меню, слайдеры и локальные окна продолжают работать. Серверные ограничения
 сохранённой копии остаются: каталог, авторизация и отправка данных требуют
 оригинального сайта. Все HTML-страницы содержат `noindex, nofollow`.
 ''')
- report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True}
+ report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+2,'design_version':2,'news':3,'articles':3,'editorial_images':len(editorial)}
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

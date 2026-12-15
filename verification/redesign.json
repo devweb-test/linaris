@@ -1,13 +1,14 @@
 {
   "date": "2026-12-15",
+  "design_version": 2,
   "variant_url": "https://devweb-test.github.io/linaris/redesign/",
   "browser": "Chromium 156 / Linux",
-  "delivery": "redesign/index.html opened with file: and network disabled",
+  "delivery": "file: with network disabled",
   "inventory": {
     "all_content_preserved": true,
     "sections": 14,
     "counts": {
-      "visible_text_nodes": 1009,
+      "text_tokens": 1836,
       "links": 219,
       "forms": 13,
       "select_options": 677,
@@ -15,59 +16,149 @@
       "images": 18
     },
     "video": "assets/1de27507fc306653a8f1.mp4",
-    "mobile_video": true
+    "mobile_video": true,
+    "icons_replaced": 33,
+    "design_version": 2,
+    "news": 3,
+    "articles": 3,
+    "editorial_images": 6
   },
   "video_sha256": "a3e3c180d3251ff07f9a1a0cfeb036147c5b045defabc5410dcc6cff409cbfa1",
   "viewports": [
     {
       "viewport": 1440,
-      "page_height": 3683,
+      "page_height": 5359,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
       "resource_errors": 0,
       "javascript_errors": [],
-      "external_requests": []
+      "external_requests": [],
+      "metrics": {
+        "fonts": {
+          "hero": "77.76px",
+          "field": "18px",
+          "mode": "16px",
+          "category": "18px",
+          "story": "23px",
+          "date": "15px",
+          "footer": "17px"
+        },
+        "icons": 43,
+        "iconFill": "none",
+        "headerBackground": "rgb(14, 23, 29)",
+        "news": 3,
+        "articles": 3,
+        "covers": 6
+      }
     },
     {
       "viewport": 1024,
-      "page_height": 3534,
+      "page_height": 6489,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
       "resource_errors": 0,
       "javascript_errors": [],
-      "external_requests": []
+      "external_requests": [],
+      "metrics": {
+        "fonts": {
+          "hero": "70px",
+          "field": "18px",
+          "mode": "16px",
+          "category": "18px",
+          "story": "21px",
+          "date": "15px",
+          "footer": "17px"
+        },
+        "icons": 43,
+        "iconFill": "none",
+        "headerBackground": "rgb(14, 23, 29)",
+        "news": 3,
+        "articles": 3,
+        "covers": 6
+      }
     },
     {
       "viewport": 768,
-      "page_height": 4562,
+      "page_height": 6907,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
       "resource_errors": 0,
       "javascript_errors": [],
-      "external_requests": []
+      "external_requests": [],
+      "metrics": {
+        "fonts": {
+          "hero": "70px",
+          "field": "18px",
+          "mode": "16px",
+          "category": "18px",
+          "story": "21px",
+          "date": "15px",
+          "footer": "17px"
+        },
+        "icons": 43,
+        "iconFill": "none",
+        "headerBackground": "rgb(14, 23, 29)",
+        "news": 3,
+        "articles": 3,
+        "covers": 6
+      }
     },
     {
       "viewport": 390,
-      "page_height": 6206,
+      "page_height": 10467,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
       "resource_errors": 0,
       "javascript_errors": [],
-      "external_requests": []
+      "external_requests": [],
+      "metrics": {
+        "fonts": {
+          "hero": "52px",
+          "field": "16px",
+          "mode": "16px",
+          "category": "18px",
+          "story": "23px",
+          "date": "16px",
+          "footer": "18px"
+        },
+        "icons": 43,
+        "iconFill": "none",
+        "headerBackground": "rgb(14, 23, 29)",
+        "news": 3,
+        "articles": 3,
+        "covers": 6
+      }
     },
     {
       "viewport": 320,
-      "page_height": 6408,
+      "page_height": 11313,
       "horizontal_scroll": false,
       "video_playing": true,
       "missing_images": 0,
       "resource_errors": 0,
       "javascript_errors": [],
-      "external_requests": []
+      "external_requests": [],
+      "metrics": {
+        "fonts": {
+          "hero": "47px",
+          "field": "16px",
+          "mode": "16px",
+          "category": "18px",
+          "story": "22px",
+          "date": "16px",
+          "footer": "18px"
+        },
+        "icons": 43,
+        "iconFill": "none",
+        "headerBackground": "rgb(14, 23, 29)",
+        "news": 3,
+        "articles": 3,
+        "covers": 6
+      }
     }
   ],
   "interactions": [
@@ -106,6 +197,14 @@
       "failed_resources": []
     }
   ],
+  "motion": {
+    "scroll_reveal_running": true,
+    "hover_card_moves": true,
+    "modern_outline_icons": true,
+    "news_and_articles_separate": true,
+    "story_text_is_large": true,
+    "reduced_motion_respected": true
+  },
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 481 local references resolved"
+  "static_check": "PASS: 488 local references resolved"
 }

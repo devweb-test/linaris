@@ -1,0 +1,45 @@
+"""One consistent set of local, rounded, 24px outline icons."""
+PATHS={
+ 'catalog':'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+ 'search':'<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/>',
+ 'user':'<circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-1.5a7.5 7.5 0 0 1 15 0V21"/>',
+ 'heart':'<path d="M20.2 4.8a5.1 5.1 0 0 0-7.2 0L12 5.9l-1.1-1.1a5.1 5.1 0 0 0-7.2 7.2L12 20l8.2-8a5.1 5.1 0 0 0 0-7.2Z"/>',
+ 'cart':'<path d="M3 3.5h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 7H6"/><circle cx="9" cy="20.5" r=".8"/><circle cx="18" cy="20.5" r=".8"/>',
+ 'menu':'<path d="M3 7h18M3 16h12"/>',
+ 'close':'<path d="m6 6 12 12M18 6 6 18"/>',
+ 'chevron':'<path d="m6 9 6 6 6-6"/>',
+ 'arrow':'<path d="M4 12h16m-6-6 6 6-6 6"/>',
+ 'arrow-up':'<path d="M12 20V4m-6 6 6-6 6 6"/>',
+ 'tire':'<rect x="6" y="2.5" width="12" height="19" rx="5"/><path d="m6 8 6 3 6-3M6 14l6 3 6-3M12 3v18"/>',
+ 'wheel':'<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3"/><path d="M12 2.5V9m0 6v6.5m-9-12 6.2 1.8m5.6 1.4 6.2 1.8M5.2 18.5l4.8-4.3m4-4.4 4.8-4.3"/>',
+ 'battery':'<rect x="2.5" y="6" width="19" height="15" rx="2.5"/><path d="M6 6V3h3v3m6 0V3h3v3M6 12h4m-2-2v4m7-2h3"/>',
+ 'lift':'<path d="M3 3v18m18-18v18M1 21h5m12 0h5M3 16h18M6 13V9l2-4h8l2 4v4M6 9h12M8 13h.1M16 13h.1"/>',
+ 'studs':'<circle cx="10" cy="13" r="7.5"/><circle cx="10" cy="13" r="3"/><path d="M18 2v6m-3-3h6M10 5.5V7m0 12v1.5M2.5 13H4m12 0h1.5"/>',
+ 'groove':'<rect x="5.5" y="2.5" width="13" height="19" rx="5"/><path d="m8.5 7 3.5 3 3.5-3m-7 6 3.5 3 3.5-3m-3.5-3v3"/>',
+ 'inspection':'<circle cx="10" cy="10" r="7.5"/><circle cx="10" cy="10" r="3"/><path d="m15.5 15.5 6 6M10 2.5V7m0 6v4.5M2.5 10H7m6 0h4.5"/>',
+ 'calendar':'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 5 3 3 6-6"/>',
+}
+def svg(name,classes=''):
+ return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="rd-icon {classes}" data-rd-icon="{name}">{PATHS[name]}</svg>'
+
+SELECTORS={
+ '#site-header .department-icon svg':'catalog',
+ '.search-submit svg, .search-icon svg':'search',
+ '.account-icon svg, .header-account svg':'user',
+ '.wishlist-icon svg, .header-wishlist svg':'heart',
+ '.header-cart svg':'cart',
+ '.mobile-menu-toggle svg':'menu',
+ '.button-close svg, .close-search-results svg, .dialog-close-button svg, .dialog-close-button i':'close',
+ '.product-cat-label svg, .toggle-menu-children svg':'chevron',
+ '[data-id="2b39b6b"] .elementor-icon svg':'tire',
+ '[data-id="75dff59"] .elementor-icon svg':'battery',
+ '[data-id="68fc202"] .elementor-icon svg':'wheel',
+ '[data-id="7b0ec00"] .elementor-icon svg':'lift',
+ '[data-id="2a6f70f"] .elementor-icon svg':'studs',
+ '[data-id="4ab76d1"] .elementor-icon svg':'groove',
+ '[data-id="20efd92"] .elementor-icon svg':'inspection',
+ '.lq-cta__wheel':'wheel',
+ '#gotop svg':'arrow-up',
+ '.elementor-swiper-button-next svg, .elementor-swiper-button-next i':'arrow',
+ '.elementor-swiper-button-prev svg, .elementor-swiper-button-prev i':'arrow',
+}
