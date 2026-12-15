@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 12,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=12",
+  "design_version": 13,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=13",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 12,
+    "design_version": 13,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -291,6 +291,24 @@
       "format": "SVG paths, no embedded raster images",
       "layout": "existing CSS and image attributes preserved"
     },
+    "arrow_links": [
+      "Посмотреть все акции",
+      "Все магазины",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "Все товары",
+      "Все товары",
+      "Полный список услуг (+34)",
+      "Все новости",
+      "Все статьи"
+    ],
     "all_content_preserved_except_requested_removals": true
   },
   "video_sha256": "a3e3c180d3251ff07f9a1a0cfeb036147c5b045defabc5410dcc6cff409cbfa1",
@@ -2809,5 +2827,997 @@
       }
     ],
     "conversion_sources": "Official Mastercard SVG, Visa brand standards PDF page 2 and NSPK RGB PDF page 1."
-  }
+  },
+  "card_hover_v13": {
+    "results": [
+      {
+        "viewport": 1440,
+        "cards": [
+          {
+            "selector": ".rd-category-card",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.191379)",
+              "width": 433.328125,
+              "height": 145.00003051757812
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 433.328125,
+              "height": 145
+            }
+          },
+          {
+            "selector": ".rd-catalog-card",
+            "idle": {
+              "border": [
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "none",
+              "width": 321,
+              "height": 421
+            },
+            "hover": {
+              "border": [
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 321,
+              "height": 421
+            }
+          },
+          {
+            "selector": ".rd-extra-card",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.14696)",
+              "width": 319.5,
+              "height": 191.671875
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 319.5,
+              "height": 191.671875
+            }
+          },
+          {
+            "selector": ".rd-editorial-news .elementor-post",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "none",
+              "width": 430.65625,
+              "height": 459.984375
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -7)",
+              "width": 430.65625,
+              "height": 459.984375
+            }
+          },
+          {
+            "selector": ".rd-editorial-articles .elementor-post",
+            "idle": {
+              "border": [
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.284596)",
+              "width": 404,
+              "height": 473.6875
+            },
+            "hover": {
+              "border": [
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 32, 34, 0.07) 0px 24px 50px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -7)",
+              "width": 404,
+              "height": 473.6875
+            }
+          },
+          {
+            "selector": ".rd-advantage",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "none",
+              "width": 321,
+              "height": 290.03125
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 321,
+              "height": 290.03125
+            }
+          },
+          {
+            "selector": ".rd-service-card",
+            "idle": {
+              "border": [
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)"
+              ],
+              "widths": [
+                "0px",
+                "0px",
+                "0px",
+                "0px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "none",
+              "width": 318,
+              "height": 420
+            },
+            "hover": {
+              "border": [
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)"
+              ],
+              "widths": [
+                "0px",
+                "0px",
+                "0px",
+                "0px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(14, 23, 29, 0.16) 0px 22px 55px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -8)",
+              "width": 318,
+              "height": 420
+            }
+          }
+        ],
+        "errors": [],
+        "external_requests": []
+      },
+      {
+        "viewport": 390,
+        "cards": [
+          {
+            "selector": ".rd-category-card",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.109297)",
+              "width": 350,
+              "height": 126.00003051757812
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 350,
+              "height": 126
+            }
+          },
+          {
+            "selector": ".rd-catalog-card",
+            "idle": {
+              "border": [
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0782757)",
+              "width": 169,
+              "height": 276.9999694824219
+            },
+            "hover": {
+              "border": [
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)",
+                "rgb(223, 229, 234)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 169,
+              "height": 277
+            }
+          },
+          {
+            "selector": ".rd-extra-card",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.146899)",
+              "width": 169,
+              "height": 220.453125
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 169,
+              "height": 220.453125
+            }
+          },
+          {
+            "selector": ".rd-editorial-news .elementor-post",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "none",
+              "width": 350,
+              "height": 439.328125
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -7)",
+              "width": 350,
+              "height": 439.328125
+            }
+          },
+          {
+            "selector": ".rd-editorial-articles .elementor-post",
+            "idle": {
+              "border": [
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.226907)",
+              "width": 314,
+              "height": 356.1094055175781
+            },
+            "hover": {
+              "border": [
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)",
+                "rgba(255, 255, 255, 0.094)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 32, 34, 0.07) 0px 24px 50px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -7)",
+              "width": 314,
+              "height": 356.109375
+            }
+          },
+          {
+            "selector": ".rd-advantage",
+            "idle": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.02) 0px 4px 18px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.226933)",
+              "width": 350,
+              "height": 188.890625
+            },
+            "hover": {
+              "border": [
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)",
+                "rgb(224, 230, 235)"
+              ],
+              "widths": [
+                "1px",
+                "1px",
+                "1px",
+                "1px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(23, 45, 57, 0.063) 0px 14px 36px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -4)",
+              "width": 350,
+              "height": 188.890625
+            }
+          },
+          {
+            "selector": ".rd-service-card",
+            "idle": {
+              "border": [
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)"
+              ],
+              "widths": [
+                "0px",
+                "0px",
+                "0px",
+                "0px"
+              ],
+              "outline": "none",
+              "shadow": "none",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.487119)",
+              "width": 350,
+              "height": 390
+            },
+            "hover": {
+              "border": [
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)",
+                "rgb(23, 32, 34)"
+              ],
+              "widths": [
+                "0px",
+                "0px",
+                "0px",
+                "0px"
+              ],
+              "outline": "none",
+              "shadow": "rgba(14, 23, 29, 0.16) 0px 22px 55px 0px",
+              "transform": "matrix(1, 0, 0, 1, 0, -8)",
+              "width": 350,
+              "height": 390
+            }
+          }
+        ],
+        "errors": [],
+        "external_requests": []
+      }
+    ],
+    "hover_borders_match_idle": true,
+    "previous_hover_shadows_motion_and_geometry_preserved": true
+  },
+  "store_design_v13": {
+    "offline": [
+      {
+        "viewport": 1440,
+        "source_contact_data_preserved_for_all_nine": true,
+        "hours_aligned": true,
+        "service_chip_icons": 23,
+        "search_and_both_filters_work": true,
+        "fallback_height": 600,
+        "sidebar_height": 600,
+        "errors": [],
+        "external_requests": []
+      },
+      {
+        "viewport": 1024,
+        "source_contact_data_preserved_for_all_nine": true,
+        "hours_aligned": true,
+        "service_chip_icons": 23,
+        "search_and_both_filters_work": true,
+        "fallback_height": 600,
+        "sidebar_height": 600,
+        "errors": [],
+        "external_requests": []
+      },
+      {
+        "viewport": 390,
+        "source_contact_data_preserved_for_all_nine": true,
+        "hours_aligned": true,
+        "service_chip_icons": 23,
+        "search_and_both_filters_work": true,
+        "fallback_height": 430,
+        "sidebar_height": 580,
+        "errors": [],
+        "external_requests": []
+      },
+      {
+        "viewport": 320,
+        "source_contact_data_preserved_for_all_nine": true,
+        "hours_aligned": true,
+        "service_chip_icons": 23,
+        "search_and_both_filters_work": true,
+        "fallback_height": 430,
+        "sidebar_height": 580,
+        "errors": [],
+        "external_requests": []
+      }
+    ],
+    "online": [
+      {
+        "url": "file:///home/v_chernyshov/linaris/.clone-work/redesign-stage/index.html",
+        "state": "ready",
+        "reconnect": true,
+        "tiles": [
+          {
+            "url": "https://tile.openstreetmap.org/9/317/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/160.png",
+            "status": 200
+          }
+        ],
+        "errors": []
+      },
+      {
+        "url": "http://127.0.0.1:33723/",
+        "state": "ready",
+        "reconnect": true,
+        "tiles": [
+          {
+            "url": "https://tile.openstreetmap.org/9/317/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/158.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/159.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/317/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/318/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/157.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/316/160.png",
+            "status": 200
+          },
+          {
+            "url": "https://tile.openstreetmap.org/9/319/160.png",
+            "status": 200
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "contact_facts_unchanged": true,
+    "palette": "#f6f8fa / #eef3f6 / #18313f with #c94c15 active filter",
+    "desktop_sidebar_and_map_height": 600,
+    "service_chip_icons": 23
+  },
+  "arrow_links_v13": [
+    {
+      "viewport": 1440,
+      "total_links": 16,
+      "distinct_links_checked": [
+        {
+          "label": "Посмотреть все акции",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все магазины",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "О центре",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все товары",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Полный список услуг (+34)",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все новости",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все статьи",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        }
+      ],
+      "reduced_motion": {
+        "x": 0,
+        "duration": "0s"
+      }
+    },
+    {
+      "viewport": 390,
+      "total_links": 16,
+      "distinct_links_checked": [
+        {
+          "label": "Все магазины",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "О центре",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Посмотреть все акции",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все товары",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Полный список услуг (+34)",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все новости",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        },
+        {
+          "label": "Все статьи",
+          "idle": {
+            "x": 0,
+            "duration": "0.42s"
+          },
+          "hover": {
+            "x": 5,
+            "duration": "0.42s"
+          }
+        }
+      ],
+      "reduced_motion": {
+        "x": 0,
+        "duration": "0s"
+      }
+    }
+  ]
 }

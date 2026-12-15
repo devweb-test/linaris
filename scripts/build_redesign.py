@@ -148,12 +148,28 @@ def main():
  soup.body['class'].append('rd-v12')
  soup.head.append(soup.new_tag('link',rel='stylesheet',href='redesign-v12.css'))
  shutil.copy2(ROOT/'scripts/redesign-v12.css',OUT/'redesign-v12.css')
+ soup.body['class'].append('rd-v13')
+ soup.head.append(soup.new_tag('link',rel='stylesheet',href='redesign-v13.css'))
+ shutil.copy2(ROOT/'scripts/redesign-v13.css',OUT/'redesign-v13.css')
+ for chip in soup.select('.rd-store-tags > span'):
+  name={'Магазин':'location','Шиномонтаж':'tire-service','Автосервис':'tools'}[chip.get_text(strip=True)]
+  chip.insert(0,BeautifulSoup(svg(name),'html.parser').svg)
+ for link in soup.select('.rd-store-links a'):
+  link.append(BeautifulSoup(svg('arrow' if link.get_text(strip=True)=='О центре' else 'location'),'html.parser').svg)
+ arrow_links=[]
+ for link in soup.select('a'):
+  arrow=link.select_one('svg[data-rd-icon="arrow"]')
+  if arrow and link.get_text(strip=True) and not {'rd-catalog-card','lq-cta'}.intersection(link.get('class',[])):
+   link['class']=link.get('class',[])+['rd-arrow-link']
+   arrow['class']=arrow.get('class',[])+['rd-link-arrow']
+   arrow_links.append(link.get_text(' ',strip=True))
  additions['generated_images']=8
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
  manifest['redesign_v5']=refinements
  manifest['redesign_v6']=latest
  manifest['redesign_v7']=compact
  manifest['redesign_company_logos']=company_logos
+ manifest['redesign_v13']={'card_hover_borders':'neutral, same as idle','store_palette':'light neutral surfaces, navy text and orange selected filter','arrow_links':arrow_links}
  manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -188,7 +204,16 @@ def main():
 Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
 виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Версия 12: убрана заливка строк каталога, включая наведение, и подложка
+Версия 13: оранжевая рамка карточек при наведении заменена исходной
+нейтральной границей. Сохранены тени, плавность и смещение карточек.
+Шинные центры оформлены в общей палитре: светлые заливки, тёмно-синие подписи,
+оранжевый активный фильтр, иконки услуг и аккуратные кнопки ссылок.
+Панель контактов выровнена по высоте карты, полоса прокрутки нейтральная.
+Адреса, телефоны, часы и логика карты сохранены.
+Ссылки на разделы используют плавное смещение стрелки на 5 px при наведении;
+при включённом уменьшении движения смещение отключено.
+
+Убрана заливка строк каталога, включая наведение, и подложка
 иконок аккаунта, избранного и корзины. Белая панель меню, изменение цвета
 ссылок и работа раскрывающихся списков сохранены.
 Все три платёжных знака используются в SVG: Mastercard — исходный SVG,
@@ -245,7 +270,7 @@ assets/payments/sources.json. Скрытые меню не реагируют н
 форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
  report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
- report.update(design_version=12,latest=latest,compact_layout=compact,company_logos=company_logos,all_content_preserved_except_requested_removals=True)
+ report.update(design_version=13,latest=latest,compact_layout=compact,company_logos=company_logos,arrow_links=arrow_links,all_content_preserved_except_requested_removals=True)
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

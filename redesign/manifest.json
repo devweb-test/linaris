@@ -444,6 +444,28 @@
     "format": "SVG paths, no embedded raster images",
     "layout": "existing CSS and image attributes preserved"
   },
+  "redesign_v13": {
+    "card_hover_borders": "neutral, same as idle",
+    "store_palette": "light neutral surfaces, navy text and orange selected filter",
+    "arrow_links": [
+      "Посмотреть все акции",
+      "Все магазины",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "О центре",
+      "Все товары",
+      "Все товары",
+      "Полный список услуг (+34)",
+      "Все новости",
+      "Все статьи"
+    ]
+  },
   "redesign_fonts": {
     "family": "Manrope",
     "weight_range": "200 800",
