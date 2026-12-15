@@ -47,14 +47,14 @@
   function motion() {
     if (reducedMotion.matches || !Element.prototype.animate) return;
     document.querySelectorAll('.rd-hero-title, .rd-hero-phones, .rd-hero-selector').forEach((node, i) => {
-      node.animate([{opacity:0,transform:'translateY(22px)'},{opacity:1,transform:'translateY(0)'}], {duration:850,delay:i*100,easing:'cubic-bezier(.2,.8,.2,1)'});
+      node.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'translateY(0)'}], {duration:750,delay:i*70,easing:'cubic-bezier(.22,.7,.25,1)'});
     });
     const cards = [...document.querySelectorAll('.rd-category-card, .rd-catalog-card, .rd-advantage, .rd-service-card, .rd-extra-card, .rd-story, .rd-benefits')];
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (!entry.isIntersecting) return;
       const node = entry.target;
-      const delay = cards.indexOf(node)%3*65;
-      node.animate([{opacity:0,transform:'translateY(32px)'},{opacity:1,transform:'translateY(0)'}], {duration:650,delay,easing:'cubic-bezier(.2,.8,.2,1)'});
+      const delay = cards.indexOf(node)%3*45;
+      node.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'translateY(0)'}], {duration:650,delay,easing:'cubic-bezier(.22,.7,.25,1)'});
       observer.unobserve(node);
     }), {threshold:0.08});
     cards.forEach(node => observer.observe(node));

@@ -9,11 +9,13 @@ try:
  from .redesign_sections import apply_v4
  from .redesign_v5 import apply_v5
  from .redesign_v6 import apply_v6
+ from .redesign_v7 import apply_v7
 except ImportError:
  from redesign_icons import svg,SELECTORS,PATHS
  from redesign_sections import apply_v4
  from redesign_v5 import apply_v5
  from redesign_v6 import apply_v6
+ from redesign_v7 import apply_v7
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'offline' if (ROOT/'offline/index.html').exists() else ROOT
@@ -137,10 +139,12 @@ def main():
  additions=apply_v4(soup,ROOT,OUT)
  refinements=apply_v5(soup,ROOT,SOURCE,OUT)
  latest=apply_v6(soup,ROOT,OUT)
+ compact=apply_v7(soup,ROOT,OUT)
  additions['generated_images']=8
  manifest=json.loads((OUT/'manifest.json').read_text());manifest['editorial']=editorial;manifest['redesign_v4']=additions
  manifest['redesign_v5']=refinements
  manifest['redesign_v6']=latest
+ manifest['redesign_v7']=compact
  manifest['redesign_fonts']={'family':'Manrope','weight_range':'200 800','source':json.loads((ROOT/'source/redesign-fonts/source.json').read_text())}
  for item in editorial:manifest['assets'][item['image_url']]='assets/'+item['image_file']
  (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -153,6 +157,7 @@ def main():
    for token in ['Читать','всё','→','ООО','"Линарис"']:expected[token]-=1
    expected['ООО']-=1;expected['Линарис']-=1 # Repeated company label in the legal footer.
    for token,count in latest['replaced_text_tokens'].items():expected[token]-=count
+   expected['акб']-=1 # Header abbreviation is now uppercase.
   if key=='links':
    for change in additions['corrected_banner_links']:expected[change['from']]-=1
    expected['']-=5 # Removed archive control and four now-linked service titles.
@@ -169,7 +174,14 @@ def main():
 Откройте index.html напрямую. Содержание, изображения, формы, поля выбора,
 виджеты и 14 исходных секций сохранены. Исходное фоновое видео и Manrope локальны.
 
-Версия 6: поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
+Версия 7: компактный первый экран; подбор располагается серединой на границе
+видеофона. Заголовок, телефоны, кнопка и акции уменьшены без потери содержания.
+Выравнивание сохраняется при переключении режима подбора и изменении ширины.
+В футере: «О компании», «Партнерам», «Каталог», «Покупателям»; в каталоге шесть
+ссылок на основные категории. Отступы значка и надписи «Шины, диски и АКБ»
+выровнены. Переходы плавные, настройка уменьшения движения поддерживается.
+
+Сохранены поиск 50 px / 14 px, компактные выпадающие меню без прокрутки,
 заметная ссылка «Акции», светлый футер с логотипом и векторными знаками оплаты.
 Сразу после подбора расположены плитки каталога, далее — исходные баннеры.
 Изображения баннеров заполняют ширину без пустых полей и обрезки;
@@ -194,7 +206,7 @@ def main():
 форм не отправляются. Все HTML-страницы содержат noindex, nofollow.
 ''')
  report={'all_content_preserved':True,'sections':14,'counts':{key:sum(value.values()) for key,value in before.items()},'video':'assets/1de27507fc306653a8f1.mp4','mobile_video':True,'icons_replaced':replaced+12,'design_version':5,'font':'Manrope','font_weights':'200–800','news':3,'articles':3,'editorial_images':len(editorial),'new_blocks':additions,'refinements':refinements,'reformatted_list_bullets':3}
- report.update(design_version=6,latest=latest,all_content_preserved_except_requested_removals=True)
+ report.update(design_version=7,latest=latest,compact_layout=compact,all_content_preserved_except_requested_removals=True)
  (ROOT/'.clone-work/redesign-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

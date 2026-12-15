@@ -41,7 +41,7 @@ async def main():
     checks['catalogDropdown']=await page.locator('.department-content').evaluate("e=>getComputedStyle(e).opacity!=='0'&&getComputedStyle(e).visibility!=='hidden'")
     panels=[]
     for item in await page.locator('#department-menu > ul > li:has(> .dropdown-submenu)').all():
-     await item.locator('> a').hover();await page.wait_for_timeout(200)
+     await item.locator('> a').hover();await item.locator('> .dropdown-submenu').evaluate("e=>Promise.all(e.getAnimations().map(a=>a.finished.catch(()=>{})))")
      panels.append(await item.locator('> .dropdown-submenu').evaluate("e=>{let r=e.getBoundingClientRect();return getComputedStyle(e).opacity==='1'&&getComputedStyle(e).display!=='none'&&r.width>0&&r.right<=innerWidth&&r.bottom<=innerHeight+1}"))
     checks['catalogPanelsFit']=all(panels) and len(panels)==6
     await page.evaluate("scrollTo({top:0,behavior:'instant'})")

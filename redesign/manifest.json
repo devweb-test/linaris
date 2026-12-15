@@ -404,6 +404,26 @@
       "ООО \"Линарис\" in footer"
     ]
   },
+  "redesign_v7": {
+    "hero": "compact two-column content, promotions in normal document flow",
+    "selection_position": "vertical midpoint aligned with hero bottom; horizontal center aligned with content",
+    "catalog_label": "Шины, диски и АКБ",
+    "footer_order": [
+      "О компании",
+      "Партнерам",
+      "Каталог",
+      "Покупателям"
+    ],
+    "footer_categories": [
+      "Летние шины",
+      "Зимние шины",
+      "Легковые диски",
+      "Грузовые шины",
+      "Сельхозшины",
+      "Аккумуляторы"
+    ],
+    "motion": "shared ease-out hover transitions; reduced-motion support"
+  },
   "redesign_fonts": {
     "family": "Manrope",
     "weight_range": "200 800",
