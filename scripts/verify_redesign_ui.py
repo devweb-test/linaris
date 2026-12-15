@@ -26,6 +26,12 @@ async def main():
    checks['manropeApplied']=await page.locator('.rd-hero-title h2').evaluate("e=>getComputedStyle(e).fontFamily.startsWith('Manrope')")
    checks['videoBehindHeader']=await page.evaluate("() => {let v=document.querySelector('.rd-hero video').getBoundingClientRect(),h=document.querySelector('#site-header').getBoundingClientRect();return v.top<=h.top+1&&v.bottom>=h.bottom}")
    if width>=1200:
+    await page.mouse.move(width-10,850)
+    hero_hit_checks=[]
+    for x,y in [(400,375),(100,300),(650,500),(400,700)]:
+     await page.mouse.move(x,y);await page.wait_for_timeout(300)
+     hero_hit_checks.append(await page.evaluate('([x,y])=>!document.elementFromPoint(x,y)?.closest(".department-content,#primary-menu .dropdown-submenu")&&getComputedStyle(document.querySelector(".department-content")).opacity==="0"',[x,y]))
+    checks['heroDoesNotOpenHiddenMenus']=all(hero_hit_checks)
     nav=page.locator('#primary-menu > ul > li')
     rects=await nav.evaluate_all('items=>items.map(e=>{let r=e.getBoundingClientRect();return{x:r.x,right:r.right,width:r.width}})')
     checks['navigationFits']=all(a['right']<=z['x']+1 for a,z in zip(rects,rects[1:]))

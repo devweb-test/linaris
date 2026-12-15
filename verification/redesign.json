@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "design_version": 9,
-  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=9",
+  "design_version": 10,
+  "variant_url": "https://devweb-test.github.io/linaris/redesign/?v=10",
   "browser": "Chromium 156 / Linux",
   "delivery": "file: with network disabled; map also checked online over file: and HTTP",
   "inventory": {
@@ -18,7 +18,7 @@
     "video": "assets/1de27507fc306653a8f1.mp4",
     "mobile_video": true,
     "icons_replaced": 48,
-    "design_version": 9,
+    "design_version": 10,
     "font": "Manrope",
     "font_weights": "200–800",
     "news": 3,
@@ -865,7 +865,7 @@
     }
   ],
   "robots": "noindex, nofollow",
-  "static_check": "PASS: 545 local references resolved across 18 HTML/CSS files",
+  "static_check": "PASS: 549 local references resolved across 19 HTML/CSS files",
   "interactions": [
     {
       "viewport": 1440,
@@ -878,6 +878,7 @@
         "manropeLoaded": true,
         "manropeApplied": true,
         "videoBehindHeader": true,
+        "heroDoesNotOpenHiddenMenus": true,
         "navigationFits": true,
         "headerControlsFit": true,
         "contactsFirst": true,
@@ -910,6 +911,7 @@
         "manropeLoaded": true,
         "manropeApplied": true,
         "videoBehindHeader": true,
+        "heroDoesNotOpenHiddenMenus": true,
         "navigationFits": true,
         "headerControlsFit": true,
         "contactsFirst": true,
@@ -1712,5 +1714,197 @@
       "errors": [],
       "external_requests": []
     }
-  ]
+  ],
+  "details_v10": [
+    {
+      "viewport": 1440,
+      "allNineSchedulesAligned": true,
+      "sourceHoursPreserved": true,
+      "paymentOriginalsUnmodified": true,
+      "paymentBadgesAligned": true,
+      "payments": [
+        {
+          "width": 80,
+          "height": 50,
+          "top": 617.78125,
+          "loaded": true,
+          "alt": "Mastercard",
+          "source": "assets/payments/mastercard.svg"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 617.78125,
+          "loaded": true,
+          "alt": "Visa",
+          "source": "assets/payments/visa.png"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 617.78125,
+          "loaded": true,
+          "alt": "Мир",
+          "source": "assets/payments/mir.png"
+        }
+      ],
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 1280,
+      "allNineSchedulesAligned": true,
+      "sourceHoursPreserved": true,
+      "paymentOriginalsUnmodified": true,
+      "paymentBadgesAligned": true,
+      "payments": [
+        {
+          "width": 80,
+          "height": 50,
+          "top": 618.234375,
+          "loaded": true,
+          "alt": "Mastercard",
+          "source": "assets/payments/mastercard.svg"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 618.234375,
+          "loaded": true,
+          "alt": "Visa",
+          "source": "assets/payments/visa.png"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 618.234375,
+          "loaded": true,
+          "alt": "Мир",
+          "source": "assets/payments/mir.png"
+        }
+      ],
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 390,
+      "allNineSchedulesAligned": true,
+      "sourceHoursPreserved": true,
+      "paymentOriginalsUnmodified": true,
+      "paymentBadgesAligned": true,
+      "payments": [
+        {
+          "width": 80,
+          "height": 50,
+          "top": 209.125,
+          "loaded": true,
+          "alt": "Mastercard",
+          "source": "assets/payments/mastercard.svg"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 209.125,
+          "loaded": true,
+          "alt": "Visa",
+          "source": "assets/payments/visa.png"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 209.125,
+          "loaded": true,
+          "alt": "Мир",
+          "source": "assets/payments/mir.png"
+        }
+      ],
+      "errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": 320,
+      "allNineSchedulesAligned": true,
+      "sourceHoursPreserved": true,
+      "paymentOriginalsUnmodified": true,
+      "paymentBadgesAligned": true,
+      "payments": [
+        {
+          "width": 80,
+          "height": 50,
+          "top": 132.546875,
+          "loaded": true,
+          "alt": "Mastercard",
+          "source": "assets/payments/mastercard.svg"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 132.546875,
+          "loaded": true,
+          "alt": "Visa",
+          "source": "assets/payments/visa.png"
+        },
+        {
+          "width": 80,
+          "height": 50,
+          "top": 132.546875,
+          "loaded": true,
+          "alt": "Мир",
+          "source": "assets/payments/mir.png"
+        }
+      ],
+      "errors": [],
+      "external_requests": []
+    }
+  ],
+  "payment_sources": {
+    "retrieved_at": "2026-12-15",
+    "brands": [
+      "Mastercard",
+      "Visa",
+      "Мир"
+    ],
+    "assets": [
+      {
+        "key": "mastercard",
+        "name": "Mastercard",
+        "file": "mastercard.svg",
+        "width": 152.4,
+        "height": 108,
+        "page_url": "https://www.mastercard.com/brandcenter/us/en/download-artwork.html",
+        "download_url": "https://www.mastercard.com/content/dam/brandcenter/assets/downloads/mc_symbol_SVG.zip",
+        "archive_member": "Mastercard Symbol - SVG/Artwork/ma_symbol.svg",
+        "archive_sha256": "65569db2aa15a7ae1e3945b88f665634a4eaac14394a6ac761ea98ebf119b016",
+        "sha256": "05df092590d7d56dd1531f25c8830ba2507d3d3aa2d19ad1649a59ce5a1a16f8",
+        "unmodified_original": true
+      },
+      {
+        "key": "visa",
+        "name": "Visa",
+        "file": "visa.png",
+        "width": 1920,
+        "height": 622,
+        "page_url": "https://corporate.visa.com/en/about-visa/mediakits.html",
+        "download_url": "https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/images/visa-brandmark-blue-1960x622.png",
+        "sha256": "7b0b7f701755a409ee169f77ee3116c9d669ec6dfc82135fe2e3b48ecc51b788",
+        "unmodified_original": true
+      },
+      {
+        "key": "mir",
+        "name": "Мир",
+        "file": "mir.png",
+        "width": 600,
+        "height": 600,
+        "page_url": "https://www.nspk.ru/advertising",
+        "download_url": "https://www.nspk.ru/file/dd86167a/logo.zip",
+        "archive_member": "Logo/RGB/Logo Mir RGB PNG.zip",
+        "nested_archive_member": "Logo Mir RGB-01.png",
+        "archive_sha256": "185e314e055b43d0855e7dc11f6e79e27977f03a5a74b986e38939ecf1b7ff8f",
+        "rendering_note": "Original square transparent canvas is centered inside the common payment badge; only transparent outer margins are hidden by the badge.",
+        "sha256": "3148503567f79d99df27be7c2b74839d14e8db2296405c8dd82f98f4ed7eef27",
+        "unmodified_original": true
+      }
+    ],
+    "presentation": "Equal white badges, original brand colors and original proportions. Original files are preserved byte for byte."
+  }
 }

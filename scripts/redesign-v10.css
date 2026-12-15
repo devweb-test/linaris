@@ -1,0 +1,21 @@
+/* Keep weekday ranges intact and line up opening times in every store card. */
+.redesign.rd-v3.rd-v5.rd-v10 .rd-store-hours-row {display:grid!important;grid-template-columns:56px minmax(0,1fr);column-gap:12px;align-items:baseline;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-store-hours-row + .rd-store-hours-row {margin-top:3px;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-store-days,.redesign.rd-v3.rd-v5.rd-v10 .rd-store-time {white-space:nowrap;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-store-time {font-variant-numeric:tabular-nums;}
+/* One presentation for the original payment-system artwork. */
+.redesign.rd-v3.rd-v5.rd-v10 .rd-payments {gap:8px;align-items:center;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-payment {position:relative;display:grid;place-items:center;box-sizing:border-box;width:80px;height:50px;flex:0 0 80px;border:1px solid #dfe5df;border-radius:10px;background:#fff;overflow:hidden;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-payment img {display:block;width:60px;height:24px;max-width:none;object-fit:contain;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-payment[data-payment-brand="mastercard"] img {width:64px;height:44px;}
+.redesign.rd-v3.rd-v5.rd-v10 .rd-payment[data-payment-brand="mir"] img {position:absolute;width:96px;height:96px;left:50%;top:50%;transform:translate(-50%,-50%);}
+/* Hidden flyouts must not intercept the hero, including legacy child hit areas. */
+@media(min-width:1200px){
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header .header-department:not(:hover):not(:focus-within) .department-content,
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header .header-department:not(:hover):not(:focus-within) .department-content #department-menu,
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header .header-department:not(:hover):not(:focus-within) .department-content #department-menu * {pointer-events:none!important;}
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header #department-menu > ul > li:not(:hover):not(:focus-within) > .dropdown-submenu,
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header #department-menu > ul > li:not(:hover):not(:focus-within) > .dropdown-submenu * {pointer-events:none!important;}
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header #primary-menu > ul > li:not(:hover):not(:focus-within) > .dropdown-submenu,
+ .redesign.rd-v3.rd-v5.rd-v10 #site-header #primary-menu > ul > li:not(:hover):not(:focus-within) > .dropdown-submenu * {pointer-events:none!important;}
+}

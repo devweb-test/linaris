@@ -56,10 +56,11 @@ def apply_v5(soup,root,source,out):
  logo.append(tag('img',src='assets/9009bf45b83822974961.png',alt='Линарис',width='422',height='100'));footer.insert(0,logo)
  old_payment=footer.select_one('img:not(.rd-footer-logo img)');old_payment['class']=old_payment.get('class',[])+['rd-payment-legacy'];old_payment['aria-hidden']='true'
  payments=tag('div',**{'class':'rd-payments','aria-label':'Принимаем Mastercard, Visa и Мир'})
- marks=[('Mastercard','<circle cx="30" cy="22" r="13" fill="#eb001b"/><circle cx="48" cy="22" r="13" fill="#f79e1b"/><path d="M39 12.62a13 13 0 0 1 0 18.76 13 13 0 0 1 0-18.76Z" fill="#ff5f00"/>'),('Visa','<text x="39" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-style="italic" font-weight="900" fill="#173a78">VISA</text>'),('Мир','<text x="39" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="900" fill="#169458">МИР</text>')]
- for name,content in marks:
-  badge=tag('span',**{'class':'rd-payment','role':'img','aria-label':name})
-  badge.append(BeautifulSoup('<svg viewBox="0 0 78 44" width="78" height="44" aria-hidden="true">'+content+'</svg>','html.parser').svg);payments.append(badge)
+ marks=json.loads((root/'source/redesign-payment-logos/sources.json').read_text())['assets']
+ for mark in marks:
+  badge=tag('span',**{'class':'rd-payment','data-payment-brand':mark['key']})
+  badge.append(tag('img',src='assets/payments/'+mark['file'],alt=mark['name'],width=str(round(mark['width'])),height=str(round(mark['height'])),decoding='async'));payments.append(badge)
+ shutil.copytree(root/'source/redesign-payment-logos',out/'assets/payments')
  old_payment.insert_after(payments)
  # Store facts are fetched separately, so normal builds do not need a connection.
  data=json.loads((root/'source/redesign-stores.json').read_text());stores=data['stores']
@@ -80,8 +81,14 @@ def apply_v5(soup,root,source,out):
   body=tag('div',**{'class':'rd-store-body'})
   for phone in record['phones']:body.append(tag('a',phone,href='tel:'+re.sub(r'[^+\d]','',phone),**{'class':'rd-store-phone'}))
   hours=tag('p',**{'class':'rd-store-hours'})
-  for line in re.split(r'\s+(?=(?:пн|сб|вс)\s*[:—-])',record['hours'].removeprefix('Магазин: ')):
-   hours.append(tag('span',line))
+  source_hours=record['hours'].removeprefix('Магазин: ')
+  day=r'(?:пн|вт|ср|чт|пт|сб|вс)';label=rf'{day}(?:\s*[—–-]\s*{day})?'
+  periods=re.findall(rf'({label}):\s*(.*?)(?=\s+{label}:|$)',source_hours)
+  assert ' '.join(f'{days}: {time}' for days,time in periods)==source_hours,source_hours
+  for days,time in periods:
+   row=tag('span',**{'class':'rd-store-hours-row'})
+   row.append(tag('span',days+':',**{'class':'rd-store-days'}));row.append(' ')
+   row.append(tag('span',time,**{'class':'rd-store-time'}));hours.append(row)
   body.append(hours)
   chips=tag('div',**{'class':'rd-store-tags'})
   for text in ['Магазин','Шиномонтаж']+(['Автосервис'] if record['auto_service'] else []):chips.append(tag('span',text))

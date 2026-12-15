@@ -80,7 +80,7 @@ async def main():
    footer=page.locator('#site-footer');await footer.scroll_into_view_if_needed();await page.mouse.move(0,0);await page.wait_for_timeout(400)
    checks['removedFooterNameAndUnderlines']=await footer.evaluate("e=>!e.innerText.includes('ООО')&&[...e.querySelectorAll('.widget_nav_menu a')].every(a=>getComputedStyle(a,'::after').content==='none'&&getComputedStyle(a).textDecorationLine==='none')")
    checks['lightFooterAndLogo']=await footer.evaluate("e=>getComputedStyle(e).backgroundColor==='rgb(248, 250, 246)'&&e.querySelector('.rd-footer-logo img').naturalWidth>0")
-   checks['threeModernPaymentMarks']=await footer.locator('.rd-payment svg').count()==3
+   checks['threeOriginalPaymentMarks']=await footer.locator('.rd-payment img').evaluate_all("es=>es.length===3&&es.every(e=>e.complete&&e.naturalWidth>0)")
    if width>=768:
     a=footer.locator('.widget_nav_menu a').first;await a.hover();checks['footerOrangeHover']=await a.evaluate("e=>getComputedStyle(e).color==='rgb(194, 73, 21)'")
    await page.mouse.move(0,0);await footer.screenshot(path=str(OUT/f'footer-{width}.png'))
