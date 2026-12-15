@@ -76,6 +76,8 @@ def apply_v6(soup,root,out):
  promo=soup.select_one('.rd-promotions .all_a');promo.append(icon('arrow'))
  all_services=soup.select_one('.rd-all-services .elementor-button-content-wrapper');all_services.append(icon('arrow'))
  company=soup.select_one('#site-footer #block-4 > p');assert 'ООО' in company.get_text();company.decompose()
+ for node in soup.select_one('#site-footer .copyright').find_all(string=True):
+  if 'ООО Линарис' in node:node.replace_with(str(node).replace('ООО Линарис ','').strip()+' ')
  gotop=soup.select_one('#gotop');gotop['aria-label']='Наверх';gotop['title']='Наверх'
  # Preserve the original car files in the package; the visible picture uses the new asset.
  car=soup.select_one('.rd-benefits-image img')

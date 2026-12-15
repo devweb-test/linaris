@@ -78,7 +78,7 @@ async def main():
    checks['offlineMapFallback']=await store.locator('.rd-map-fallback').is_visible() and (await store.locator('.rd-store-map-shell').bounding_box())['height']==(430 if width<768 else 600)
    await store.screenshot(path=str(OUT/f'contacts-{width}.png'))
    footer=page.locator('#site-footer');await footer.scroll_into_view_if_needed();await page.mouse.move(0,0);await page.wait_for_timeout(400)
-   checks['removedFooterNameAndUnderlines']=await footer.evaluate("e=>!e.querySelector('#block-4').innerText.includes('ООО')&&[...e.querySelectorAll('.widget_nav_menu a')].every(a=>getComputedStyle(a,'::after').content==='none'&&getComputedStyle(a).textDecorationLine==='none')")
+   checks['removedFooterNameAndUnderlines']=await footer.evaluate("e=>!e.innerText.includes('ООО')&&[...e.querySelectorAll('.widget_nav_menu a')].every(a=>getComputedStyle(a,'::after').content==='none'&&getComputedStyle(a).textDecorationLine==='none')")
    checks['lightFooterAndLogo']=await footer.evaluate("e=>getComputedStyle(e).backgroundColor==='rgb(248, 250, 246)'&&e.querySelector('.rd-footer-logo img').naturalWidth>0")
    checks['threeModernPaymentMarks']=await footer.locator('.rd-payment svg').count()==3
    if width>=768:

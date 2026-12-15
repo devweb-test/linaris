@@ -151,6 +151,7 @@ def main():
    expected['—']-=3 # Three list bullets become illustrated cards.
    expected['-']-=latest['removed_list_dashes']
    for token in ['Читать','всё','→','ООО','"Линарис"']:expected[token]-=1
+   expected['ООО']-=1;expected['Линарис']-=1 # Repeated company label in the legal footer.
    for token,count in latest['replaced_text_tokens'].items():expected[token]-=count
   if key=='links':
    for change in additions['corrected_banner_links']:expected[change['from']]-=1
